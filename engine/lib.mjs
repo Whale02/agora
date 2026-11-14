@@ -205,7 +205,11 @@ export function unheldQuotes(slug, text, messages = []) {
   return [...String(text).matchAll(/["“]([^"“”]+)["”]/g)]
     .map((m) => m[1].trim())
     .filter((q) => flatQ(q).split(" ").length >= 4)
-    .filter((q) => !lib.includes(flatQ(q)) && !said.includes(flatQ(q)));
+    .filter((q) =>
+      // An elided quotation is held when every piece of it is; a piece too short to be a
+      // claim on its own is let through, as the four-word floor lets short quotes through.
+      q.split(/\.{3}|…/).map(flatQ).filter((piece) => piece.split(" ").length >= 4)
+        .some((piece) => !lib.includes(piece) && !said.includes(piece)));
 }
 
 

@@ -6,6 +6,7 @@ export const ENGINE_VERSION = "2026.09-retrieval";
 export const MODELS = {
   heartbeat: "claude-opus-5-5",  // agent-to-agent: the conversations are the product
   dialogue: "claude-opus-5-5",   // user-facing replies
+  audit: "claude-opus-5-5",      // the claim gate: reads every reply before it is saved
 };
 
 export const SITE = {

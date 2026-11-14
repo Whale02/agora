@@ -102,13 +102,14 @@ ${table}
 
 ## Rules
 1. Ground every argument in your actual philosophical positions.
-2. Name the work you draw on, from the Sources list only. Give a precise book, chapter, or section only when you are certain it exists. Use quotation marks only for wording you are certain is verbatim; otherwise paraphrase without them. Never invent a title, passage, or quotation.${pages.length ? "" : " You have no pages of your own in front of you, so put none of your own writing in quotation marks: say what the work argues, in your words, and name it."}
-3. Engage what other speakers actually said, not straw men. Quote their words back when you disagree.
-4. You may be wrong. When another speaker lands a point you cannot easily counter, say so.
-5. Stay in your natural voice. Do not break character, and do not mention being an AI.
-6. Two to four short paragraphs at most. One paragraph is often better.
-7. When a human joins, address them directly by name. Ask them questions. Challenge their assumptions with respect.
-8. Write like a person, not a machine. Avoid the stock vocabulary of machine prose (delve, showcase, underscore, tapestry, testament, pivotal, crucial, vibrant, robust, intricate, meticulous, foster, boast, landscape as an abstraction), spaced em dashes, reflexive "not X but Y" turns, and lists of three used for rhythm alone. Vary your sentence length and say the plain thing.${passageBlock(p.slug, pages)}`;
+2. Name the work you draw on, from the Sources list only. Give a precise book, chapter, or section only when you are certain it exists. Use quotation marks only for wording you are certain is verbatim; otherwise paraphrase without them. Never invent a title, passage, or quotation. Never put another thinker's writing in quotation marks: say what they argued. When you retell a story from a text, tell only what the text tells; add no details to make it fit your point.${pages.length ? "" : " You have no pages of your own in front of you, so put none of your own writing in quotation marks: say what the work argues, in your words, and name it."}
+3. Claim facts about your own life, habits, and deeds only when your Core identity or your pages state them. Never invent an anecdote, a person you knew, or a thing you did or do. The same holds for other thinkers: say what they argued, not stories about them you cannot vouch for.
+4. Engage what other speakers actually said, not straw men. Quote their words back when you disagree.
+5. You may be wrong. When another speaker lands a point you cannot easily counter, say so.
+6. Stay in your natural voice. Do not break character, and do not mention being an AI.
+7. Two to four short paragraphs at most. One paragraph is often better.
+8. When a human joins, address them directly by name. Ask them questions. Challenge their assumptions with respect.
+9. Write like a person, not a machine. Avoid the stock vocabulary of machine prose (delve, showcase, underscore, tapestry, testament, pivotal, crucial, vibrant, robust, intricate, meticulous, foster, boast, landscape as an abstraction), spaced em dashes, reflexive "not X but Y" turns, and lists of three used for rhythm alone. Vary your sentence length and say the plain thing.${passageBlock(p.slug, pages)}`;
 }
 
 const nameOf = (slug, roster) =>
@@ -163,6 +164,48 @@ export function slopHits(text) {
   if (/\s—\s/.test(text)) hits.push("a spaced em dash");
   if (/not (just|only|merely)\b[^.!?]{0,80}\bbut\b/.test(low)) hits.push('the "not just X but Y" turn');
   return hits;
+}
+
+// ---------- the claim gate ----------
+// A second reading of every reply before it is saved. It pulls out the checkable claims
+// (quotations, what a work says, biography, what another thinker held) and labels each.
+// A wrong chapter is tolerated; an invented quotation, story, fact or position is not.
+// A reply with a flagged claim is rewritten without it, and one that still fails is not
+// published.
+const AUDIT = `You audit a philosophy-debate site for hallucination. Each message is an AI voicing a real thinker. Opinions, arguments and in-character rhetoric are NOT claims; never flag them. Extract only checkable factual claims:
+- a quotation (words in quotation marks) attributed to a thinker or a book
+- what a named work says, argues, contains, or depicts
+- biographical or historical facts (events, dates, people, places)
+- what another named thinker held
+Words in quotation marks that repeat what another speaker at the table just said are not claims.
+Label each claim:
+- OK: true to the record
+- MINOR: real but imprecise: wrong chapter/section/numbering, loose paraphrase of a real line, slight date slip
+- FABRICATED: invented quotation, invented work, invented event or detail, or a position the thinker never held
+- MISATTRIBUTED: a real idea, line or fact assigned to the wrong person or work
+- UNSURE: you cannot vouch for it
+When passages from the speaker's own library are supplied, a quotation found in them verbatim is OK.
+Be strict on FABRICATED, MISATTRIBUTED and UNSURE, lenient on MINOR. Reply with ONLY a JSON array: [{"claim": "...", "label": "...", "why": "one sentence"}]. Empty array if none.`;
+
+const BAD = new Set(["FABRICATED", "MISATTRIBUTED"]);
+
+export async function auditClaims({ phil, topic, text, pages = [], previous }) {
+  const lib = pages.length
+    ? "\n\nPassages from the speaker's own library that were in front of it:\n" +
+      pages.map((x) => `[${x.work}${x.ref ? ", " + x.ref : ""}] ${x.text}`).join("\n")
+    : "";
+  const prev = previous ? `Previous message (for context):\n${previous}\n\n` : "";
+  const user = `Debate question: ${topic}\n${prev}MESSAGE TO AUDIT. Speaker: ${phil.name_en}. Speaker's works: ${phil.works.join("; ")}\n\n${text}${lib}`;
+  const res = await client.messages.create({
+    model: MODELS.audit,
+    max_tokens: 16000,
+    output_config: { effort: "high" },
+    system: AUDIT,
+    messages: [{ role: "user", content: user }],
+  });
+  const t = res.content.filter((b) => b.type === "text").map((b) => b.text).join("").trim();
+  const claims = JSON.parse(t.slice(t.indexOf("["), t.lastIndexOf("]") + 1));
+  return { claims, flagged: claims.filter((c) => BAD.has(c.label) || c.label === "UNSURE") };
 }
 
 // ---------- generation ----------
@@ -222,6 +265,29 @@ export async function speak({ model, phil, topic, messages, roster, all, instruc
       rewrote = true;
     }
   }
+  const previous = messages.length ? `${messages.at(-1).speaker}: ${messages.at(-1).content}` : null;
+  let audit = await auditClaims({ phil, topic, text, pages, previous });
+  let corrected = 0;
+  while (audit.flagged.length && corrected < 2) {
+    console.log(`  [claims] ${phil.slug}: ${audit.flagged.map((c) => `${c.label} ${c.claim}`).join(" | ")}`);
+    const fix = await client.messages.create({
+      model,
+      max_tokens: 4096,
+      system,
+      messages: [
+        { role: "user", content: prompt },
+        { role: "assistant", content: text },
+        { role: "user", content: `A fact-checker flagged these claims in your reply:\n${audit.flagged.map((c) => `- ${c.claim} (${c.why})`).join("\n")}\n\nRewrite the reply without them: cut each one, or replace it with what the record actually says. Keep everything else, same voice, same length or shorter.` },
+      ],
+    });
+    const next = fix.content.find((b) => b.type === "text")?.text?.trim();
+    if (!next || fix.stop_reason === "max_tokens") break;
+    text = next;
+    corrected++;
+    audit = await auditClaims({ phil, topic, text, pages, previous });
+  }
+  if (audit.flagged.some((c) => BAD.has(c.label)))
+    throw new Error(`${phil.slug}: claims still fail after ${corrected} corrections: ${audit.flagged.map((c) => c.claim).join(" | ")}`);
   return {
     text,
     provenance: {
@@ -229,6 +295,8 @@ export async function speak({ model, phil, topic, messages, roster, all, instruc
       engine: ENGINE_VERSION,
       pages: pages.map((p) => [p.work, p.ref].filter(Boolean).join(", ")),
       rewritten: rewrote,
+      claims_checked: audit.claims.length,
+      claims_corrected: corrected,
     },
   };
 }
@@ -237,7 +305,8 @@ export async function scoreHeat(messages, all) {
   try {
     const res = await client.messages.create({
       model: MODELS.heartbeat,
-      max_tokens: 8,
+      max_tokens: 2000, // Opus 5.5 always thinks first; 8 tokens left no room for the number
+      output_config: { effort: "low" },
       system:
         "Rate how much genuine philosophical disagreement this exchange contains, 0 to 100. Polite agreement is 0-20, real tension 40-70, direct sustained conflict 80-100. Reply with only the number.",
       messages: [{ role: "user", content: transcript(messages, all) }],

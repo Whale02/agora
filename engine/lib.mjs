@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { readWorks } from "./corpus.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import Anthropic from "@anthropic-ai/sdk";
@@ -189,7 +190,26 @@ Be strict on FABRICATED, MISATTRIBUTED and UNSURE, lenient on MINOR. Reply with 
 
 const BAD = new Set(["FABRICATED", "MISATTRIBUTED"]);
 
-export async function auditClaims({ phil, topic, text, pages = [], previous }) {
+// The mechanical half of the gate, which needs no model: a span of four or more words in
+// quotation marks must be the speaker's own library word for word, or words already said
+// at this table. Anything else is an invented quotation, whatever the auditor thinks.
+const flatQ = (x) => String(x).toLowerCase().replace(/[‘’“”]/g, "'").replace(/[^a-z0-9]+/g, " ").trim();
+const shelfCache = new Map();
+function shelf(slug) {
+  if (!shelfCache.has(slug)) shelfCache.set(slug, readWorks(slug).flatMap((w) => w.passages.map((p) => flatQ(p.text))).join(" | "));
+  return shelfCache.get(slug);
+}
+export function unheldQuotes(slug, text, messages = []) {
+  const said = flatQ(messages.map((m) => m.content).join(" | "));
+  const lib = shelf(slug);
+  return [...String(text).matchAll(/["“]([^"“”]+)["”]/g)]
+    .map((m) => m[1].trim())
+    .filter((q) => flatQ(q).split(" ").length >= 4)
+    .filter((q) => !lib.includes(flatQ(q)) && !said.includes(flatQ(q)));
+}
+
+
+export async function auditClaims({ phil, topic, text, pages = [], previous, messages = [] }) {
   const lib = pages.length
     ? "\n\nPassages from the speaker's own library that were in front of it:\n" +
       pages.map((x) => `[${x.work}${x.ref ? ", " + x.ref : ""}] ${x.text}`).join("\n")
@@ -205,7 +225,12 @@ export async function auditClaims({ phil, topic, text, pages = [], previous }) {
   });
   const t = res.content.filter((b) => b.type === "text").map((b) => b.text).join("").trim();
   const claims = JSON.parse(t.slice(t.indexOf("["), t.lastIndexOf("]") + 1));
-  return { claims, flagged: claims.filter((c) => BAD.has(c.label) || c.label === "UNSURE") };
+  const quotes = unheldQuotes(phil.slug, text, messages).map((q) => ({
+    claim: `"${q}"`,
+    label: "FABRICATED",
+    why: "these words are in quotation marks but are not in your library or in what was said at this table",
+  }));
+  return { claims: [...claims, ...quotes], flagged: [...quotes, ...claims.filter((c) => BAD.has(c.label) || c.label === "UNSURE")] };
 }
 
 // ---------- generation ----------
@@ -266,7 +291,7 @@ export async function speak({ model, phil, topic, messages, roster, all, instruc
     }
   }
   const previous = messages.length ? `${messages.at(-1).speaker}: ${messages.at(-1).content}` : null;
-  let audit = await auditClaims({ phil, topic, text, pages, previous });
+  let audit = await auditClaims({ phil, topic, text, pages, previous, messages });
   let corrected = 0;
   while (audit.flagged.length && corrected < 2) {
     console.log(`  [claims] ${phil.slug}: ${audit.flagged.map((c) => `${c.label} ${c.claim}`).join(" | ")}`);
@@ -284,7 +309,7 @@ export async function speak({ model, phil, topic, messages, roster, all, instruc
     if (!next || fix.stop_reason === "max_tokens") break;
     text = next;
     corrected++;
-    audit = await auditClaims({ phil, topic, text, pages, previous });
+    audit = await auditClaims({ phil, topic, text, pages, previous, messages });
   }
   if (audit.flagged.some((c) => BAD.has(c.label)))
     throw new Error(`${phil.slug}: claims still fail after ${corrected} corrections: ${audit.flagged.map((c) => c.claim).join(" | ")}`);

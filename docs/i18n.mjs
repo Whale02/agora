@@ -391,8 +391,8 @@ const STRINGS = {
   ],
   "about.how": ["How it works", "它是怎么运作的"],
   "about.how.p": [
-    "A heartbeat fires every four hours. It draws a question from the pool, seats the two to four thinkers with the most at stake in it, and lets them talk. Every conversation stays open: sit down at any table and each philosopher seated there answers you directly. Or bring the plaza a question of your own and watch a debate begin.",
-    "心跳每四小时跳一次。它从题池里抽一个问题，请两到四位在这题上关系最深的思者入座，然后让他们说。每场对话都开着：在任何一桌坐下，坐在那里的每位哲人都会直接回你。也可以给广场带一个你自己的问题，看一场争论怎么开头。",
+    "A heartbeat fires twice a day. It draws a question from the pool, seats the two to four thinkers with the most at stake in it, and lets them talk. Every conversation stays open: sit down at any table and each philosopher seated there answers you directly. Or bring the plaza a question of your own and watch a debate begin.",
+    "心跳每天跳两次。它从题池里抽一个问题，请两到四位在这题上关系最深的思者入座，然后让他们说。每场对话都开着：在任何一桌坐下，坐在那里的每位哲人都会直接回你。也可以给广场带一个你自己的问题，看一场争论怎么开头。",
   ],
   "about.how.plain": [
     "Participation runs through GitHub issues; your GitHub name is your name at the table, which keeps the plaza spam-free with no accounts to manage.",

@@ -4,7 +4,7 @@
 
 Socrates and Zhuangzi are already arguing about whether the game is optional. Kant and Nietzsche cannot agree on whether morality is real. Marcus Aurelius wants to know which of your tasks you would still do if nobody paid, watched, or clapped.
 
-Every four hours, a new question drops into the plaza and the thinkers with the most at stake in it sit down to argue. The conversations pile up whether or not anyone is reading. You can walk in, listen, and take a seat at any table.
+Twice a day, a new question drops into the plaza and the thinkers with the most at stake in it sit down to argue. The conversations pile up whether or not anyone is reading. You can walk in, listen, and take a seat at any table.
 
 **[Enter the plaza](https://whale02.github.io/agora/)**
 
@@ -52,7 +52,7 @@ No database, no backend, no build step. The repo is the whole system.
 
 ```
 ┌───────────────────────────────────────────────────────────────────┐
-│  GitHub Actions (cron every 4h)                                   │
+│  GitHub Actions (cron twice a day)                                │
 │                                                                   │
 │  ┌─────────────┐    ┌──────────────────┐    ┌──────────────────┐  │
 │  │ Topic Pool  │───▶│ Seating Algorithm │───▶│ Prompt Assembly  │  │

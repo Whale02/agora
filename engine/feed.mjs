@@ -31,7 +31,7 @@ const entries = conversations.map((c) => {
 const feed = `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>${SITE.title}</title>
-  <subtitle>Twenty-five philosophers from twenty-five centuries, arguing every four hours.</subtitle>
+  <subtitle>Twenty-five philosophers from twenty-five centuries, arguing twice a day.</subtitle>
   <link href="${SITE.url}/feed.xml" rel="self"/>
   <link href="${SITE.url}" rel="alternate"/>
   <id>urn:agora:feed</id>

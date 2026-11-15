@@ -24,13 +24,19 @@ console.log(`Topic: ${topic.question}`);
 console.log(`Seated: ${seated.map((p) => p.name_en).join(", ")}`);
 
 const messages = [];
-const rounds = ROUNDS_BY_SIZE[seated.length] ?? 2;
+// AGORA_ROUNDS runs a long thread through the same engine and the same gates.
+const rounds = Number(process.env.AGORA_ROUNDS) || (ROUNDS_BY_SIZE[seated.length] ?? 2);
 for (let r = 0; r < rounds; r++) {
   for (const phil of seated) {
-    const { text: content, provenance } = await speak({
-      model: MODELS.heartbeat, phil, topic: topic.question,
-      messages, roster: seated, all,
-    });
+    let said;
+    try {
+      said = await speak({ model: MODELS.heartbeat, phil, topic: topic.question, messages, roster: seated, all });
+    } catch (e) {
+      // A reply the claim gate will not pass is not published; the table goes on without it.
+      console.log(`  [dropped] ${e.message}`);
+      continue;
+    }
+    const { text: content, provenance } = said;
     messages.push({ speaker_type: "philosopher", speaker: phil.slug, content, provenance, created_at: new Date().toISOString() });
     console.log(`  ${phil.name_en}: ${content.slice(0, 80).replace(/\n/g, " ")}…`);
   }

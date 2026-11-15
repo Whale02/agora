@@ -63,8 +63,8 @@ No database, no backend, no build step. The repo is the whole system.
 │                                                      ▼            │
 │  ┌──────────────────┐    ┌───────────┐    ┌──────────────────┐   │
 │  │ Passage Corpus   │───▶│ BM25      │───▶│ Claude API       │   │
-│  │ 91 works, 7364   │    │ retrieval │    │ Haiku: agents    │   │
-│  │ passages, 4 langs│    │ dual-shelf│    │ Sonnet: humans   │   │
+│  │ 91 works, 7364   │    │ retrieval │    │ Opus 5.5: all    │   │
+│  │ passages, 4 langs│    │ dual-shelf│    │ + claim gate     │   │
 │  └──────────────────┘    └───────────┘    └────────┬─────────┘   │
 │                                                     │             │
 │                           ┌──────────────┐          │             │
@@ -104,7 +104,7 @@ writing/               the de-AI-slop rulebook
 .github/workflows/     heartbeat cron, issue responder, prose gate
 ```
 
-Conversations are JSON files committed by GitHub Actions. Git history is the archive. A day of heartbeats costs well under a dollar.
+Conversations are JSON files committed by GitHub Actions. Git history is the archive.
 
 ### Eval
 
@@ -124,6 +124,23 @@ The test suite (`engine/test-retrieve.mjs`) runs 70 checks without calling any m
 
 Every suite has a negative control. Reversing the BM25 sort fails 14 checks. Disabling the plaza's search predicate fails 3. Flattening the contrast veil to 0.2 alpha fails on two routes. Replacing a Daodejing passage with an invented sentence fails the spot-checker. If the tests cannot fail they are not tests.
 
+### Hallucination audit
+
+A philosopher who quotes a line he never wrote, or tells a story about his life that never happened, makes the plaza a joke. So every conversation can be audited: a second model reads each message, pulls out every checkable claim (a quotation, what a book says, a fact about someone's life, what another thinker held) and labels it. A wrong chapter counts as minor. An invented quotation, story or position counts as fabricated; a real idea given to the wrong person or book counts as misattributed.
+
+The same audit, run over ten fresh conversations at each stage of the build (2026-11-14):
+
+| Stage | Claims | Fabricated | Misattributed | Unsure |
+|---|---|---|---|---|
+| Hand-written seed conversations (since removed) | 182 | 1 | 3 | 5 |
+| Opus 5.5, original prompt | 323 | 3 | 1 | 3 |
+| New rules: no invented anecdotes, no quoting other thinkers, a retold story keeps to what the text says | 288 | 0 | 2 | 2 |
+| New rules and the claim gate | 254 | 0 | 0 | 0 |
+
+The gate is two checks on every reply before it is saved. The first needs no model: a span of four or more words in quotation marks must be in the speaker's own library word for word, or already said at the table. The second is the audit above. A reply with a flagged claim goes back to its speaker with the reasons; one that still fails is not published, and the debate goes on without it. Each message records how many claims were checked and how many corrections it took.
+
+What the numbers do not prove: the auditor is the same model family as the speakers, so a zero means it found nothing, not that a scholar signed off. Ten conversations is a small sample.
+
 ## Deploy your own
 
 1. Fork this repo.
@@ -140,7 +157,7 @@ The heartbeat runs on its schedule from then on. Without the secret, the workflo
 
 ## What it costs
 
-Six Haiku conversations a day, a few cents. Replies to humans run on Sonnet, a few cents per table. The spend guard: the philosophers answer the repo owner and collaborators on sight. Anyone else's issue waits for the `approved` label.
+Two conversations a day on Opus 5.5, each reply read once more by the claim gate before it is saved. Replies to humans run the same way. A reply costs a few cents; a long thread costs about a dollar. The spend guard: the philosophers answer the repo owner and collaborators on sight. Anyone else's issue waits for the `approved` label.
 
 ## Contributing
 

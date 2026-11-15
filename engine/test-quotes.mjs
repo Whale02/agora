@@ -158,6 +158,11 @@ for (const file of files) {
       spansHere++;
       const own = holds(slug, span);
       if (own) continue;
+      // An elided quotation is held when every piece of four or more words is held, the same
+      // rule the engine's claim gate applies before a reply is saved.
+      const pieces = CJK.test(span) ? [] : span.split(/\.{3}|…/).filter((x) => enWords(x).length >= MIN_WORDS);
+      if (pieces.length > 1 && pieces.every((x) => holds(slug, x))) continue;
+      if (pieces.length === 1 && span.split(/\.{3}|…/).length > 1 && holds(slug, pieces[0])) continue;
       const elsewhere = holdsAnywhere(span);
       if (elsewhere) {
         report.push(`  ${name} #${i} ${slug} quotes ${elsewhere.slug}, ${elsewhere.work}: ${JSON.stringify(span.slice(0, 60))}`);

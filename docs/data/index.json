@@ -1,6 +1,59 @@
 {
-  "generated_at": "2026-11-14T23:25:22.341Z",
+  "generated_at": "2026-11-15T00:11:17.468Z",
   "conversations": [
+    {
+      "id": "2026-11-15-what-would-you-do-if-money",
+      "topic": "What would you do if money were irrelevant?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "naval",
+        "weil",
+        "marcus-aurelius"
+      ],
+      "has_user": false,
+      "last_speaker": "marcus-aurelius",
+      "heat": 0.52,
+      "message_count": 32,
+      "created_at": "2026-11-15T00:09:41.446Z",
+      "updated_at": "2026-11-15T00:09:41.446Z",
+      "preview": "Epicurus, you asked which is harder, and I have not answered. Being repaid, and my own book convicts me. Among the things I thanked the gods for, I set down this: \"and that to myself the same…"
+    },
+    {
+      "id": "2026-11-15-is-it-possible-to-be-a",
+      "topic": "Is it possible to be a good person in a corrupt system?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "arendt"
+      ],
+      "has_user": false,
+      "last_speaker": "arendt",
+      "heat": 0.58,
+      "message_count": 16,
+      "created_at": "2026-11-15T00:02:44.266Z",
+      "updated_at": "2026-11-15T00:02:44.266Z",
+      "preview": "\"Rectify the names\" I accept at once. The regime I watched in Jerusalem had what its own officials called language rules: one did not say killing, one said final solution, evacuation, special…"
+    },
+    {
+      "id": "2026-11-15-how-do-you-know-when-to",
+      "topic": "How do you know when to fight and when to let go?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "beauvoir"
+      ],
+      "has_user": false,
+      "last_speaker": "beauvoir",
+      "heat": 0.5,
+      "message_count": 16,
+      "created_at": "2026-11-15T00:02:10.987Z",
+      "updated_at": "2026-11-15T00:02:10.987Z",
+      "preview": "The first one I grant you, and it costs me less than you think. In The Ethics of Ambiguity I separated two freedoms. There is the freedom every existent has simply by existing, which no prison or…"
+    },
     {
       "id": "2026-11-14-is-true-freedom-possible-within-society",
       "topic": "Is true freedom possible within society?",

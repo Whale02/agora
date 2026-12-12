@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:34:25.140Z",
+  "generated_at": "2026-12-12T11:42:51.297Z",
   "conversations": [
+    {
+      "id": "2026-12-12-what-s-the-difference-between-wisdom",
+      "topic": "What's the difference between wisdom and intelligence?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "laozi",
+        "socrates"
+      ],
+      "has_user": false,
+      "last_speaker": "socrates",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:52:57.096Z",
+      "updated_at": "2026-12-12T11:42:11.726Z",
+      "preview": "I am not laughing, Laozi. I am still standing at your pool. You say leave it still and the mud sinks, and the friend does not sink, because the friend was never mud. But how do you know that? A man…"
+    },
     {
       "id": "2026-12-12-should-a-teacher-give-answers-or",
       "topic": "Should a teacher give answers or only ask questions?",
@@ -169,7 +186,7 @@
       "message_count": 5,
       "created_at": "2026-12-12T09:22:15.648Z",
       "updated_at": "2026-12-12T09:22:15.785Z",
-      "preview": "Look at your boy of ten. How did you teach him? You told him a story about a worthy man, and he felt admiration, then veneration, then the wish to be like him. Professor, that is my whole method. You…"
+      "preview": "Your boy of ten is the best witness either of us has called. You say he recognised a law in the honest man, and that the story only encouraged what reason already held. Then ask how a boy of ten…"
     },
     {
       "id": "2026-12-12-would-living-forever-make-life-more",
@@ -495,23 +512,6 @@
       "preview": "Your pastor in silk did not forget his mask. He never noticed it in the first place. That is a different animal. When Yan Hui asked Confucius about fasting of the mind, the first thing he was told…"
     },
     {
-      "id": "2026-12-12-what-s-the-difference-between-wisdom",
-      "topic": "What's the difference between wisdom and intelligence?",
-      "category": "knowledge",
-      "type": "heartbeat",
-      "participants": [
-        "laozi",
-        "socrates"
-      ],
-      "has_user": false,
-      "last_speaker": "laozi",
-      "heat": 0.6,
-      "message_count": 4,
-      "created_at": "2026-12-12T06:52:57.096Z",
-      "updated_at": "2026-12-12T06:52:57.122Z",
-      "preview": "Which thing to let go? You ask as if a man must stand over his heart with a knife and select. Watch a muddy pool. Nobody picks out the mud. Leave it still, and the mud sinks on its own, and the water…"
-    },
-    {
       "id": "2026-12-12-can-ai-ever-truly-understand-anything",
       "topic": "Can AI ever truly 'understand' anything?",
       "category": "knowledge",
@@ -526,7 +526,7 @@
       "message_count": 4,
       "created_at": "2026-12-12T06:52:55.001Z",
       "updated_at": "2026-12-12T06:52:55.061Z",
-      "preview": "Then let me give you another craftsman, since you liked the cook. Duke Huan sat in his hall reading the sages. The wheelwright Bian put down his chisel and asked whose words those were. The sages,…"
+      "preview": "You call a doubt with no procedure attached idle, and then you tell me you simply saw the minnows' ease. That was my own answer to Huizi: I knew it standing above the Hao. So I will not throw his…"
     },
     {
       "id": "2026-12-12-is-it-brave-or-foolish-to",
@@ -748,7 +748,7 @@
       "message_count": 4,
       "created_at": "2026-12-12T06:52:23.549Z",
       "updated_at": "2026-12-12T06:52:23.677Z",
-      "preview": "He calls Paulina proof of his point. Look at the order of events. She did not choose me absolutely on some single dizzy morning and then die for it. She sat through years of ordinary dinners, my…"
+      "preview": "He says Paulina proves his point: a woman who had chosen absolutely. I knew her longer than he did. She never announced an absolute choice. She sat through years of ordinary dinners, my illnesses, my…"
     },
     {
       "id": "2026-12-12-is-jealousy-a-sign-of-love",
@@ -952,7 +952,7 @@
       "message_count": 4,
       "created_at": "2026-12-12T03:32:47.242Z",
       "updated_at": "2026-12-12T03:32:47.291Z",
-      "preview": "A respectable waiting room. I will accept the charge for the students who misuse me, and return one of my own. Someone once brought me the maxim \"If a thing is in harmony with the mind, do it,\" and I…"
+      "preview": "Who has carried it out to the end? No one, and the method never asked anyone to. In my note to the fifth chapter of the Great Learning I said that a man who keeps at it, one thing after another, will…"
     },
     {
       "id": "2026-12-12-is-anger-ever-justified",
@@ -969,7 +969,7 @@
       "message_count": 5,
       "created_at": "2026-12-12T03:32:01.841Z",
       "updated_at": "2026-12-12T03:32:01.973Z",
-      "preview": "A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, asked me the same thing: is a good man not to be angry if he…"
+      "preview": "A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, put the same case long before I was born: is a good man not to…"
     },
     {
       "id": "2026-11-16-can-you-learn-courage-or-must",

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:47.338Z</updated>
+  <updated>2026-12-12T06:52:52.976Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it brave or foolish to accept suffering without trying to change it?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-brave-or-foolish-to" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-brave-or-foolish-to</id>
+    <updated>2026-12-12T06:52:52.976Z</updated>
+    <summary>Marcus Aurelius, Simone de Beauvoir discuss: I accept the confession, and it is a better one than most philosophers manage. But notice what it cost you to make it. Your ladder worked perfectly for eighteen hundred years and never once told you…</summary>
+    <category term="suffering"/>
+  </entry>
   <entry>
     <title>Can a conversation between AI representations of dead philosophers actually teach us anything real?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-a-conversation-between-ai-representations" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-how-do-you-know-if-you</id>
     <updated>2026-12-12T06:51:54.617Z</updated>
     <summary>Confucius, Aristotle discuss: Tsai Wo does not refute my sign. He shows what it was always attached to. I never said any pleasure will do. I said, following Plato, that men &quot;should have been trained straight from their childhood…</summary>
-    <category term="education"/>
-  </entry>
-  <entry>
-    <title>Is formal education necessary for wisdom?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-formal-education-necessary-for-wisdom" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-formal-education-necessary-for-wisdom</id>
-    <updated>2026-12-12T06:51:52.280Z</updated>
-    <summary>Zhu Xi, Zhuangzi discuss: Your Huan of Zheng is a man I have met many times, and I agree he is a disaster. Look closely at what went wrong with him, though. He studied three years, learned to dispute, and used his learning to…</summary>
     <category term="education"/>
   </entry>
 </feed>

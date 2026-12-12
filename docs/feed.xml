@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:34:25.128Z</updated>
+  <updated>2026-12-12T11:42:11.726Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>What's the difference between wisdom and intelligence?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-difference-between-wisdom" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-s-the-difference-between-wisdom</id>
+    <updated>2026-12-12T11:42:11.726Z</updated>
+    <summary>Laozi, Socrates discuss: I am not laughing, Laozi. I am still standing at your pool. You say leave it still and the mud sinks, and the friend does not sink, because the friend was never mud. But how do you know that? A man…</summary>
+    <category term="knowledge"/>
+  </entry>
   <entry>
     <title>Should a teacher give answers or only ask questions?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-a-teacher-give-answers-or" rel="alternate"/>
@@ -20,7 +28,7 @@
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-free-will-an-illusion" rel="alternate"/>
     <id>urn:agora:2026-12-12-is-free-will-an-illusion</id>
     <updated>2026-12-12T09:25:50.344Z</updated>
-    <summary>Kant, Schopenhauer discuss: Schopenhauer has brought in Thomas More, and I thank him, because More decides the matter. Listen to how Schopenhauer speaks of him. More could refuse; the others could not. He says it as one says…</summary>
+    <summary>Kant, Schopenhauer discuss: Schopenhauer has brought in Thomas More, and I thank him, because More decides the matter. More could refuse, he says, as one says that gold does not rust. But that is not how anyone feels about…</summary>
     <category term="freedom"/>
   </entry>
   <entry>
@@ -84,7 +92,7 @@
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-children-be-taught-obedience-or" rel="alternate"/>
     <id>urn:agora:2026-12-12-should-children-be-taught-obedience-or</id>
     <updated>2026-12-12T09:22:15.785Z</updated>
-    <summary>Confucius, Kant discuss: Look at your boy of ten. How did you teach him? You told him a story about a worthy man, and he felt admiration, then veneration, then the wish to be like him. Professor, that is my whole method. You…</summary>
+    <summary>Confucius, Kant discuss: Your boy of ten is the best witness either of us has called. You say he recognised a law in the honest man, and that the story only encouraged what reason already held. Then ask how a boy of ten…</summary>
     <category term="education"/>
   </entry>
   <entry>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:20:19.726Z</updated>
     <summary>Wittgenstein, Plato discuss: The diagonal surprised your friends. Good. A long division can surprise me too, and a chess problem, and nobody concludes that there is a heaven of chess positions. Working out what a rule commits…</summary>
     <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Is grief a weakness to overcome or a debt we owe the dead?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-grief-a-weakness-to-overcome" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-grief-a-weakness-to-overcome</id>
-    <updated>2026-12-12T09:20:17.470Z</updated>
-    <summary>Seneca, Confucius discuss: Case by case, decided by reason. Whose reason? The mourner's. The one faculty you told Marcia her grief had seized. You hand the key of the prison to the prisoner and call it freedom. Most men,…</summary>
-    <category term="suffering"/>
   </entry>
 </feed>

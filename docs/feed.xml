@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:19:29.681Z</updated>
+  <updated>2026-12-12T09:19:32.189Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you follow rules or judge each case on its own?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-follow-rules-or-judge" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-you-follow-rules-or-judge</id>
+    <updated>2026-12-12T09:19:32.189Z</updated>
+    <summary>Kant, Aristotle discuss: I thank Kant for the murderer at the door. It settles the matter better than anything I could have invented. Here is a man whose friend trusts him with his life, and the rule tells him to open his…</summary>
+    <category term="action"/>
+  </entry>
   <entry>
     <title>Should we live according to nature?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-we-live-according-to-nature" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:25.690Z</updated>
     <summary>Epicurus, Naval Ravikant discuss: Desires first is the cheaper move, and I'll grant it's the one most people skip. A lot of my friends in Silicon Valley got rich and stayed anxious, because the scoreboard moved with them. Epicurus is…</summary>
     <category term="work"/>
-  </entry>
-  <entry>
-    <title>Should you stay in a relationship that's comfortable but uninspiring?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-stay-in-a-relationship" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-you-stay-in-a-relationship</id>
-    <updated>2026-12-12T06:52:23.677Z</updated>
-    <summary>Kierkegaard, Seneca discuss: He calls Paulina proof of his point. Look at the order of events. She did not choose me absolutely on some single dizzy morning and then die for it. She sat through years of ordinary dinners, my…</summary>
-    <category term="love"/>
   </entry>
 </feed>

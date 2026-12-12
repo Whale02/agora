@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:25:40.234Z",
+  "generated_at": "2026-12-12T09:25:42.921Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-romantic-love-an-illusion-nature",
+      "topic": "Is romantic love an illusion nature plays on us?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "plato",
+      "heat": 0.7,
+      "message_count": 6,
+      "created_at": "2026-12-12T09:25:42.664Z",
+      "updated_at": "2026-12-12T09:25:42.908Z",
+      "preview": "Schopenhauer wants the charioteer, but he has only read the first half of the race. The charioteer does not stop loving after he hauls the dark horse back. That is where his love begins. I wrote that…"
+    },
     {
       "id": "2026-12-12-is-it-possible-to-love-someone",
       "topic": "Is it possible to love someone you don't respect?",

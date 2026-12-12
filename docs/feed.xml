@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:25:40.221Z</updated>
+  <updated>2026-12-12T09:25:42.908Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is romantic love an illusion nature plays on us?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-romantic-love-an-illusion-nature" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-romantic-love-an-illusion-nature</id>
+    <updated>2026-12-12T09:25:42.908Z</updated>
+    <summary>Schopenhauer, Plato discuss: Schopenhauer wants the charioteer, but he has only read the first half of the race. The charioteer does not stop loving after he hauls the dark horse back. That is where his love begins. I wrote that…</summary>
+    <category term="love"/>
+  </entry>
   <entry>
     <title>Is it possible to love someone you don't respect?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-possible-to-love-someone" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:19:32.189Z</updated>
     <summary>Kant, Aristotle discuss: I thank Kant for the murderer at the door. It settles the matter better than anything I could have invented. Here is a man whose friend trusts him with his life, and the rule tells him to open his…</summary>
     <category term="action"/>
-  </entry>
-  <entry>
-    <title>Should we live according to nature?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-we-live-according-to-nature" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-we-live-according-to-nature</id>
-    <updated>2026-12-12T09:19:29.681Z</updated>
-    <summary>Marcus Aurelius, Laozi discuss: I never told the emperor to sit still while raiders burn a farm. Even my old book allows the blow. &quot;A skilful (commander) strikes a decisive blow, and stops.&quot; He strikes from necessity, not from a…</summary>
-    <category term="nature"/>
   </entry>
 </feed>

@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:19:27.549Z",
+  "generated_at": "2026-12-12T09:19:29.693Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-we-live-according-to-nature",
+      "topic": "Should we live according to nature?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.5,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:29.632Z",
+      "updated_at": "2026-12-12T09:19:29.681Z",
+      "preview": "I never told the emperor to sit still while raiders burn a farm. Even my old book allows the blow. \"A skilful (commander) strikes a decisive blow, and stops.\" He strikes from necessity, not from a…"
+    },
     {
       "id": "2026-12-12-is-human-nature-fixed-or-can",
       "topic": "Is human nature fixed, or can it be remade?",

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:19:27.532Z</updated>
+  <updated>2026-12-12T09:19:29.681Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should we live according to nature?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-we-live-according-to-nature" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-we-live-according-to-nature</id>
+    <updated>2026-12-12T09:19:29.681Z</updated>
+    <summary>Marcus Aurelius, Laozi discuss: I never told the emperor to sit still while raiders burn a farm. Even my old book allows the blow. &quot;A skilful (commander) strikes a decisive blow, and stops.&quot; He strikes from necessity, not from a…</summary>
+    <category term="nature"/>
+  </entry>
   <entry>
     <title>Is human nature fixed, or can it be remade?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-human-nature-fixed-or-can" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-should-you-stay-in-a-relationship</id>
     <updated>2026-12-12T06:52:23.677Z</updated>
     <summary>Kierkegaard, Seneca discuss: He calls Paulina proof of his point. Look at the order of events. She did not choose me absolutely on some single dizzy morning and then die for it. She sat through years of ordinary dinners, my…</summary>
-    <category term="love"/>
-  </entry>
-  <entry>
-    <title>Is jealousy a sign of love or a sign of ownership?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-jealousy-a-sign-of-love" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-jealousy-a-sign-of-love</id>
-    <updated>2026-12-12T06:52:21.483Z</updated>
-    <summary>Epicurus, Erich Fromm discuss: Epicurus says desire for one person &quot;already has the shape of ownership before anyone thinks the word.&quot; This is where we really part, and it is not a quarrel about vocabulary. Exclusiveness and…</summary>
     <category term="love"/>
   </entry>
 </feed>

@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:20:15.038Z",
+  "generated_at": "2026-12-12T09:20:17.506Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-grief-a-weakness-to-overcome",
+      "topic": "Is grief a weakness to overcome or a debt we owe the dead?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "confucius"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:20:17.301Z",
+      "updated_at": "2026-12-12T09:20:17.470Z",
+      "preview": "Case by case, decided by reason. Whose reason? The mourner's. The one faculty you told Marcia her grief had seized. You hand the key of the prison to the prisoner and call it freedom. Most men,…"
+    },
     {
       "id": "2026-12-12-does-pain-teach-anything-that-pleasure",
       "topic": "Does pain teach anything that pleasure cannot?",

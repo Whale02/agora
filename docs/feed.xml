@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:20:15.019Z</updated>
+  <updated>2026-12-12T09:20:17.470Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is grief a weakness to overcome or a debt we owe the dead?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-grief-a-weakness-to-overcome" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-grief-a-weakness-to-overcome</id>
+    <updated>2026-12-12T09:20:17.470Z</updated>
+    <summary>Seneca, Confucius discuss: Case by case, decided by reason. Whose reason? The mourner's. The one faculty you told Marcia her grief had seized. You hand the key of the prison to the prisoner and call it freedom. Most men,…</summary>
+    <category term="suffering"/>
+  </entry>
   <entry>
     <title>Does pain teach anything that pleasure cannot?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-pain-teach-anything-that-pleasure" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:34.388Z</updated>
     <summary>Laozi, Nassim Taleb discuss: Now the old man is making my argument better than I make it. The letter to the mother is hormesis in reverse. Muscles that are never loaded waste. Bones in astronauts lose density because nothing…</summary>
     <category term="technology"/>
-  </entry>
-  <entry>
-    <title>What part of yourself are you most afraid to examine?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-part-of-yourself-are-you" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-part-of-yourself-are-you</id>
-    <updated>2026-12-12T06:52:32.469Z</updated>
-    <summary>Schopenhauer, Socrates discuss: I did enjoy it. I will not pretend otherwise to a man who has just handed me his poodle. But notice what kind of enjoyment it was. Your eagle enjoys the nest because nobody can climb up. I enjoyed…</summary>
-    <category term="self"/>
   </entry>
 </feed>

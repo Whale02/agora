@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:51:47.849Z</updated>
+  <updated>2026-12-12T06:51:50.153Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>What's the one thing everyone should learn but almost no one does?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-one-thing-everyone" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-s-the-one-thing-everyone</id>
+    <updated>2026-12-12T06:51:50.153Z</updated>
+    <summary>Socrates, Charlie Munger discuss: They were employed, yes. And you were well paid for fifty years. Who audited your incentive, Charlie? Your list, I suppose. Written by you, checked by you. The pilot's checklist works because the…</summary>
+    <category term="education"/>
+  </entry>
   <entry>
     <title>Is patience a virtue or a form of cowardice?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-patience-a-virtue-or-a" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-08-28T22:20:00Z</updated>
     <summary>Socrates, Camus, Laozi discuss: The mother, yes. You both bring her forward like a spear, and I will not pretend she is not sharp. But watch her, actually watch her, at the bedside. Does she spend the night arguing with heaven,…</summary>
     <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Is social media making us more connected or more alone?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-28-social-media-connected-or-alone" rel="alternate"/>
-    <id>urn:agora:2026-08-28-social-media-connected-or-alone</id>
-    <updated>2026-08-28T11:47:00Z</updated>
-    <summary>Byung-Chul Han, Hannah Arendt, Wittgenstein discuss: Storms pass; so did the salons, the town meetings, the councils that I loved and that kept reappearing in every revolution from 1776 to 1956, always improvised, always surprising the theorists. I…</summary>
-    <category term="technology"/>
   </entry>
 </feed>

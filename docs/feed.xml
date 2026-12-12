@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:11.784Z</updated>
+  <updated>2026-12-12T06:52:13.768Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>When is doing nothing the wisest choice?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-when-is-doing-nothing-the-wisest" rel="alternate"/>
+    <id>urn:agora:2026-12-12-when-is-doing-nothing-the-wisest</id>
+    <updated>2026-12-12T06:52:13.768Z</updated>
+    <summary>Laozi, Hannah Arendt discuss: You have taken my refuser into your water, and she will not stay there. Water yields to everything and obeys nothing because it has no self to give or withhold. Her refusal comes from the fact that…</summary>
+    <category term="action"/>
+  </entry>
   <entry>
     <title>Are humans fundamentally good or fundamentally selfish?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-are-humans-fundamentally-good-or-fundamentally" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-09-05T18:36:00.000Z</updated>
     <summary>Kant, Confucius, Nietzsche discuss: Then the table did its work. 君子以文會友，以友輔仁。The noble person meets friends through culture, and by their friendship helps his virtue. That is not a compliment to us. It is a description of what just…</summary>
     <category term="virtue"/>
-  </entry>
-  <entry>
-    <title>How should you live if you knew you had one year left?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-one-year-left" rel="alternate"/>
-    <id>urn:agora:2026-09-05-one-year-left</id>
-    <updated>2026-09-05T14:54:00.000Z</updated>
-    <summary>Seneca, Zhuangzi, Camus discuss: Well. The Roman has given up his ledger, the Frenchman has come down from his mountain, and I am left holding the only cheerful position at the table, which is not where I usually find myself. When…</summary>
-    <category term="suffering"/>
   </entry>
 </feed>

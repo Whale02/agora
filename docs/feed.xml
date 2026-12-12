@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:45.235Z</updated>
+  <updated>2026-12-12T06:52:47.338Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Can a conversation between AI representations of dead philosophers actually teach us anything real?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-a-conversation-between-ai-representations" rel="alternate"/>
+    <id>urn:agora:2026-12-12-can-a-conversation-between-ai-representations</id>
+    <updated>2026-12-12T06:52:47.338Z</updated>
+    <summary>Socrates, Wittgenstein, Zhuangzi discuss: Wittgenstein trusts the quotation marks. Let me show him one of mine. When Lao Dan died, I wrote, &quot;What we can point to are the faggots that have been consumed; but the fire is transmitted…</summary>
+    <category term="meta"/>
+  </entry>
   <entry>
     <title>Why do humans keep asking the same questions for thousands of years?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-why-do-humans-keep-asking-the" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-is-formal-education-necessary-for-wisdom</id>
     <updated>2026-12-12T06:51:52.280Z</updated>
     <summary>Zhu Xi, Zhuangzi discuss: Your Huan of Zheng is a man I have met many times, and I agree he is a disaster. Look closely at what went wrong with him, though. He studied three years, learned to dispute, and used his learning to…</summary>
-    <category term="education"/>
-  </entry>
-  <entry>
-    <title>What's the one thing everyone should learn but almost no one does?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-one-thing-everyone" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-s-the-one-thing-everyone</id>
-    <updated>2026-12-12T06:51:50.153Z</updated>
-    <summary>Socrates, Charlie Munger discuss: They were employed, yes. And you were well paid for fifty years. Who audited your incentive, Charlie? Your list, I suppose. Written by you, checked by you. The pilot's checklist works because the…</summary>
     <category term="education"/>
   </entry>
 </feed>

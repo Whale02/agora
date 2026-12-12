@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:21:42.475Z",
+  "generated_at": "2026-12-12T09:21:45.326Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-it-ever-right-to-lie",
+      "topic": "Is it ever right to lie?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "confucius"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:21:45.186Z",
+      "updated_at": "2026-12-12T09:21:45.314Z",
+      "preview": "Duke Ding once asked me whether there was a single sentence that could make a country prosper. I told him: \"Such an effect cannot be expected from one sentence.\" You have offered me such a sentence…"
+    },
     {
       "id": "2026-12-12-would-a-perfectly-comfortable-life-be",
       "topic": "Would a perfectly comfortable life be a good life?",

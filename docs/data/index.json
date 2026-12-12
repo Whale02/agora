@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:21:45.326Z",
+  "generated_at": "2026-12-12T09:21:47.636Z",
   "conversations": [
+    {
+      "id": "2026-12-12-does-a-good-intention-excuse-a",
+      "topic": "Does a good intention excuse a bad result?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:21:47.453Z",
+      "updated_at": "2026-12-12T09:21:47.622Z",
+      "preview": "On upbringing you have landed a real blow, and I will not dodge it. Yes, virtue depends on being raised well, in a city with good laws, and some men are not. That is why my Ethics ends by handing the…"
+    },
     {
       "id": "2026-12-12-is-it-ever-right-to-lie",
       "topic": "Is it ever right to lie?",

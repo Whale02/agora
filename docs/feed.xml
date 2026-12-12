@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:21:45.314Z</updated>
+  <updated>2026-12-12T09:21:47.622Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Does a good intention excuse a bad result?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-a-good-intention-excuse-a" rel="alternate"/>
+    <id>urn:agora:2026-12-12-does-a-good-intention-excuse-a</id>
+    <updated>2026-12-12T09:21:47.622Z</updated>
+    <summary>Kant, Aristotle discuss: On upbringing you have landed a real blow, and I will not dodge it. Yes, virtue depends on being raised well, in a city with good laws, and some men are not. That is why my Ethics ends by handing the…</summary>
+    <category term="virtue"/>
+  </entry>
   <entry>
     <title>Is it ever right to lie?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-ever-right-to-lie" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:55.061Z</updated>
     <summary>Wittgenstein, Zhuangzi discuss: Then let me give you another craftsman, since you liked the cook. Duke Huan sat in his hall reading the sages. The wheelwright Bian put down his chisel and asked whose words those were. The sages,…</summary>
     <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Is it brave or foolish to accept suffering without trying to change it?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-brave-or-foolish-to" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-brave-or-foolish-to</id>
-    <updated>2026-12-12T06:52:52.976Z</updated>
-    <summary>Marcus Aurelius, Simone de Beauvoir discuss: I accept the confession, and it is a better one than most philosophers manage. But notice what it cost you to make it. Your ladder worked perfectly for eighteen hundred years and never once told you…</summary>
-    <category term="suffering"/>
   </entry>
 </feed>

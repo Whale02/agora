@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:22:22.668Z</updated>
+  <updated>2026-12-12T09:25:40.221Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it possible to love someone you don't respect?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-possible-to-love-someone" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-possible-to-love-someone</id>
+    <updated>2026-12-12T09:25:40.221Z</updated>
+    <summary>Kierkegaard, Aristotle discuss: The mother is a good witness, so let us question her properly. Kierkegaard says she loved the child before there was anything in him to respect. True. But ask why. In the Rhetoric I gave a plain…</summary>
+    <category term="love"/>
+  </entry>
   <entry>
     <title>Should a philosopher have to live by their own philosophy?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-a-philosopher-have-to-live" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-should-we-live-according-to-nature</id>
     <updated>2026-12-12T09:19:29.681Z</updated>
     <summary>Marcus Aurelius, Laozi discuss: I never told the emperor to sit still while raiders burn a farm. Even my old book allows the blow. &quot;A skilful (commander) strikes a decisive blow, and stops.&quot; He strikes from necessity, not from a…</summary>
-    <category term="nature"/>
-  </entry>
-  <entry>
-    <title>Is human nature fixed, or can it be remade?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-human-nature-fixed-or-can" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-human-nature-fixed-or-can</id>
-    <updated>2026-12-12T09:19:27.532Z</updated>
-    <summary>Zhu Xi, Nietzsche discuss: The child at the well. Mencius chose his example well, a small child, no enemy, no rival, nothing at stake. Of course the hand goes out. Now change one detail. Make the child the son of the man who…</summary>
     <category term="nature"/>
   </entry>
 </feed>

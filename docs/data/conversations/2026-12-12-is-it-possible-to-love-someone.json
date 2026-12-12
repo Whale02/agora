@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-12-is-it-possible-to-love-someone",
+  "topic": "Is it possible to love someone you don't respect?",
+  "category": "love",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "kierkegaard",
+    "aristotle"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T09:25:40.084Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kierkegaard",
+      "content": "Possible? My dear reader, it is the ordinary case. Respect is a verdict. It weighs a man's qualities, sets them on the scale, and pronounces him worthy. Love has never waited for that verdict, and the lovers know it better than anyone, though they will not admit it.\n\nIn Stages on Life's Way I let a young man stand up at a banquet and ask the one question every lover avoids: \"In what, then, consists the lovable? This is my question; but unfortunately, no one has been able to tell me.\" Listen to a man explain why he loves a woman. He begins with her eyes, her wit, her good heart, a list any notary could draw up. Then the list runs out and he ends with \"that inexplicable something I do not know how to explain\". If love were respect, the list would be enough. It never is. The list is what he says afterwards to justify a thing that had already happened.\n\nSo yes, one can love a person one does not respect, and I will go further. The love that matters most begins exactly where respect fails. Anyone can be fond of the admirable; the pagans managed that, and called it friendship, two good men wishing each other well for their goodness. Christ sat down with publicans and sinners, people no respectable man would be seen beside. The command is to love the neighbour, and the neighbour is the man in front of you, with his weak chin and his debts and his lies, and not the improved edition you would consent to esteem.\n\nAristotle will tell me that the friend is another self, loved for his virtue. Very well. Then tell me what becomes of your love on the day your friend stops being virtuous. If it leaves when the merit leaves, it was a contract, and a contract is a thing one respects.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Training in Christianity, The Moral",
+          "The Moment, By Way of Introduction",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:40.084Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "Kierkegaard has proved that lovers cannot give an account of themselves. I accept that. Lovers are bad witnesses in their own case, as patients are about their own illness. It does not follow that there is no account to give.\n\nStart with the word, since he has used it loosely. In the Rhetoric I defined it: \"Let loving, then, be defined as wishing for anyone the things which we believe to be good, for his sake but not for our own, and procuring them for him as far as lies in our power.\" Look at what this requires. To wish a man his good I must have some view of what his good is, and of what he is. If I think him a liar and a coward, then wishing him well means wishing him honest and brave, which means wishing him different from what he is. That is something, and a mother does it for a wayward son every day. But it is a strained love, and in the Ethics I said why. Most attachments are for pleasure or for use. The young man at the banquet who cannot say what he loves in Lalage loves the pleasure of her company, and when the pleasure goes, so does he.\n\nNow to his challenge: what happens when the friend stops being good? I answered this in the ninth book. You do not drop him at once. You owe him more help in recovering his character than you would owe him in recovering his money, because character is the greater and more proper part of friendship. If he becomes incurably bad, you part, and even then you keep some regard for what he was. So my friendship survives the loss of merit for a time, and it survives as an effort to restore the merit. That is not a contract. A contract does not try to repair the other party.\n\nWhat I deny is that love can rest permanently on contempt. In the Rhetoric I noted that people feel shame before those whom they respect, and that new friends are easy to please, \"for they have only seen what is best in them\". Love that wants nothing better for its object, and sees nothing in him to esteem, is closer to indulgence. The flatterer gives that kind of love freely.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Rhetoric, Book II",
+          "Rhetoric, Book II",
+          "Rhetoric, Book II",
+          "Rhetoric, Book II",
+          "Politics, Book II, Chapter V",
+          "Rhetoric, Book II"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:40.084Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kierkegaard",
+      "content": "Notice what Aristotle has done. He has defined love as wishing a man good, and then defined the good, and now love has a syllabus. My young man at the banquet saw this coming: \"For if one should make answer, with Plato, that one is to love what is good, one has in taking this single step exceeded the bounds of the erotic.\" You have stepped out of love and into ethics, and you call the room you are standing in by the old name.\n\nI grant that his ethics is admirable. The friend who works harder to save your character than your money is a rare man, and I would be glad of him. But look at the shape of it. You love the friend as a physician loves a case. While he can be cured, you treat him. If he is incurable, you discharge him, with a kind word about what he used to be. The banquet speaker put the harder case in one line: \"now suppose Lalage is not beautiful and he yet loved her!\" Put good in place of beautiful and you have the whole question, and your answer to it is that he should part from her politely.\n\nI will tell you about a girl I was engaged to. When I broke it off I played the scoundrel on purpose, for weeks, so that she would despise me and the break would cost her less. It did not work. She begged me not to go, and her father came to my rooms to plead for her. She had every reason to stop respecting me and she did not stop loving me, and I have never once thought her love was mere indulgence. It asked something terrible of her and nothing at all of my merit.\n\nThat is the love I mean, and Christianity commands it, which no pagan would dream of doing. You cannot be commanded to esteem a man; esteem follows his qualities. You can be commanded to love him, because love is a deed of the one who loves. The flatterer gives nothing. The one who loves the contemptible man and keeps telling him the truth gives everything, and gets no credit from Aristotle for it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:40.084Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "I am sorry for the girl. But I think your story proves my side. You performed the scoundrel for some weeks. She had known you for a year or more before that. She weighed a short performance against a long acquaintance and judged, correctly, that the performance was false. That is not love without respect. That is respect that refused to be fooled. In the Rhetoric I said men esteem \"those who admire them and those whom they admire\", and I added that this is especially so with lovers. Her esteem for you outlasted your attempt to destroy it. You ought to be flattered, and from your tone I suspect you are.\n\nNow the physician. You say I treat a fallen friend as a case. Yes, and what else would you have me do? Leave him to his vices and call my inaction love? A friend, as I put it, \"is one who loves and is loved in return\". When I try to recover a friend's character I am treating him as a man who can still be recovered, someone who can choose. That is the highest regard one man can pay another. Contempt, in the strict sense, is to judge a man worthless and to stop expecting anything from him.\n\nAnd here is where I think you agree with me without wanting to. Your neighbour, whom you are commanded to love, the liar with the debts: why love him at all? Because, you will say, he is a soul standing before God, of infinite worth whatever he has done. Then you hold him in the highest possible esteem. You have only moved it from his conduct to his nature. I would call that respect, and so, I suspect, would he.\n\nSo my answer is this. You can love a man whose deeds you do not respect, as a father loves a son who has gone wrong. You cannot love a man in whom you see nothing worth respecting, because loving is wishing him his good, and you cannot wish good to what you think has none.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Rhetoric, Book II",
+          "Rhetoric, Book II",
+          "Rhetoric, Book II",
+          "Poetics, Chapter 19",
+          "Poetics, Chapter 14",
+          "Politics, Book V, Chapter XI"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:40.084Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kierkegaard",
+      "content": "Aristotle is a fine lawyer. He has taken the word respect, which in this question means esteem for what a man has made of himself, and stretched it until it covers every human being alike. If I must respect the thief and the saint equally, simply as men, then respect has stopped being a judgment and become a gift. I have no quarrel with the gift. I only point out that the gift has a better name, and it is love.\n\nHis other condition gives him away. A friend loves \"and is loved in return\". So his love is a circle drawn around equals who repay each other, and outside the circle stand the people who cannot repay: the drunk, the ungrateful, the man who will take your help and despise you for it. In Training in Christianity I described the way respectable people help such a man. First they explain his afflictions as God's punishment. Or they begin by \"asking him that question which condemns him and flatters our own righteousness, before helping him.\" That question is the audit. Is there something in you worth my effort? Aristotle has made the audit a condition of loving, and he calls this the highest regard one man can pay another.\n\nThe one who invites the heavy laden does not ask it. He does not wait to find the good in them. He loves them first, and if any good grows in them afterwards, it grows because they were loved, not the other way round. Your mother with the wayward son knows this. She did not find something worth respecting and then love it. She loved him from the cradle, before there was anything in him to respect, and she is still doing it.\n\nSo I hold to my answer. Respect is earned and love is given, and a person who loves only where he has first found merit has never loved anyone he did not, in some corner, admire. That is pleasant. It is also the easiest thing in the world.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Stages on Life's Way, In Vino Veritas (the Banquet)",
+          "Training in Christianity, The Pause",
+          "Training in Christianity, The Invitation",
+          "Fear and Trembling, Preliminary Expectoration"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:40.084Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "The mother is a good witness, so let us question her properly. Kierkegaard says she loved the child before there was anything in him to respect. True. But ask why. In the Rhetoric I gave a plain reason: men are fond \"of those who flatter and love them, of honor, and of children; for the last are their own work.\" In the Ethics I made the same point about benefactors, who love the people they have helped more than they are loved back, as a poet loves his poems. The mother loves what she is making. Her love looks forward to the man she hopes he will become, and she labours at it. Take away that hope and that labour and what remains is not a purer love. It is grief.\n\nSo his unconditioned love turns out to have an aim after all. He told us so himself: the good grows in them because they were loved. I agree completely. Then love is the cause and esteem is the effect it is trying to produce. A love that does not care whether the effect ever comes, that is content for the beloved to stay a liar and a drunk, has stopped wishing him his good.\n\nNow try the question from the other side, which neither of us has done. Would you wish to be loved by someone who did not respect you? Who looked at you, saw nothing worth esteeming, and loved you anyway, as an exercise of his own virtue? I think most people would find that the coldest thing in the world. They would rather be argued with as an equal than embraced as a charity case. And the girl you told us about, if I may, did not want to be loved from above either. She wanted the man she had judged worth marrying to stay.\n\nMy answer stands, and I will make it as plain as I can. You may love a person whose present conduct you do not respect, provided your love is working to give you something to respect. Love that has given up on that is pity, or habit, or the lover's love of his own generosity, and it does the beloved very little good.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Rhetoric, Book II",
+          "Rhetoric, Book I",
+          "Politics, Book V, Chapter XI",
+          "Rhetoric, Book II",
+          "Metaphysics, Book II",
+          "Rhetoric, Book II"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:40.084Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:25:40.221Z",
+  "message_count": 6
+}

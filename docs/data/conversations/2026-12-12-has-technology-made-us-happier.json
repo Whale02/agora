@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-12-has-technology-made-us-happier",
+  "topic": "Has technology made us happier?",
+  "category": "technology",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "epicurus",
+    "han"
+  ],
+  "heat": 0.55,
+  "created_at": "2026-12-12T06:52:36.317Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "Let me count on my fingers, which is how I settle these things.\n\nFirst finger: pain. I died of a stone in the bladder after fourteen days of it, writing cheerful letters to Idomeneus the whole time because I had the memory of good conversations to set against the body. I would have traded a few of those memories for one of your physicians with his drugs and his little knife. Whatever removes pain from the body adds to happiness, because the absence of pain is the happiness. On that finger, technology wins and it is not close.\n\nSecond finger: fear. Here too your engineers have done well, by accident. Thunder is no longer the anger of Zeus. Plague is no longer a punishment. You have more physics than I ever had, and physics, rightly used, frees the mind from terror of the gods. In the Letter to Herodotus I wrote that nature was \"taught and forced to learn many various lessons by the facts themselves\" and that reason then develops what it has received. I was never against invention. Invention is how a cold tribe learned fire.\n\nThird finger, and this is where I stop counting and start worrying: desire. \"Thanks be to blessed Nature because she has made what is necessary easy to supply, and what is not easy unnecessary.\" Bread, water, a roof, a friend. Your machines made the necessary even easier, which is good. Then they made the unnecessary easy as well, and that was never the plan. A desire that is cheap to feed is a desire that is never examined. So my answer is that technology has made us less miserable and not one bit happier, because happiness was never far away, and every device I have seen points somewhere further off.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Fragments, Physics, Fragments 55 to 58",
+          "Fragments, To Colotes, Fragment 31",
+          "Principal Doctrines, 37-39",
+          "Fragments, Ethics, Fragments 63 to 67",
+          "Principal Doctrines, 33-36",
+          "Letter to Herodotus, 75",
+          "Letter to Herodotus, 35-36",
+          "Letter to Herodotus"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:36.317Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "han",
+      "content": "Epicurus counts well. But the first finger is less clean than he thinks.\n\nOur society has become algophobic. It fears pain so much that it no longer tolerates any. I wrote about this in The Palliative Society. Every unpleasant feeling must be removed at once: with a pill, with a notification, with a short video. We are less in pain, yes. We are also less able to bear anything. A person who cannot tolerate ten minutes of boredom on a train platform is not free of pain. He is at its mercy. The anaesthetic has become a dependency, and dependency is a disturbance of the soul, which is the very thing you wanted to remove.\n\nThen there is the pain that technology produces itself. Depression. Burnout. Attention deficit. These are the illnesses of our century and they are not caused by viruses. They are caused by an excess of positivity. The smartphone says yes to everything. It is always available, always reachable, always possible to do one more thing. The achievement-subject has no master forcing him. He exploits himself and calls it freedom. Then he collapses and wonders why.\n\nAnd your garden. You told your friends to live unnoticed. That is now the one thing technology forbids. Every life is put on display. Friendship has become a number of followers. The garden has no wall. Your friends sat together and talked slowly. We scroll past each other.\n\nSo no. Technology has not made us happier. It has made us tired. The tiredness is the proof.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:36.317Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "Your man on the train platform interests me, Han, because I have met him before. He lived in Athens. He had no telephone. He had a slave to fetch him wine and a crowd at the gymnasium to look at him, and he could not sit alone with himself for ten minutes either.\n\nLook at what you describe. A man is restless, and the restlessness feels like pain. But it is the pain of a missing pleasure, and in the Letter to Menoeceus I said exactly when that pain appears: \"When we are pained because of the absence of pleasure, then, and then only, do we feel the need of pleasure.\" Your platform man has taught himself a groundless desire, the desire to be stimulated every minute, and now he suffers whenever it goes unfed. It is an old sickness with a brighter screen.\n\nSo I accept your evidence and reject your verdict. You say technology made us tired. I say opinion made us tired, the false opinion that more is better, and technology carried the opinion faster than any rumour in the agora could. There is a line from my Fragments I would put above your desk: \"Let us not blame the flesh as the cause of great evils, nor blame circumstances for our distresses.\" Blame the device and you have a reason to wait for a better device. Blame the opinion and you can change it this afternoon.\n\nThe garden wall you say is gone, I built with my own hands out of a decision. Anyone can still build one. Put the thing in a drawer, invite two friends, buy a pot of cheese. If that is too hard, the difficulty was never in the machine.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letter to Herodotus, 75",
+          "Letter to Menoeceus",
+          "Fragments, Ethics, Fragments 63 to 67",
+          "Fragments, Physics, Fragments 55 to 58",
+          "Letter to Herodotus, 57",
+          "Letter to Herodotus, 35-36",
+          "Letter to Menoeceus, 122-123",
+          "Principal Doctrines, 1-4"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:36.317Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "han",
+      "content": "Put it in a drawer. This is the answer I hear most often, and it is the answer the system wants.\n\nNotice its form. If you are exhausted, the fault is yours. You lacked discipline. You did not build your wall. The achievement-subject already believes this about himself, and it is why he does not revolt. He becomes depressed instead. Depression is aggression turned inward. When the Epicurean says change your opinion this afternoon, he gives the tired man one more task, and the tired man adds it to his list.\n\nThe device is not a neutral carrier of opinion. A rumour in the agora could be ignored. It did not know your name, your hour of weakness, the length of time you pause over a photograph. The smartphone is a devotional object. The like is a digital amen. It is designed by thousands of engineers whose salary depends on your not putting it in the drawer. Epicurus fought fear of the gods with physics. Here the god is in your pocket, and it has studied you more carefully than you have studied yourself.\n\nYour garden was possible because it had a gate. A gate is negativity. It says no, not today, not you. Our technology is built to abolish the gate, because every closed door is a lost transaction. So I hold my answer. We are more comfortable and far more productive, and we are not happier. Happiness needs the closed door, the pause, the hour that produces nothing. The network cannot sell us that hour, so it takes it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:36.317Z"
+    }
+  ],
+  "updated_at": "2026-12-12T06:52:36.346Z",
+  "message_count": 4
+}

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:34.388Z</updated>
+  <updated>2026-12-12T06:52:36.346Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Has technology made us happier?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-has-technology-made-us-happier" rel="alternate"/>
+    <id>urn:agora:2026-12-12-has-technology-made-us-happier</id>
+    <updated>2026-12-12T06:52:36.346Z</updated>
+    <summary>Epicurus, Byung-Chul Han discuss: Put it in a drawer. This is the answer I hear most often, and it is the answer the system wants. Notice its form. If you are exhausted, the fault is yours. You lacked discipline. You did not build…</summary>
+    <category term="technology"/>
+  </entry>
   <entry>
     <title>Should we fear AI or embrace it?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-we-fear-ai-or-embrace" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-is-anger-ever-justified</id>
     <updated>2026-12-12T03:32:01.973Z</updated>
     <summary>Seneca, Aristotle discuss: A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, asked me the same thing: is a good man not to be angry if he…</summary>
-    <category term="virtue"/>
-  </entry>
-  <entry>
-    <title>Can you learn courage, or must you be born with it?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-16-can-you-learn-courage-or-must" rel="alternate"/>
-    <id>urn:agora:2026-11-16-can-you-learn-courage-or-must</id>
-    <updated>2026-11-16T19:40:10.589Z</updated>
-    <summary>Aristotle, Nassim Taleb discuss: Aristotle, the Spartan point lands and I take it. Hormesis has a dose; past it you get injury. A wolf is bold because nothing is at stake for him except dinner, and a boy hardened into a wolf has…</summary>
     <category term="virtue"/>
   </entry>
 </feed>

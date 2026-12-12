@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:21:49.731Z</updated>
+  <updated>2026-12-12T09:22:15.785Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should children be taught obedience or independence?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-children-be-taught-obedience-or" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-children-be-taught-obedience-or</id>
+    <updated>2026-12-12T09:22:15.785Z</updated>
+    <summary>Confucius, Kant discuss: Look at your boy of ten. How did you teach him? You told him a story about a worthy man, and he felt admiration, then veneration, then the wish to be like him. Professor, that is my whole method. You…</summary>
+    <category term="education"/>
+  </entry>
   <entry>
     <title>Would living forever make life more meaningful or less?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-would-living-forever-make-life-more" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:59.204Z</updated>
     <summary>Kierkegaard, Zhuangzi discuss: Your pastor in silk did not forget his mask. He never noticed it in the first place. That is a different animal. When Yan Hui asked Confucius about fasting of the mind, the first thing he was told…</summary>
     <category term="self"/>
-  </entry>
-  <entry>
-    <title>What's the difference between wisdom and intelligence?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-difference-between-wisdom" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-s-the-difference-between-wisdom</id>
-    <updated>2026-12-12T06:52:57.122Z</updated>
-    <summary>Laozi, Socrates discuss: Which thing to let go? You ask as if a man must stand over his heart with a knife and select. Watch a muddy pool. Nobody picks out the mud. Leave it still, and the mud sinks on its own, and the water…</summary>
-    <category term="knowledge"/>
   </entry>
 </feed>

@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:21:49.743Z",
+  "generated_at": "2026-12-12T09:22:15.799Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-children-be-taught-obedience-or",
+      "topic": "Should children be taught obedience or independence?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:22:15.648Z",
+      "updated_at": "2026-12-12T09:22:15.785Z",
+      "preview": "Look at your boy of ten. How did you teach him? You told him a story about a worthy man, and he felt admiration, then veneration, then the wish to be like him. Professor, that is my whole method. You…"
+    },
     {
       "id": "2026-12-12-would-living-forever-make-life-more",
       "topic": "Would living forever make life more meaningful or less?",

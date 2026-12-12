@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:27.714Z",
+  "generated_at": "2026-12-12T06:52:29.874Z",
   "conversations": [
+    {
+      "id": "2026-12-12-does-democracy-actually-produce-good-decisions",
+      "topic": "Does democracy actually produce good decisions?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "plato",
+        "arendt"
+      ],
+      "has_user": false,
+      "last_speaker": "arendt",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:29.753Z",
+      "updated_at": "2026-12-12T06:52:29.863Z",
+      "preview": "Plato says that if politics has no blueprint, then there are no good decisions, only ones we like. That is the either/or I have spent my life refusing. Between knowing the Good and mere preference…"
+    },
     {
       "id": "2026-12-12-is-privacy-a-right-or-a",
       "topic": "Is privacy a right or a luxury?",

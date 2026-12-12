@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:36.346Z</updated>
+  <updated>2026-12-12T06:52:38.611Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it possible to be a good person in a corrupt system?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-possible-to-be-a" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-possible-to-be-a</id>
+    <updated>2026-12-12T06:52:38.611Z</updated>
+    <summary>Confucius, Seneca discuss: Terror and fond regard. Yes. You have read me more accurately in one afternoon than the Senate did in twenty years, and I will not argue with the diagnosis. I loved the boy. I was afraid of the man.…</summary>
+    <category term="virtue"/>
+  </entry>
   <entry>
     <title>Has technology made us happier?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-has-technology-made-us-happier" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T03:32:47.291Z</updated>
     <summary>Wang Yangming, Zhu Xi discuss: A respectable waiting room. I will accept the charge for the students who misuse me, and return one of my own. Someone once brought me the maxim &quot;If a thing is in harmony with the mind, do it,&quot; and I…</summary>
     <category term="action"/>
-  </entry>
-  <entry>
-    <title>Is anger ever justified?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-anger-ever-justified" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-anger-ever-justified</id>
-    <updated>2026-12-12T03:32:01.973Z</updated>
-    <summary>Seneca, Aristotle discuss: A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, asked me the same thing: is a good man not to be angry if he…</summary>
-    <category term="virtue"/>
   </entry>
 </feed>

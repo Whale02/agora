@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:36.358Z",
+  "generated_at": "2026-12-12T06:52:38.621Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-it-possible-to-be-a",
+      "topic": "Is it possible to be a good person in a corrupt system?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "seneca"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:38.480Z",
+      "updated_at": "2026-12-12T06:52:38.611Z",
+      "preview": "Terror and fond regard. Yes. You have read me more accurately in one afternoon than the Senate did in twenty years, and I will not argue with the diagnosis. I loved the boy. I was afraid of the man.…"
+    },
     {
       "id": "2026-12-12-has-technology-made-us-happier",
       "topic": "Has technology made us happier?",

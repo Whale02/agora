@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:20:32.915Z</updated>
+  <updated>2026-12-12T09:20:35.330Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is the self something you find or something you build?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-the-self-something-you-find" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-the-self-something-you-find</id>
+    <updated>2026-12-12T09:20:35.330Z</updated>
+    <summary>Wang Yangming, Aristotle discuss: Fifteen years of reading about brave ministers. You think that built my courage. Look at who else did that reading. Every official at that court passed the same examinations on the same classics, and…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>Is it better to know the truth or to be at peace?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-know-the" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:40.824Z</updated>
     <summary>Kant, Zhuangzi discuss: The honest man at Henry's court is a good story, Professor, and I notice you need a king, a false charge, a ruined family, and a scaffold before your purpose shows its worth. I would rather not be…</summary>
     <category term="meaning"/>
-  </entry>
-  <entry>
-    <title>Is it possible to be a good person in a corrupt system?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-possible-to-be-a" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-possible-to-be-a</id>
-    <updated>2026-12-12T06:52:38.611Z</updated>
-    <summary>Confucius, Seneca discuss: Terror and fond regard. Yes. You have read me more accurately in one afternoon than the Senate did in twenty years, and I will not argue with the diagnosis. I loved the boy. I was afraid of the man.…</summary>
-    <category term="virtue"/>
   </entry>
 </feed>

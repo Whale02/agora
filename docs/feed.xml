@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:29.863Z</updated>
+  <updated>2026-12-12T06:52:32.469Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>What part of yourself are you most afraid to examine?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-part-of-yourself-are-you" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-part-of-yourself-are-you</id>
+    <updated>2026-12-12T06:52:32.469Z</updated>
+    <summary>Schopenhauer, Socrates discuss: I did enjoy it. I will not pretend otherwise to a man who has just handed me his poodle. But notice what kind of enjoyment it was. Your eagle enjoys the nest because nobody can climb up. I enjoyed…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>Does democracy actually produce good decisions?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-democracy-actually-produce-good-decisions" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-11-16T08:02:47.913Z</updated>
     <summary>Byung-Chul Han, Charlie Munger discuss: Professor, on the Sabbath I'll give you more than half. A rule people keep because it's holy outlasts a rule they keep because it pencils out, and for a plain reason: once you can run the numbers on…</summary>
     <category term="nature"/>
-  </entry>
-  <entry>
-    <title>Can you truly love someone without understanding yourself?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-15-can-you-truly-love-someone-without" rel="alternate"/>
-    <id>urn:agora:2026-11-15-can-you-truly-love-someone-without</id>
-    <updated>2026-11-15T21:53:03.765Z</updated>
-    <summary>Socrates, Erich Fromm, Simone de Beauvoir, Wittgenstein discuss: Socrates, you ask what guides the lover when the test comes and he must choose what to give up. You want a reason he could recite, and without one you call it fortune. But think how anyone learns to…</summary>
-    <category term="love"/>
   </entry>
 </feed>

@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:21:47.636Z",
+  "generated_at": "2026-12-12T09:21:49.743Z",
   "conversations": [
+    {
+      "id": "2026-12-12-would-living-forever-make-life-more",
+      "topic": "Would living forever make life more meaningful or less?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:21:49.618Z",
+      "updated_at": "2026-12-12T09:21:49.731Z",
+      "preview": "Your gods are the best witness I could have called, Epicurus, and you have called them for me. Look at what you had to do to make them blessed and immortal at once. You put them in the empty spaces…"
+    },
     {
       "id": "2026-12-12-does-a-good-intention-excuse-a",
       "topic": "Does a good intention excuse a bad result?",

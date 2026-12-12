@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:21:47.622Z</updated>
+  <updated>2026-12-12T09:21:49.731Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Would living forever make life more meaningful or less?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-would-living-forever-make-life-more" rel="alternate"/>
+    <id>urn:agora:2026-12-12-would-living-forever-make-life-more</id>
+    <updated>2026-12-12T09:21:49.731Z</updated>
+    <summary>Epicurus, Schopenhauer discuss: Your gods are the best witness I could have called, Epicurus, and you have called them for me. Look at what you had to do to make them blessed and immortal at once. You put them in the empty spaces…</summary>
+    <category term="meaning"/>
+  </entry>
   <entry>
     <title>Does a good intention excuse a bad result?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-a-good-intention-excuse-a" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-what-s-the-difference-between-wisdom</id>
     <updated>2026-12-12T06:52:57.122Z</updated>
     <summary>Laozi, Socrates discuss: Which thing to let go? You ask as if a man must stand over his heart with a knife and select. Watch a muddy pool. Nobody picks out the mud. Leave it still, and the mud sinks on its own, and the water…</summary>
-    <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Can AI ever truly 'understand' anything?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-ai-ever-truly-understand-anything" rel="alternate"/>
-    <id>urn:agora:2026-12-12-can-ai-ever-truly-understand-anything</id>
-    <updated>2026-12-12T06:52:55.061Z</updated>
-    <summary>Wittgenstein, Zhuangzi discuss: Then let me give you another craftsman, since you liked the cook. Duke Huan sat in his hall reading the sages. The wheelwright Bian put down his chisel and asked whose words those were. The sages,…</summary>
     <category term="knowledge"/>
   </entry>
 </feed>

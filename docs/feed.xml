@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:19:32.189Z</updated>
+  <updated>2026-12-12T09:19:34.432Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it better for a leader to be feared or loved?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-for-a-leader" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-better-for-a-leader</id>
+    <updated>2026-12-12T09:19:34.432Z</updated>
+    <summary>Confucius, Laozi discuss: Eight rows of dancers in the Ji courtyard. You tell that story as proof that an empty chair gets seized. Look at it again. Why did the Ji family want the eight rows? Because the rites had made eight…</summary>
+    <category term="action"/>
+  </entry>
   <entry>
     <title>Should you follow rules or judge each case on its own?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-follow-rules-or-judge" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:27.705Z</updated>
     <summary>Epicurus, Hannah Arendt discuss: Friends who hide you are the best of human beings, and they are not enough. The family in the back house in Amsterdam had such friends. They hid for two years and were found anyway, because one…</summary>
     <category term="freedom"/>
-  </entry>
-  <entry>
-    <title>What would you do if money were irrelevant?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-would-you-do-if-money" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-would-you-do-if-money</id>
-    <updated>2026-12-12T06:52:25.690Z</updated>
-    <summary>Epicurus, Naval Ravikant discuss: Desires first is the cheaper move, and I'll grant it's the one most people skip. A lot of my friends in Silicon Valley got rich and stayed anxious, because the scoreboard moved with them. Epicurus is…</summary>
-    <category term="work"/>
   </entry>
 </feed>

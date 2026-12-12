@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-12-is-jealousy-a-sign-of-love",
+  "topic": "Is jealousy a sign of love or a sign of ownership?",
+  "category": "love",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "epicurus",
+    "fromm"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T06:52:21.454Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "A sign of love, yes. I will concede that at once, and it is the worst thing I can say about this kind of love.\n\nCount it out with me. The jealous man lies awake. He watches doors. He reads a letter twice for what it does not say. Every one of these is a pain, and every one comes from a desire he has let grow without a boundary: the desire that one particular person belong to him, see no one else, and keep wanting him forever. Is that desire natural? Perhaps, in its first spark. Is it necessary? No man ever died for lack of it. A desire that is neither necessary nor limited is the kind I told my friends to cut back, because it can never be filled and so never stops hurting.\n\nLook at how this passion is built. In the Sayings I put it bluntly: \"Remove sight, association and contact, and the passion of love is at an end.\" A feeling that lives on seeing and touching naturally fears every rival who might also see and touch. Jealousy belongs to it the way smoke belongs to a fire. You cannot have the one without breathing the other.\n\nFriendship is different, and this is the point I would press on Fromm. At Lampsacus I had Hermarchus, Themista, Pythocles and a crowd of others, and I never once wished one of them to love me alone. A friend gains when your friend gains another friend. So if the question is what jealousy proves, it proves you have chosen the kind of love that comes with a guard dog. Choose friendship and you can let the dog go.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Fragments, To Colotes, Fragment 31",
+          "Letter to Pythocles, 98",
+          "Letter to Pythocles",
+          "Fragments, To a boy or girl, Fragment 35",
+          "Vatican Sayings, Sayings XVIII to XXIII",
+          "Fragments, Ethics, Fragments 63 to 67",
+          "Letter to Pythocles, 119",
+          "Principal Doctrines, 40"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:21.454Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "fromm",
+      "content": "Epicurus calls jealousy love's smoke. I would call it love's counterfeit, and the difference matters to anyone sitting in my consulting room at two in the morning with a partner's phone in their hand.\n\nAsk the jealous person what exactly they are afraid of losing. The answer is almost never the other person's happiness. It is their own position: my wife, my girlfriend, the one who chose me and therefore proves my worth. That is the language of having. The beloved has become an asset, and like every asset she can be stolen, lose value, or be taken by a competitor who bid higher. In The Art of Loving I described how modern people approach love as they approach the market, looking for the best package their own exchange value can buy. Jealousy is what that bargain feels like from the inside. It is the anxiety of an owner, and owners are always anxious.\n\nSo I agree with half of what Epicurus says. Yes, this passion breeds jealousy. Where I disagree is the word love. Love as I understand it is an activity: care, responsibility, respect, knowledge of the other person as they are. Respect, at its root, means to look at someone and want them to grow in their own way, for their own sake, and not for mine. A person who loves in that sense can feel the sting of loss, certainly. Grief is not jealousy. But the wish to fence the other person in, to make sure no one else gets to see and touch, contradicts respect at its root.\n\nAnd I am suspicious of the garden. Epicurus solves the problem of jealousy by declining the risk of passionate love altogether. That is an old route out of anxiety: withdraw, need less, let no single person matter too much. It works. It is also a way of never learning the art.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:21.454Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "Fromm has drawn a lovely portrait of a love that wants the other to grow in their own way and asks nothing for itself. I know that love well. In my school we called it friendship. He has taken my word, given it to the passion, and then complained that the passion does not behave like my word.\n\nThink about who actually asks your question. Nobody wonders whether they are jealous of an old friend. They ask because they lay awake next to someone, or wished they could. That is the passion I described, the one that ends when sight and contact end, and it is the one that produces the guard dog. Fromm says the jealous person is an owner. Fine. But the owning was not an accident that crept into a pure feeling. Desire for one body, one face, one attention that must be yours and not another's, already has the shape of ownership before anyone thinks the word.\n\nI gave my friends a single test for every desire: \"what will happen to me, if the object of my desire is accomplished and what if it is not?\" Run it here. If the jealous lover gets what he wants, he has a person under watch, and he must keep watching. If he does not get it, he has a wound. Both outcomes hurt. A desire that hurts when it wins is one the wise man trims, and he does not need a theory of art to trim it.\n\nAs for the garden being a hiding place: I paid for my friends' bread and wrote to their children. Among the Sayings I left this: \"All friendship is desirable in itself, though it starts from the need of help.\" I withdrew from one dangerous way of needing people, and kept the people. Fromm wants to cure the fever with practice. I say most people would do better to lower the temperature first.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letter to Menoeceus",
+          "Vatican Sayings, Sayings XVIII to XXIII",
+          "Letter to Pythocles",
+          "Principal Doctrines, 9-12",
+          "Vatican Sayings, Sayings XIV to XVII",
+          "Vatican Sayings, Sayings LXIX to LXXIII",
+          "Letter to Pythocles",
+          "Letter to Menoeceus"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:21.454Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "fromm",
+      "content": "Epicurus says desire for one person \"already has the shape of ownership before anyone thinks the word.\" This is where we really part, and it is not a quarrel about vocabulary.\n\nExclusiveness and possession are different things. In The Art of Loving I wrote about erotic love as the most deceptive form of love precisely because it is exclusive. It is a craving for union with one person, and it can be mistaken for possession very easily. But two people can choose each other, sleep only with each other, build a life together, and still each stand as a whole person who is not the property of the other. I have seen such marriages. They are rare. They are rare the way good violinists are rare, because the thing takes years of practice, and nobody in our culture is taught to practice it.\n\nNow watch what jealousy does in a couple. The husband sees his wife laugh at a colleague's joke and feels something drop in his stomach. One kind of man asks himself what he is afraid of, and finds an old fear of being left, which is his to work on. Another kind checks her messages, demands names, sulks until she promises never to laugh like that again. The second man is managing an asset. Both had the same spark. What he did with it tells you which mode he lives in.\n\nSo my answer is plain. Jealousy, when it governs behavior, is a sign of ownership every time, and the jealous person who calls it proof of love is lying to himself. Epicurus would cure this by keeping people out of the fire. I think that leaves them unable to love anyone they might lose, which is a very tranquil way of being poor. Better to feel the fear, admit it belongs to you, and refuse to make the other person pay for it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:21.454Z"
+    }
+  ],
+  "updated_at": "2026-12-12T06:52:21.483Z",
+  "message_count": 4
+}

@@ -298,7 +298,7 @@
       "aristotle",
       "beauvoir"
     ],
-    "used": false
+    "used": true
   },
   {
     "question": "What's more important: being kind or being honest?",
@@ -348,7 +348,7 @@
       "plato",
       "beauvoir"
     ],
-    "used": false
+    "used": true
   },
   {
     "question": "What would you say to someone who feels their life is pointless?",
@@ -408,7 +408,7 @@
       "zhuxi",
       "taleb"
     ],
-    "used": false
+    "used": true
   },
   {
     "question": "When is doing nothing the wisest choice?",

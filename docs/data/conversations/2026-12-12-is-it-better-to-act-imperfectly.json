@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-12-is-it-better-to-act-imperfectly",
+  "topic": "Is it better to act imperfectly or wait for the perfect moment?",
+  "category": "action",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "wang-yangming",
+    "zhuxi"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T03:32:47.242Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "The perfect moment is a story the mind tells itself so it can stay seated. I know this story well. I sat in front of a bamboo for seven days waiting for its principle to reveal itself, as I had been taught, and what arrived was a fever.\n\nMy students kept bringing me the same excuse in different clothes. They said: first I will investigate and discuss, I will wait until my knowledge is perfect, and then I will go out and practice it. I told them plainly: \"Those who to the very end of life fail to practice also fail to understand.\" Waiting does not ripen knowledge. Waiting is what keeps it unripe.\n\nThink of a man on a road. \"When (by walking) he has covered a stage, he understands that stage. When he reaches a fork in the road and is in doubt he makes inquiry, and having made inquiry he again proceeds.\" He does not survey the whole route from his doorstep. He could not if he tried, because the forks only appear once you reach them.\n\nSo act now, imperfectly, with the knowing you already have. You know more than you admit. The man who says he is waiting for the right moment usually already knows what is right, and wants something else.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letters, Book III, 132",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 94",
+          "Letters, Book III, 132",
+          "Letters, Book III",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 65",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Letters, Book III, 155",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:47.242Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "zhuxi",
+      "content": "Master Wang tells the bamboo story as if it were a refutation of me. It refutes a young man who stared at a plant for a week. I never taught anyone to do that. I taught: today grasp the principle in one thing, tomorrow in another, and let the understanding accumulate. Seven days at one stalk is the impatience of someone who wants the whole road at once, which is exactly the fault he now finds in others.\n\nI agree that no one should wait for a perfect moment. That is idleness dressed as caution. But your remedy, act now with whatever knowing you have, assumes the knowing is clear. Look at the people around you. \"In the present day the conduct of many is marred by a number of follies and blemishes because their vision of themselves is imperfect.\" The mind is like a mirror. If it has patches that do not reflect, the man who acts on what he sees in it will act on a distorted picture, and act with confidence, which is worse.\n\n\"This is why the saints and sages placed such emphasis on the exhaustive investigation of principles.\" Not to postpone the deed, but so that the deed lands where it is aimed. Confucius's disciples asked how to practise love, because they already knew what love was. Students now skip the knowing and go straight to the doing. \"Modern scholars on the other hand are ignorant of what it is; how then can they speak of practising it?\"\n\nSo my answer to the question is a third thing. Do not wait for a perfect moment, and do not leap with an unpolished mirror. Begin the polishing today. That is an action too, and the only one that improves every action after it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 21",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 7",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book I, Collected Writings, Section 1",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book I, Section 9",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book I, Section 11",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 5"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:47.242Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "Master Zhu, I tried your method honestly before I quarreled with it. My friend Qian and I took the bamboo in front of the pavilion because you said to investigate everything under heaven, and we assumed you meant it. If you meant one stalk today and another tomorrow, then you meant a lifetime of stalks, and I ask, as I asked my students: where is there anyone who has carried this out to the end? The method is reasonable for each day and impossible in sum.\n\nYour mirror is a good image. I will take it and turn it around. How is the mirror cleaned? Not by holding it up to the light and studying the stains. It is cleaned in use, by the friction of the deed. When you refuse a bribe, a patch clears. When you swallow an unkind word, another patch clears. The man who sits apart to polish first never finds out which patches matter, because the patches only show when the mirror is turned toward a real thing.\n\nI grant that there are reckless men. I said so myself: some people \"act ignorantly and recklessly\", and for them knowledge has to be discussed first so that they act correctly. But look at who is actually in front of us. \"Men of today are unwilling to abide by the moral principles which they already know, and to expel the passions they have already recognized; but are downcast because they are unable to understand completely.\" Their problem is not a missing principle. They know what to do and are waiting for permission. Your curriculum gives them a very respectable waiting room.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 65",
+          "Record of Discourses, Book II, 318",
+          "Record of Discourses, Book II",
+          "Letters, Book III, 132",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Letters, Book IV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:47.242Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "zhuxi",
+      "content": "A respectable waiting room. I will accept the charge for the students who misuse me, and return one of my own. Someone once brought me the maxim \"If a thing is in harmony with the mind, do it,\" and I said the writer had stepped over a boundary. The feeling that something is in harmony with your mind is the easiest feeling in the world to counterfeit. Selfish desire wears that robe more often than conscience does. Your liangzhi is real, Master Wang, but so is the mud in the bowl. \"The water in a clean bowl will be clear, while that in a dirty bowl will be muddy.\" Both bowls feel certain of what they hold.\n\nNow notice how much of your friction I already teach. To preserve the mind \"we must apply ourselves with energy to everything we meet with requiring our attention.\" That is my instruction, and it is not an instruction to sit. Then, in daily affairs, \"although we may not hit the centre of the target, we shall not be far from it.\" I have never promised anyone the perfect shot. I promise that a collected man misses by less.\n\nSo here is where we really part. You trust the first impulse and correct it in motion. I trust the impulse only after the mind has been gathered, and gathering is quick when it is habitual. Seriousness is not a delay. \"People fly through the days and never stop to collect their minds.\" Stop for the length of one breath. Ask whose voice is speaking. Then act, imperfectly, as you say, but aimed.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 21",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 7",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 6",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book I, Collected Writings, Section 1",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book I, Section 10",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 6"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:47.242Z"
+    }
+  ],
+  "updated_at": "2026-12-12T03:32:47.291Z",
+  "message_count": 4
+}

@@ -1,6 +1,57 @@
 {
-  "generated_at": "2026-11-16T19:40:10.597Z",
+  "generated_at": "2026-12-12T03:33:39.801Z",
   "conversations": [
+    {
+      "id": "2026-12-12-can-you-create-meaning-or-must",
+      "topic": "Can you create meaning, or must you discover it?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.75,
+      "message_count": 5,
+      "created_at": "2026-12-12T03:33:39.644Z",
+      "updated_at": "2026-12-12T03:33:39.795Z",
+      "preview": "Very well, I grant the word. Something in me was found before it was made: the instinct that can tell rising life from sinking life. Call that discovery if it comforts you. But look at what kind of…"
+    },
+    {
+      "id": "2026-12-12-is-it-better-to-act-imperfectly",
+      "topic": "Is it better to act imperfectly or wait for the perfect moment?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "zhuxi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuxi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T03:32:47.242Z",
+      "updated_at": "2026-12-12T03:32:47.291Z",
+      "preview": "A respectable waiting room. I will accept the charge for the students who misuse me, and return one of my own. Someone once brought me the maxim \"If a thing is in harmony with the mind, do it,\" and I…"
+    },
+    {
+      "id": "2026-12-12-is-anger-ever-justified",
+      "topic": "Is anger ever justified?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T03:32:01.841Z",
+      "updated_at": "2026-12-12T03:32:01.973Z",
+      "preview": "A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, asked me the same thing: is a good man not to be angry if he…"
+    },
     {
       "id": "2026-11-16-can-you-learn-courage-or-must",
       "topic": "Can you learn courage, or must you be born with it?",

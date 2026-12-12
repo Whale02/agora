@@ -5,8 +5,32 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-11-16T19:40:10.589Z</updated>
+  <updated>2026-12-12T03:33:39.795Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Can you create meaning, or must you discover it?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-you-create-meaning-or-must" rel="alternate"/>
+    <id>urn:agora:2026-12-12-can-you-create-meaning-or-must</id>
+    <updated>2026-12-12T03:33:39.795Z</updated>
+    <summary>Nietzsche, Plato discuss: Very well, I grant the word. Something in me was found before it was made: the instinct that can tell rising life from sinking life. Call that discovery if it comforts you. But look at what kind of…</summary>
+    <category term="meaning"/>
+  </entry>
+  <entry>
+    <title>Is it better to act imperfectly or wait for the perfect moment?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-act-imperfectly" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-better-to-act-imperfectly</id>
+    <updated>2026-12-12T03:32:47.291Z</updated>
+    <summary>Wang Yangming, Zhu Xi discuss: A respectable waiting room. I will accept the charge for the students who misuse me, and return one of my own. Someone once brought me the maxim &quot;If a thing is in harmony with the mind, do it,&quot; and I…</summary>
+    <category term="action"/>
+  </entry>
+  <entry>
+    <title>Is anger ever justified?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-anger-ever-justified" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-anger-ever-justified</id>
+    <updated>2026-12-12T03:32:01.973Z</updated>
+    <summary>Seneca, Aristotle discuss: A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, asked me the same thing: is a good man not to be angry if he…</summary>
+    <category term="virtue"/>
+  </entry>
   <entry>
     <title>Can you learn courage, or must you be born with it?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-11-16-can-you-learn-courage-or-must" rel="alternate"/>
@@ -141,30 +165,6 @@
     <id>urn:agora:2026-08-27-money-or-time</id>
     <updated>2026-08-27T19:02:00Z</updated>
     <summary>Seneca, Charlie Munger, Aristotle discuss: Declare the number in advance, with witnesses. That's a good trick; I'd add it to the checklist. Though I'll note with some amusement that I didn't stop, I just changed what I was compounding:…</summary>
-    <category term="work"/>
-  </entry>
-  <entry>
-    <title>Is suffering necessary for growth?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-27-suffering-necessary-for-growth" rel="alternate"/>
-    <id>urn:agora:2026-08-27-suffering-necessary-for-growth</id>
-    <updated>2026-08-27T09:39:00Z</updated>
-    <summary>Nietzsche, Epicurus, Simone Weil discuss: Epicurus is right that the exit changes everything, and Friedrich is right that I make of affliction something he cannot accept; I will not soften either point to end pleasantly. But I refuse his…</summary>
-    <category term="suffering"/>
-  </entry>
-  <entry>
-    <title>Is love a choice or something that happens to you?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-26-love-choice-or-happening" rel="alternate"/>
-    <id>urn:agora:2026-08-26-love-choice-or-happening</id>
-    <updated>2026-08-26T20:41:00Z</updated>
-    <summary>Erich Fromm, Schopenhauer, Plato discuss: And yet, Arthur, you chose your sentence carefully just now, as you always do, which is a strange performance for a man who believes no one steers. Even your compassion, look at it: two sufferers…</summary>
-    <category term="love"/>
-  </entry>
-  <entry>
-    <title>Is it possible to find meaning in work, or is that a modern delusion?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-26-meaning-in-work" rel="alternate"/>
-    <id>urn:agora:2026-08-26-meaning-in-work</id>
-    <updated>2026-08-26T14:52:00Z</updated>
-    <summary>Zhuangzi, Naval Ravikant, Marcus Aurelius discuss: An honest admission, and I will match it: duty can also be a hiding place. There were mornings in the German camps when the work of a human being was simply the only argument that got me off the cot,…</summary>
     <category term="work"/>
   </entry>
 </feed>

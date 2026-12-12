@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-12-is-anger-ever-justified",
+  "topic": "Is anger ever justified?",
+  "category": "virtue",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "seneca",
+    "aristotle"
+  ],
+  "heat": 0.7,
+  "created_at": "2026-12-12T03:32:01.841Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "seneca",
+      "content": "No. Never once, and I say it as a man who has watched anger at closer range than most of you. I sat at the table of an emperor. I saw what a few words could do to a man who held the power of life and death and had no habit of waiting.\n\nThe defenders of anger always say the same thing: it is useful, it makes men ready to fight. I answered that in the first book of On Anger. By that reasoning drunkenness is useful too, and madness, since both make men bold. And then the line I would keep if I could keep only one: \"No man becomes braver through anger, except one who without anger would not have been brave at all: anger does not therefore come to assist courage, but to take its place.\"\n\nTest it the plain way. A good thing grows better as it grows larger. More justice is better justice, more courage is better courage. Nobody wants more anger. A thing that gets worse as it increases was never a good thing in small doses either, Lucilius. It was a poison you happened to survive.\n\nSo when someone wrongs you, correct him, punish him if the law requires it, defend the person he harmed. Do all of it. But do it the way a physician cuts, with a steady hand. You do not need the fever to perform the operation.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "On Anger, Book III, Chapter II",
+          "On the Firmness of the Wise Man, Chapter XII",
+          "On Anger, Book I, Chapter XIII",
+          "Letters to Lucilius (Epistulae Morales), Letter 22, On the futility of half-way measures",
+          "On Anger, Book II, Chapter XXIX",
+          "On Anger, Book II, Chapter XXVIII"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:01.841Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "Seneca's argument from increase proves too much. Apply it to fear. More fear is not better fear, so by his reasoning fear should be removed entirely, and then we have the rash man, who in the Ethics I call \"precipitate,\" eager before the danger and falling away when it arrives. The mean of a feeling is not a small dose of a poison. It is the feeling arranged correctly: at the right things, toward the right people, to the right degree, at the right time.\n\nLook at how anger is built. In the Rhetoric I note that \"anger is not aroused against what is just\". A man who is fairly punished does not rage at his judge. Anger is a response to being treated otherwise than one should be, which means it carries a judgment about justice inside it. The feeling is a perception, and perceptions can be accurate.\n\nNow consider the man who feels nothing when his family is insulted or his city wronged. In the fourth book of the Ethics I call that deficiency a fault. He looks calm, but he is slavish, because he puts up with what a free man would not put up with. Seneca, your physician with the steady hand still has to notice the wound. What tells him there is a wound to cut?\n\nSo yes, anger is sometimes justified, and the question worth asking is which angers. Mine is the harder road, I admit. Telling people to feel nothing is an easier instruction than telling them to feel rightly.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Nicomachean Ethics, Book III",
+          "Rhetoric, Book I",
+          "Rhetoric, Book II",
+          "Rhetoric, Book I",
+          "Nicomachean Ethics, Book III",
+          "Rhetoric, Book I",
+          "Nicomachean Ethics, Book III"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:01.841Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "seneca",
+      "content": "What tells the physician there is a wound? His eyes, Aristotle. His judgment. You have just handed me my own argument. If anger contains a judgment that a wrong was done, then keep the judgment and throw away the rest. The judgment is reason's work. The heat, the swelling, the wish to make him pay right now, that is the part I object to, and it is the part you cannot keep on a leash.\n\nYour slavish man who shrugs at an insult to his family is a straw man. I never asked anyone to shrug. I wrote that \"it is admirable and worthy conduct to stand forth as the defender of one’s parents, children, friends, and countrymen, at the call of duty itself\", and then I added the clause you skipped: by deliberate judgment, looking forward, not in a frenzy. The father who defends his son because it is right will still be defending him tomorrow. The father who defends him because his blood is up will be gone once the blood cools, or worse, he will hit the wrong man.\n\nAnd here is my real quarrel with your mean. You want anger at the right time, to the right degree. Who measures the degree while the anger is running? Anger is the one passion that takes the measuring instrument away first. I would rather keep the instrument and leave the passion at the door. \"The wise man will do his duty in all things without the help of any evil passion\". Nobody has to watch that auxiliary to make sure it does not change sides.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "On Anger, Book I, Chapter XIII",
+          "On Anger, Book II, Chapter XIII",
+          "Letters to Lucilius (Epistulae Morales), Letter 24, On despising death",
+          "On the Firmness of the Wise Man, Chapter X",
+          "On Anger, Book I, Chapter XII",
+          "Letters to Lucilius (Epistulae Morales), Letter 9, On philosophy and friendship"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:01.841Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "I grant you more than you expect. In the fourth book I wrote that \"human nature is more disposed to take than to forgo revenge\", and that the cross-grained are worse to live with than the phlegmatic. If I had to bet on which error a given man in a given street will make, I would bet with you. Most anger is excessive. That is an observation about men, though, and you have turned it into a definition of the feeling.\n\nYour objection about measuring is a good one, and it is the whole reason I say virtue is a habit. Nobody calculates the mean while the blood is rising. The good-tempered man did his measuring years ago, in a thousand small occasions, until the feeling itself arrives at the right size. The trained boxer does not decide how hard to strike in the instant either. His arm has already been taught. You propose to amputate the arm because untrained men swing wildly.\n\nAnd I doubt your amputation can be done. You say keep the judgment, drop the heat. But a man who judges that his child was struck, and feels nothing, has not judged it the way a father judges it. His judgment is a clerk's. The feeling is how the judgment takes hold of the whole man and moves him. I also said it is \"no easy matter to define how, and with what persons, and at what kind of things, and how long one ought to be angry\". Not easy. I never said impossible, and difficulty is no argument for removal.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Rhetoric, Book II",
+          "Politics, Book I, Chapter XIII",
+          "Rhetoric, Book I",
+          "Nicomachean Ethics, Book II",
+          "Politics, Book II, Chapter III",
+          "Nicomachean Ethics, Book IV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:01.841Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "seneca",
+      "content": "A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, asked me the same thing: is a good man not to be angry if he sees his father murdered? My answer has not changed. \"My father will be murdered: then I will defend him: he has been slain, then I will avenge him, not because I am grieved, but because it is my duty.\" You call that cold. I call it reliable. The son moved by duty is still moving on the tenth day, when the angry son has gone home to sleep it off.\n\nHere is what I think your trained boxer hides. The same man who rages at the murderer also rages \"if the hot water is not ready for his drink, if a glass be broken, or his shoe splashed with mud.\" You tell me habit will sort the right angers from the wrong ones. I have lived among powerful men, Aristotle, and I have yet to meet one whose anger knew the difference between a killer and a servant who brought the wine too slowly. The heat has one setting. Only reason has several.\n\nSo I will give you this much. The first jolt when you hear the news is not a choice, and I do not blame anyone for it. The sin begins in what you do next. My whole remedy is delay: give the judgment a day, hear both sides, ask whether you have done the same thing yourself. If something still needs doing after that, do it fully. By then you will not need the anger, and you will notice it has already left.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "On Anger, Book I, Chapter XII",
+          "On Anger, Book II, Chapter XIII",
+          "On Anger, Book I, Chapter XII",
+          "On Anger, Book I, Chapter XIV",
+          "On Anger, Book II, Chapter XXIX",
+          "On Anger, Book III, Chapter XIV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T03:32:01.841Z"
+    }
+  ],
+  "updated_at": "2026-12-12T03:32:01.973Z",
+  "message_count": 5
+}

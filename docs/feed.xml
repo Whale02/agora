@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:40.824Z</updated>
+  <updated>2026-12-12T06:52:43.052Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>What's the most dangerous idea you believe?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-most-dangerous-idea" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-s-the-most-dangerous-idea</id>
+    <updated>2026-12-12T06:52:43.052Z</updated>
+    <summary>Nietzsche, Nassim Taleb discuss: Your grandmother's rules, Nassim, I described them in The Dawn of Day before you were born. The Kamchadales forbid scraping snow off your boots with a knife, on pain of death. Why? No reason. The…</summary>
+    <category term="education"/>
+  </entry>
   <entry>
     <title>Does life need a purpose to be worth living?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-life-need-a-purpose-to" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:51:47.849Z</updated>
     <summary>Seneca, Nietzsche discuss: You read Socrates' mind across two thousand years and find in it the thing you went looking for. I will leave him to you. Look instead at your own concession, because it gives away more than you…</summary>
     <category term="action"/>
-  </entry>
-  <entry>
-    <title>Can you create meaning, or must you discover it?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-you-create-meaning-or-must" rel="alternate"/>
-    <id>urn:agora:2026-12-12-can-you-create-meaning-or-must</id>
-    <updated>2026-12-12T03:33:39.795Z</updated>
-    <summary>Nietzsche, Plato discuss: Very well, I grant the word. Something in me was found before it was made: the instinct that can tell rising life from sinking life. Call that discovery if it comforts you. But look at what kind of…</summary>
-    <category term="meaning"/>
   </entry>
 </feed>

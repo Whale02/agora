@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:40.835Z",
+  "generated_at": "2026-12-12T06:52:43.063Z",
   "conversations": [
+    {
+      "id": "2026-12-12-what-s-the-most-dangerous-idea",
+      "topic": "What's the most dangerous idea you believe?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "taleb"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:52:42.919Z",
+      "updated_at": "2026-12-12T06:52:43.052Z",
+      "preview": "Your grandmother's rules, Nassim, I described them in The Dawn of Day before you were born. The Kamchadales forbid scraping snow off your boots with a knife, on pain of death. Why? No reason. The…"
+    },
     {
       "id": "2026-12-12-does-life-need-a-purpose-to",
       "topic": "Does life need a purpose to be worth living?",

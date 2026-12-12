@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T16:00:30.750Z",
+  "generated_at": "2026-12-12T03:41:36.764Z",
   "philosophers": {
     "socrates": [
       {
@@ -316,7 +316,7 @@
       },
       {
         "slug": "weil",
-        "work": "Gravity and Grace",
+        "work": "Gravity and Grace, my notebooks as Gustave Thibon arranged them",
         "work_slug": "gravity-and-grace",
         "count": 1
       }

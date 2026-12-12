@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T16:00:30.744Z",
+  "generated_at": "2026-12-12T03:41:36.762Z",
   "philosophers": [
     {
       "slug": "aristotle",
@@ -2636,7 +2636,7 @@
       "words": 48261,
       "works": [
         {
-          "work": "Gravity and Grace",
+          "work": "Gravity and Grace, my notebooks as Gustave Thibon arranged them",
           "slug": "gravity-and-grace",
           "file": "gravity-and-grace.json",
           "count": 258,
@@ -2714,7 +2714,7 @@
       ],
       "translation_credits": [
         {
-          "work": "Gravity and Grace",
+          "work": "Gravity and Grace, my notebooks as Gustave Thibon arranged them",
           "translator": "Emma Crawford",
           "year": 1952,
           "source_url": "https://en.wikipedia.org/wiki/Gravity_and_Grace"

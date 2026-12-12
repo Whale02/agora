@@ -760,5 +760,285 @@
       "schopenhauer"
     ],
     "used": true
+  },
+  {
+    "question": "Can a friendship survive one friend becoming far more successful?",
+    "category": "love",
+    "suggested": [
+      "aristotle",
+      "epicurus",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is falling in love a choice or something that happens to you?",
+    "category": "love",
+    "suggested": [
+      "kierkegaard",
+      "schopenhauer",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is boredom a problem to solve or a signal to listen to?",
+    "category": "work",
+    "suggested": [
+      "schopenhauer",
+      "kierkegaard",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you do the work you love or the work you're good at?",
+    "category": "work",
+    "suggested": [
+      "confucius",
+      "zhuangzi",
+      "aristotle"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is money a path to freedom or a new kind of chain?",
+    "category": "work",
+    "suggested": [
+      "seneca",
+      "epicurus",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Must we obey a law we believe is unjust?",
+    "category": "freedom",
+    "suggested": [
+      "plato",
+      "kant",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does having more choices make us freer?",
+    "category": "freedom",
+    "suggested": [
+      "kierkegaard",
+      "epicurus",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you forgive someone who isn't sorry?",
+    "category": "suffering",
+    "suggested": [
+      "seneca",
+      "nietzsche",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is envy ever useful?",
+    "category": "suffering",
+    "suggested": [
+      "schopenhauer",
+      "aristotle",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does language limit what we can think?",
+    "category": "knowledge",
+    "suggested": [
+      "wittgenstein",
+      "zhuangzi",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it wiser to doubt everything or to trust something?",
+    "category": "knowledge",
+    "suggested": [
+      "zhuangzi",
+      "kant",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it selfish to put yourself first?",
+    "category": "self",
+    "suggested": [
+      "epicurus",
+      "kant",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Can you change your character once you're grown?",
+    "category": "self",
+    "suggested": [
+      "schopenhauer",
+      "aristotle",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is solitude good for the soul?",
+    "category": "self",
+    "suggested": [
+      "schopenhauer",
+      "aristotle",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is speed making us shallower?",
+    "category": "technology",
+    "suggested": [
+      "seneca",
+      "laozi",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Would you want to know your own future?",
+    "category": "technology",
+    "suggested": [
+      "marcus-aurelius",
+      "zhuangzi",
+      "epicurus"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is pity a virtue or a weakness?",
+    "category": "virtue",
+    "suggested": [
+      "schopenhauer",
+      "nietzsche",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should the strong protect the weak?",
+    "category": "virtue",
+    "suggested": [
+      "nietzsche",
+      "confucius",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is a quiet, ordinary life enough?",
+    "category": "meaning",
+    "suggested": [
+      "epicurus",
+      "nietzsche",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does life need God to mean anything?",
+    "category": "meaning",
+    "suggested": [
+      "kierkegaard",
+      "nietzsche",
+      "kant"
+    ],
+    "used": false
+  },
+  {
+    "question": "Are we animals with reason, or something more than animals?",
+    "category": "nature",
+    "suggested": [
+      "aristotle",
+      "zhuangzi",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should we fear death?",
+    "category": "nature",
+    "suggested": [
+      "epicurus",
+      "plato",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is revenge ever a form of justice?",
+    "category": "action",
+    "suggested": [
+      "seneca",
+      "confucius",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you keep a promise that has become harmful?",
+    "category": "action",
+    "suggested": [
+      "kant",
+      "confucius",
+      "aristotle"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should a teacher give answers or only ask questions?",
+    "category": "education",
+    "suggested": [
+      "plato",
+      "confucius",
+      "zhuxi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does practice matter more than talent?",
+    "category": "education",
+    "suggested": [
+      "confucius",
+      "schopenhauer",
+      "aristotle"
+    ],
+    "used": false
+  },
+  {
+    "question": "Who was the greatest philosopher, and why?",
+    "category": "meta",
+    "suggested": [
+      "nietzsche",
+      "zhuxi",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should philosophers stay out of politics?",
+    "category": "meta",
+    "suggested": [
+      "plato",
+      "epicurus",
+      "confucius"
+    ],
+    "used": false
   }
 ]

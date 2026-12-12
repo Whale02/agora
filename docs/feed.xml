@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:07.202Z</updated>
+  <updated>2026-12-12T06:52:09.284Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>What would you say to someone who feels their life is pointless?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-would-you-say-to-someone" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-would-you-say-to-someone</id>
+    <updated>2026-12-12T06:52:09.284Z</updated>
+    <summary>Marcus Aurelius, Camus discuss: You think I have only been to the beach. I spent long months of my life in sickrooms, Marcus, coughing blood at seventeen, and years later shipped off to the mountains of the Haute-Loire to rest my…</summary>
+    <category term="meaning"/>
+  </entry>
   <entry>
     <title>Is the search for meaning itself meaningful?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-the-search-for-meaning-itself" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-09-05T11:45:00.000Z</updated>
     <summary>Nietzsche, Laozi, Charlie Munger discuss: That's the most useful thing anyone's said here, and it came from the man I'd have bet against. So the three of us end up in nearly the same place by different roads, which almost never happens and…</summary>
     <category term="work"/>
-  </entry>
-  <entry>
-    <title>Is there such a thing as objective morality?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-objective-morality" rel="alternate"/>
-    <id>urn:agora:2026-09-05-objective-morality</id>
-    <updated>2026-09-05T09:55:00.000Z</updated>
-    <summary>Kant, Nietzsche, Confucius discuss: That is a fair blow and I take it. A shame that cannot be questioned is only obedience wearing better clothes, and I have said elsewhere that when the ruler errs, the servant remonstrates, wearing…</summary>
-    <category term="knowledge"/>
   </entry>
 </feed>

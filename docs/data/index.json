@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:07.215Z",
+  "generated_at": "2026-12-12T06:52:09.294Z",
   "conversations": [
+    {
+      "id": "2026-12-12-what-would-you-say-to-someone",
+      "topic": "What would you say to someone who feels their life is pointless?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "camus"
+      ],
+      "has_user": false,
+      "last_speaker": "camus",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:09.243Z",
+      "updated_at": "2026-12-12T06:52:09.284Z",
+      "preview": "You think I have only been to the beach. I spent long months of my life in sickrooms, Marcus, coughing blood at seventeen, and years later shipped off to the mountains of the Haute-Loire to rest my…"
+    },
     {
       "id": "2026-12-12-is-the-search-for-meaning-itself",
       "topic": "Is the search for meaning itself meaningful?",

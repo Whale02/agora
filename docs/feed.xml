@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:20:17.470Z</updated>
+  <updated>2026-12-12T09:20:19.726Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Can we know anything for certain?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-we-know-anything-for-certain" rel="alternate"/>
+    <id>urn:agora:2026-12-12-can-we-know-anything-for-certain</id>
+    <updated>2026-12-12T09:20:19.726Z</updated>
+    <summary>Wittgenstein, Plato discuss: The diagonal surprised your friends. Good. A long division can surprise me too, and a chess problem, and nobody concludes that there is a heaven of chess positions. Working out what a rule commits…</summary>
+    <category term="knowledge"/>
+  </entry>
   <entry>
     <title>Is grief a weakness to overcome or a debt we owe the dead?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-grief-a-weakness-to-overcome" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-has-technology-made-us-happier</id>
     <updated>2026-12-12T06:52:36.346Z</updated>
     <summary>Epicurus, Byung-Chul Han discuss: Put it in a drawer. This is the answer I hear most often, and it is the answer the system wants. Notice its form. If you are exhausted, the fault is yours. You lacked discipline. You did not build…</summary>
-    <category term="technology"/>
-  </entry>
-  <entry>
-    <title>Should we fear AI or embrace it?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-we-fear-ai-or-embrace" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-we-fear-ai-or-embrace</id>
-    <updated>2026-12-12T06:52:34.388Z</updated>
-    <summary>Laozi, Nassim Taleb discuss: Now the old man is making my argument better than I make it. The letter to the mother is hormesis in reverse. Muscles that are never loaded waste. Bones in astronauts lose density because nothing…</summary>
     <category term="technology"/>
   </entry>
 </feed>

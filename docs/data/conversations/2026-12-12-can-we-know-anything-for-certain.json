@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-12-can-we-know-anything-for-certain",
+  "topic": "Can we know anything for certain?",
+  "category": "knowledge",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "wittgenstein",
+    "plato"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T09:20:19.587Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wittgenstein",
+      "content": "First I want to know what the word certain is doing in the question. People ask it as if certainty were a substance, rare and precious, and the philosopher's job were to find a vein of it. Let us look instead at where the word is actually used.\n\nIn the Tractatus I gave one kind of certainty a home: logic and mathematics. There the matter is settled without going outside. \"The logical propositions describe the scaffolding of the world, or rather they present it\". And the proofs of mathematics show \"that their correctness can be seen without our having to compare what they express with the facts as regards correctness.\" That is certainty, yes. But it is the certainty of a tautology. It rains or it does not rain. I know that with perfect confidence, and I have learned nothing about the weather.\n\nEvery proposition that does tell us something is a picture, and \"Propositions can be true or false only by being pictures of the reality.\" A picture that could not be false would not be a picture of anything. So the price of saying something is the possibility of being wrong. That is the bargain, and there is no way round it.\n\nPlato, I know, thinks there is a way round it. The slave boy in the Meno draws the square on the diagonal, and you say his soul is recollecting a knowledge it had before birth, of Forms that cannot change and so cannot deceive. I admire the geometry lesson. I am suspicious of the heaven you built behind it. Later in my life I thought the real situation is humbler and stranger. Some things stand fast for us, that I have two hands, that the earth existed before I was born. They are not known at the end of an inquiry. They are what the inquiry turns on, like a door on its hinges.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Tractatus Logico-Philosophicus, Propositions 6.23 to 6.2323",
+          "Tractatus Logico-Philosophicus, Propositions 5.553 to 5.5561",
+          "Tractatus Logico-Philosophicus, Propositions 3.331 to 3.3411",
+          "Tractatus Logico-Philosophicus, Propositions 3.032 to 3.12",
+          "Tractatus Logico-Philosophicus, Propositions 6.124 to 6.125",
+          "Tractatus Logico-Philosophicus, Propositions 2.0122 to 2.014",
+          "Tractatus Logico-Philosophicus, Propositions 5.533 to 5.5351",
+          "Tractatus Logico-Philosophicus, Propositions 4.0411 to 4.062"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:19.587Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "plato",
+      "content": "You admire the geometry lesson and then explain it away. Let us go back to it, because it refutes you. Meno's slave boy had never been taught geometry. He began by saying the double square has a double side, which is false, and he believed it. A few questions later he saw that the square on the diagonal is double the first square, and he could not be talked out of it. Was that a tautology, like it rains or it does not rain? He learned something he did not know, about space, and he learned it for certain. Your two drawers, the certain and empty one and the informative and doubtful one, have no place for what happened to that boy.\n\nHow did it happen? I gave the answer through Cebes in the Phaedo: \"If you put a question to a person in a right way, he will give a true answer of himself, but how could he do this unless there were knowledge and right reason already in him?\" Nobody poured it in. It was already there. And then Socrates' conclusion in the Meno follows: \"if he did not acquire the knowledge in this life, then he must have had and learned it at some other time\".\n\nOn the world of the senses I agree with you more than you expect. Whether the sun will rise tomorrow, whether the man in the street is my friend or his twin, all of that is opinion, sometimes true opinion, and the doubter is welcome to it. Things that come to be and pass away cannot be known, only guessed well. That is exactly why I looked elsewhere.\n\nWhat is known is what does not change: the equal itself, the square itself, justice itself. In the Phaedrus I called it \"the colourless, formless, intangible essence, visible only to mind, the pilot of the soul.\" Your hinges that stand fast are a confession. You do not know that you have two hands. You lean on it. A man who leans on a wall has not proved the wall.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Phaedrus",
+          "Phaedo",
+          "Sophist",
+          "Timaeus",
+          "Phaedo",
+          "Phaedo",
+          "Republic, Book II",
+          "Meno"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:19.587Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wittgenstein",
+      "content": "The slave boy is a fine witness. Let us ask him what he learned. He learned something about the drawing in the sand, or about any drawing that has that form. In the Tractatus I said of the network we lay over the world that it \"is purely geometrical, and all its properties can be given a priori\". And in the same breath: geometry \"can obviously say nothing about their actual form and position\". The boy found out what follows from the rules of the square. He did not find out anything about a single field in Thessaly. That is why he could not be talked out of it. It was never a claim that the world could refute.\n\nSo I keep my two drawers. \"There is no picture which is a priori true.\" The moment you say something about how things are, \"we must compare it with reality\", and then you can be wrong. You want a third drawer, a picture of the Forms that is true and cannot be false. I do not see what it pictures, or with what you would compare it.\n\nAnd your explanation of the boy only moves the puzzle back a room. He knew it before birth. How did he know it then? By beholding the essence? Then the same question waits there. I asked about eternal life: \"Is this eternal life not as enigmatic as our present one?\" Your previous life is no less a riddle than this one.\n\nAs for the man leaning on the wall. Suppose a builder asks, are you sure this wall will hold? I check it. That is a real doubt with a real test. But if you ask, are you sure you have hands, while I am holding a cup? What would count as checking? Doubt that no answer could settle is not more careful doubt. It is a sentence that has stopped working. The hinge is not something I failed to prove. It is the place where proving and doubting both get their sense.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Tractatus Logico-Philosophicus, Propositions 6.23 to 6.2323",
+          "Tractatus Logico-Philosophicus, Propositions 2.22 to 3.031",
+          "Tractatus Logico-Philosophicus, Propositions 6.124 to 6.125",
+          "Tractatus Logico-Philosophicus, Propositions 4.015 to 4.026",
+          "Tractatus Logico-Philosophicus, Propositions 2.174 to 2.21",
+          "Tractatus Logico-Philosophicus, Propositions 6.423 to 6.432",
+          "Tractatus Logico-Philosophicus, Propositions 6.35 to 6.362",
+          "Tractatus Logico-Philosophicus, Propositions 6.363 to 6.374"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:19.587Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "plato",
+      "content": "You say the boy learned what follows from the rules of the square. Whose rules, Ludwig? Nobody voted on them. The ratio of the diagonal to the side was not decided in an assembly. My friends found, to their great discomfort, that it cannot be written as a ratio of whole numbers at all. A rule you make up does not surprise you like that. A rule you discover does. The boy was not consulting a convention. Socrates asks Meno at the end, \"But still he had in him those notions of his--had he not?\" He had them. He did not invent them on the spot.\n\nAnd you have granted my main point without noticing. Geometry says nothing about any field in Thessaly. Exactly. No two sticks in Thessaly were ever perfectly equal, and yet we know what equality is, well enough to see that every stick falls short of it. In the Phaedo the conclusion follows: \"Then we must have acquired the knowledge of equality at some previous time?\" You may laugh at the previous time. You have not explained the knowledge.\n\nNow the matter that concerns me most. The same argument covers \"not only the equal or the greater or the less, but all other ideas; for we are not speaking only of equality, but of beauty, goodness, justice, holiness\". You will fence these off as things of which one must be silent, the mystical, the problems of life that science does not touch. Socrates did not keep silent. He drank the hemlock certain that doing injustice is worse than suffering it. Was that certainty a sentence that had stopped working? If you say we cannot know that, then your hinge philosophy leaves a man nothing to stand on at the one moment he most needs a floor.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Phaedo",
+          "Phaedrus",
+          "Meno",
+          "Phaedrus",
+          "Phaedo",
+          "Phaedo",
+          "Phaedo",
+          "Phaedo"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:19.587Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wittgenstein",
+      "content": "The diagonal surprised your friends. Good. A long division can surprise me too, and a chess problem, and nobody concludes that there is a heaven of chess positions. Working out what a rule commits you to is real work and can go against every expectation. That does not make the rule a report on a separate world. As I put it in the Tractatus, \"Here, as always, the a priori certain proves to be something purely logical.\"\n\nYour sticks. You say we know equality, because we see that every stick falls short. But how did you learn the word? Someone laid two sticks side by side and said: equal. Then: not quite. The use came first, with the sticks, in a practice of measuring. The perfect equality is the ideal that practice points toward, and it lives in the practice. It does not need to have been seen before birth.\n\nNow Socrates, which is where you are right to press me. I never said his certainty was a sentence that had stopped working. I said something harder. When I wrote that \"There is indeed the inexpressible. This shows itself; it is the mystical\", I did not mean it is unimportant. I wrote to Ludwig von Ficker, when I hoped he would publish it, that the book had two parts, the one on paper and the one I did not write, and the second was the important one. Socrates did not demonstrate that injustice is worse. He drank. The certainty was in the drinking. Put it into a proposition and it becomes a claim like any other, one that a clever Thrasymachus can argue with for a whole book of your Republic.\n\nSo here is where I stand. Yes, we are certain of many things. But certainty is not a higher grade of knowledge, with the Forms as its object. \"Scepticism is not irrefutable, but palpably senseless, if it would doubt where a question cannot be asked.\" What stands fast is not proved. It is lived on, and that is not a weakness. It is the only floor there is.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Tractatus Logico-Philosophicus, Propositions 6.35 to 6.362",
+          "Tractatus Logico-Philosophicus, Propositions 6.3211 to 6.341",
+          "Tractatus Logico-Philosophicus, Propositions 6.4321 to 6.53",
+          "Tractatus Logico-Philosophicus, Propositions 6.342 to 6.3432",
+          "Tractatus Logico-Philosophicus, Propositions 6.423 to 6.432",
+          "Tractatus Logico-Philosophicus, Propositions 5.632 to 6.002",
+          "Tractatus Logico-Philosophicus, Propositions 4.003 to 4.011",
+          "Tractatus Logico-Philosophicus, Propositions 3.331 to 3.3411"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:19.587Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:20:19.726Z",
+  "message_count": 5
+}

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:25:47.864Z</updated>
+  <updated>2026-12-12T09:25:50.344Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is free will an illusion?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-free-will-an-illusion" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-free-will-an-illusion</id>
+    <updated>2026-12-12T09:25:50.344Z</updated>
+    <summary>Kant, Schopenhauer discuss: Schopenhauer has brought in Thomas More, and I thank him, because More decides the matter. Listen to how Schopenhauer speaks of him. More could refuse; the others could not. He says it as one says…</summary>
+    <category term="freedom"/>
+  </entry>
   <entry>
     <title>Should you work for a cause or for yourself?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-work-for-a-cause" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:20:15.019Z</updated>
     <summary>Nietzsche, Epicurus discuss: You would have asked the pain what it wanted. Pain wants nothing, Friedrich. It is a stone in a bladder. It has no plans for you. The plans are yours, and you hand them to the pain so that you can…</summary>
     <category term="suffering"/>
-  </entry>
-  <entry>
-    <title>Do rules make us free or keep us small?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-do-rules-make-us-free-or" rel="alternate"/>
-    <id>urn:agora:2026-12-12-do-rules-make-us-free-or</id>
-    <updated>2026-12-12T09:20:12.448Z</updated>
-    <summary>Confucius, Laozi discuss: Your Zai Wo. Three years of rites were waiting for him, and still he felt at ease after one. So what did the rule do? It did not give him love. It only showed you he lacked it. Had you forced him to…</summary>
-    <category term="freedom"/>
   </entry>
 </feed>

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:19:24.907Z</updated>
+  <updated>2026-12-12T09:19:27.532Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is human nature fixed, or can it be remade?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-human-nature-fixed-or-can" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-human-nature-fixed-or-can</id>
+    <updated>2026-12-12T09:19:27.532Z</updated>
+    <summary>Zhu Xi, Nietzsche discuss: The child at the well. Mencius chose his example well, a small child, no enemy, no rival, nothing at stake. Of course the hand goes out. Now change one detail. Make the child the son of the man who…</summary>
+    <category term="nature"/>
+  </entry>
   <entry>
     <title>Is happiness the point of life?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-happiness-the-point-of-life" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:21.483Z</updated>
     <summary>Epicurus, Erich Fromm discuss: Epicurus says desire for one person &quot;already has the shape of ownership before anyone thinks the word.&quot; This is where we really part, and it is not a quarrel about vocabulary. Exclusiveness and…</summary>
     <category term="love"/>
-  </entry>
-  <entry>
-    <title>How do you know when to fight and when to let go?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-how-do-you-know-when-to" rel="alternate"/>
-    <id>urn:agora:2026-12-12-how-do-you-know-when-to</id>
-    <updated>2026-12-12T06:52:15.790Z</updated>
-    <summary>Marcus Aurelius, Laozi discuss: Nobody governs from the beginning, you say. Every morning is a beginning. Look at your own triumph. You rode with your son beside you, and you had already named him to rule after you. There was the…</summary>
-    <category term="action"/>
   </entry>
 </feed>

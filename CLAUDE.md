@@ -20,3 +20,4 @@ Use the repo skill /agora-cycle to author one debate using existing local BM25 s
 ## Release queue
 - Finished, checked drafts can wait on the `agora-queue` branch under `queue/NN-*.json`; `.github/workflows/drip.yml` publishes the first one each day at 01:17 UTC with publish-local.mjs (no model or API call) and removes it from the queue.
 - A topic with a draft in the queue is reserved: do not author it again. List them with `git ls-tree --name-only origin/agora-queue queue/`.
+- Retrieval is top-k, so adding or changing corpus passages can push a queued draft's quotation out of its speaker's pages. After any corpus change, re-run `publish-local.mjs --check` on every file in the queue and repair the ones that fail before pushing the corpus change; the drip job drops drafts that no longer pass.

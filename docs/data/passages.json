@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T03:43:35.640Z",
+  "generated_at": "2026-12-12T11:32:04.963Z",
   "philosophers": [
     {
       "slug": "aristotle",
-      "passages": 830,
-      "words": 200900,
+      "passages": 933,
+      "words": 229017,
       "works": [
         {
           "work": "Nicomachean Ethics",
           "slug": "nicomachean-ethics",
           "file": "nicomachean-ethics.json",
-          "count": 150,
-          "words": 35398,
+          "count": 253,
+          "words": 63515,
           "topics": [
             "virtue",
             "action",
             "knowledge",
+            "love",
             "self",
-            "meaning",
-            "suffering"
+            "meaning"
           ]
         },
         {
@@ -115,51 +115,51 @@
       "topics": [
         {
           "topic": "knowledge",
-          "count": 480
+          "count": 530
         },
         {
           "topic": "action",
-          "count": 340
+          "count": 388
         },
         {
           "topic": "virtue",
-          "count": 262
+          "count": 325
         },
         {
           "topic": "nature",
-          "count": 225
-        },
-        {
-          "topic": "meta",
-          "count": 177
+          "count": 246
         },
         {
           "topic": "self",
-          "count": 162
+          "count": 194
         },
         {
           "topic": "meaning",
-          "count": 156
+          "count": 187
+        },
+        {
+          "topic": "meta",
+          "count": 179
         },
         {
           "topic": "freedom",
-          "count": 150
-        },
-        {
-          "topic": "work",
-          "count": 98
-        },
-        {
-          "topic": "suffering",
-          "count": 91
+          "count": 152
         },
         {
           "topic": "love",
-          "count": 70
+          "count": 144
+        },
+        {
+          "topic": "work",
+          "count": 130
+        },
+        {
+          "topic": "suffering",
+          "count": 105
         },
         {
           "topic": "education",
-          "count": 44
+          "count": 58
         },
         {
           "topic": "technology",

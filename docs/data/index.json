@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:23.689Z",
+  "generated_at": "2026-12-12T06:52:25.702Z",
   "conversations": [
+    {
+      "id": "2026-12-12-what-would-you-do-if-money",
+      "topic": "What would you do if money were irrelevant?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "naval"
+      ],
+      "has_user": false,
+      "last_speaker": "naval",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:25.654Z",
+      "updated_at": "2026-12-12T06:52:25.690Z",
+      "preview": "Desires first is the cheaper move, and I'll grant it's the one most people skip. A lot of my friends in Silicon Valley got rich and stayed anxious, because the scoreboard moved with them. Epicurus is…"
+    },
     {
       "id": "2026-12-12-should-you-stay-in-a-relationship",
       "topic": "Should you stay in a relationship that's comfortable but uninspiring?",

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:23.677Z</updated>
+  <updated>2026-12-12T06:52:25.690Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>What would you do if money were irrelevant?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-would-you-do-if-money" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-would-you-do-if-money</id>
+    <updated>2026-12-12T06:52:25.690Z</updated>
+    <summary>Epicurus, Naval Ravikant discuss: Desires first is the cheaper move, and I'll grant it's the one most people skip. A lot of my friends in Silicon Valley got rich and stayed anxious, because the scoreboard moved with them. Epicurus is…</summary>
+    <category term="work"/>
+  </entry>
   <entry>
     <title>Should you stay in a relationship that's comfortable but uninspiring?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-stay-in-a-relationship" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-11-15T07:55:02.764Z</updated>
     <summary>Zhuangzi, Schopenhauer discuss: Zhuangzi, your stick is well aimed, and I take it. Most of the misery a dog actually meets has a man at the other end of it: the chain, the cart, the vivisector's table. Bo-le is a European too; we…</summary>
     <category term="nature"/>
-  </entry>
-  <entry>
-    <title>What makes a death 'good'?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-15-what-makes-a-death-good" rel="alternate"/>
-    <id>urn:agora:2026-11-15-what-makes-a-death-good</id>
-    <updated>2026-11-15T01:07:31.757Z</updated>
-    <summary>Socrates, Nietzsche, Confucius, Schopenhauer discuss: Nietzsche, you have landed a blow, though it struck my sleeve. You say hunger always wants a change of menu and that the recurrence wants only *this*. Look at nature. The oak puts out the same leaf…</summary>
-    <category term="suffering"/>
   </entry>
 </feed>

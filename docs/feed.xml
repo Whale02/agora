@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:20:35.330Z</updated>
+  <updated>2026-12-12T09:20:37.809Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you trust your gut over your reasoning?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-trust-your-gut-over" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-you-trust-your-gut-over</id>
+    <updated>2026-12-12T09:20:37.809Z</updated>
+    <summary>Wang Yangming, Kant discuss: On examples we agree completely, and you have walked into my house without knocking. A student once wrote to me that he would study the bearing of the sages and copy it. I told him that was like…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>Is the self something you find or something you build?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-the-self-something-you-find" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:43.052Z</updated>
     <summary>Nietzsche, Nassim Taleb discuss: Your grandmother's rules, Nassim, I described them in The Dawn of Day before you were born. The Kamchadales forbid scraping snow off your boots with a knife, on pain of death. Why? No reason. The…</summary>
     <category term="education"/>
-  </entry>
-  <entry>
-    <title>Does life need a purpose to be worth living?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-life-need-a-purpose-to" rel="alternate"/>
-    <id>urn:agora:2026-12-12-does-life-need-a-purpose-to</id>
-    <updated>2026-12-12T06:52:40.824Z</updated>
-    <summary>Kant, Zhuangzi discuss: The honest man at Henry's court is a good story, Professor, and I notice you need a king, a false charge, a ruined family, and a scaffold before your purpose shows its worth. I would rather not be…</summary>
-    <category term="meaning"/>
   </entry>
 </feed>

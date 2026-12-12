@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:20:35.342Z",
+  "generated_at": "2026-12-12T09:20:37.820Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-you-trust-your-gut-over",
+      "topic": "Should you trust your gut over your reasoning?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "wang-yangming",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:37.660Z",
+      "updated_at": "2026-12-12T09:20:37.809Z",
+      "preview": "On examples we agree completely, and you have walked into my house without knocking. A student once wrote to me that he would study the bearing of the sages and copy it. I told him that was like…"
+    },
     {
       "id": "2026-12-12-is-the-self-something-you-find",
       "topic": "Is the self something you find or something you build?",

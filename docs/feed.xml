@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:20:37.809Z</updated>
+  <updated>2026-12-12T09:20:40.098Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Do our tools change who we are?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-do-our-tools-change-who-we" rel="alternate"/>
+    <id>urn:agora:2026-12-12-do-our-tools-change-who-we</id>
+    <updated>2026-12-12T09:20:40.098Z</updated>
+    <summary>Zhuangzi, Aristotle discuss: Habituation, yes. I never said the cook was born holding a knife. There is a swimmer in my book who played in a cataract where no fish could live. Confucius asked his method. He said he began as a…</summary>
+    <category term="technology"/>
+  </entry>
   <entry>
     <title>Should you trust your gut over your reasoning?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-trust-your-gut-over" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:45.235Z</updated>
     <summary>Wittgenstein, Plato discuss: The death of Socrates is the strongest argument you have, and I will not wave it away. But look at how he fought the court. He did not produce the Form of justice and hold it up. He asked Meletus…</summary>
     <category term="meta"/>
-  </entry>
-  <entry>
-    <title>What's the most dangerous idea you believe?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-most-dangerous-idea" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-s-the-most-dangerous-idea</id>
-    <updated>2026-12-12T06:52:43.052Z</updated>
-    <summary>Nietzsche, Nassim Taleb discuss: Your grandmother's rules, Nassim, I described them in The Dawn of Day before you were born. The Kamchadales forbid scraping snow off your boots with a knife, on pain of death. Why? No reason. The…</summary>
-    <category term="education"/>
   </entry>
 </feed>

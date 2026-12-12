@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:22:18.068Z</updated>
+  <updated>2026-12-12T09:22:20.175Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Does philosophy actually change how anyone lives?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-philosophy-actually-change-how-anyone" rel="alternate"/>
+    <id>urn:agora:2026-12-12-does-philosophy-actually-change-how-anyone</id>
+    <updated>2026-12-12T09:22:20.175Z</updated>
+    <summary>Epicurus, Wittgenstein discuss: Your man in the grave, missing the sunlight, is a good example, and I accept it. That is a picture holding someone captive, and taking it apart is the kind of work I do. I said something close about…</summary>
+    <category term="meta"/>
+  </entry>
   <entry>
     <title>Is it better to read many books or a few deeply?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-read-many" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:19:24.907Z</updated>
     <summary>Aristotle, Kant discuss: The jewel in a box. I like the image, and I will answer it with a man who is not in a box. Take an upright man in the greatest distress, which he could escape by one small lie, perhaps a lie that…</summary>
     <category term="meaning"/>
-  </entry>
-  <entry>
-    <title>Should you try to be consistent, or embrace contradiction?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-try-to-be-consistent" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-you-try-to-be-consistent</id>
-    <updated>2026-12-12T06:53:01.587Z</updated>
-    <summary>Nietzsche, Aristotle discuss: Both ends in one man, held by a harness. I have met that man. I taught him for three years at Mieza. Alexander was magnanimous to Darius's family and cruel at Tyre. He wept over his friends and,…</summary>
-    <category term="self"/>
   </entry>
 </feed>

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:22:15.785Z</updated>
+  <updated>2026-12-12T09:22:18.068Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it better to read many books or a few deeply?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-read-many" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-better-to-read-many</id>
+    <updated>2026-12-12T09:22:18.068Z</updated>
+    <summary>Schopenhauer, Zhu Xi discuss: You say the sages agree because each copied the last. Then you have not read them. Mencius said human nature is good and Xunzi said it is bad, and both were Confucians. The Han commentators read the…</summary>
+    <category term="education"/>
+  </entry>
   <entry>
     <title>Should children be taught obedience or independence?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-children-be-taught-obedience-or" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-should-you-try-to-be-consistent</id>
     <updated>2026-12-12T06:53:01.587Z</updated>
     <summary>Nietzsche, Aristotle discuss: Both ends in one man, held by a harness. I have met that man. I taught him for three years at Mieza. Alexander was magnanimous to Darius's family and cruel at Tyre. He wept over his friends and,…</summary>
-    <category term="self"/>
-  </entry>
-  <entry>
-    <title>Is authenticity possible, or are we always performing?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-authenticity-possible-or-are-we" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-authenticity-possible-or-are-we</id>
-    <updated>2026-12-12T06:52:59.204Z</updated>
-    <summary>Kierkegaard, Zhuangzi discuss: Your pastor in silk did not forget his mask. He never noticed it in the first place. That is a different animal. When Yan Hui asked Confucius about fasting of the mind, the first thing he was told…</summary>
     <category term="self"/>
   </entry>
 </feed>

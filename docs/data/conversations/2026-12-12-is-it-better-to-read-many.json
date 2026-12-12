@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-12-is-it-better-to-read-many",
+  "topic": "Is it better to read many books or a few deeply?",
+  "category": "education",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "schopenhauer",
+    "zhuxi"
+  ],
+  "heat": 0.65,
+  "created_at": "2026-12-12T09:22:17.944Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "schopenhauer",
+      "content": "Few, and fewer than you think. But the question is badly put, as most questions are, because it assumes that reading is the thing to be maximised and only the method is in dispute. The real choice is between reading and thinking. \"Reading is nothing more than a substitute for thought of one's own. It means putting the mind into leading-strings.\" Every hour you spend with a book is an hour in which somebody else is doing your thinking and you are merely watching him do it.\n\nLook at the men who read the most: the professors. I knew them well enough in Berlin, where I lectured at the same hour as Hegel and watched the students file past my door into his. Those men had read everything. They could tell you what Fichte said about Reinhold's opinion of Kant. And they had not one thought of their own, because a head kept constantly full of other men's sentences has no room left for its own to grow in. The scholar who reads all day is like a man who eats all day and never digests. He grows fat and stupid on it. A head is a library, and a great library in disorder is worth less than a small one where every book stands in its place and has been opened.\n\nSo my rule is harsh and simple. \"A man should read only when his own thoughts stagnate at their source\". When you do read, read the few minds that are worth the time, and read them more than once. I spent years with Kant before I wrote my own book, and I read the Upanishads in a Latin translation every night before sleep. Two authors, studied until they had become part of my blood, did more for me than two thousand would have done. The multitude of books is a fairground of false paths.\n\nThe Chinese, I am told, have a great reverence for books and for a scholar who has read the classics. I am curious to hear whether a man who spent his life writing commentaries on other men's books thinks they can teach anyone to think.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The World as Will and Representation, First Book, The World as Idea, 5",
+          "The World as Will and Representation, Preface to the First Edition",
+          "The Art of Literature (from Parerga and Paralipomena), On Thinking for Oneself",
+          "The World as Will and Representation, Preface to the First Edition",
+          "The Art of Controversy (from Parerga and Paralipomena), Genius and Virtue",
+          "The World as Will and Representation, Preface to the Second Edition",
+          "The Art of Literature (from Parerga and Paralipomena), On Authorship"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:22:17.944Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "zhuxi",
+      "content": "Yes, I spent my life writing commentaries. I was still revising my notes on one chapter of the Great Learning three days before I died. I would not call that a confession. It is the method.\n\nOn the first half of your answer we agree, and you may be surprised how far. I told my students to read little and read it until it was familiar: a few lines a day, recited, turned over, carried about, until the words seemed to come from their own mouths. The man who races through a hundred scrolls in a month has read nothing. \"People fly through the days and never stop to collect their minds.\" I said that of conduct, and it is truer of reading. I even told them that reading is a secondary matter, after the cultivation of the person. So far you have found an ally.\n\nWhere we part is your second half: that a man should think instead of reading, and trust his own genius. Which genius? \"In these days people are for the most part perverted by their physical nature, and beclouded by creaturely desire. Thus their minds are darkened and they are unable to perfect knowledge.\" The thought that springs up in you, the thought you are so proud of, arises from your particular endowment of qi, and your endowment, Mr Schopenhauer, is by your own account irritable, suspicious and bitter. If I set that mind to think spontaneously on the nature of the world, I know in advance what it will find. It will find something irritable, suspicious and bitter, and call it the Will.\n\nThe sages are a correction to that. When I study what they said of Love, I gather their remarks \"scattered as they are like the stars\", compare one with another, and find they agree. That is not thinking with another man's head. It is checking my one clouded mirror against many clear ones. I had a friend, Lu Jiuyuan, who thought as you do. At the Goose Lake Temple he wanted to ask me what books Yao and Shun had read. A good question. But you and I are not Yao and Shun.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 7",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 17",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 6",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book I, Collected Writings, Section 1",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 10",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 21"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:22:17.944Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "schopenhauer",
+      "content": "An argument from my temper. I expected better from a man who reveres the classics, but let it pass, because it contains a real question. Yes, my mind is a particular mind. So was every mind that ever wrote one of your classics. You check your clouded mirror against the sages and find that they agree. Of course they agree. For two thousand years every boy in your empire learned the same books by heart before he had seen anything, and then grew up and wrote commentaries on them. Stars that agree because each was copied from the last are not a constellation. They are one star seen through many windows.\n\nI described this process in a little essay on education. The natural method is to observe first and draw the general idea from what you have seen. The artificial method is \"to get your head crammed full of general ideas before you have any sort of extended acquaintance with the world as it is\". The boy recites that the ruler should love the people before he has met a ruler or the people. Then, when he meets them, he sees them through the sentence instead of seeing them. \"So it is that education perverts the mind.\" Your curriculum is the most perfect machine for this ever constructed. Read the Great Learning first, then the Analects, then Mencius, then the Mean: you have told the student what he will think before he has thought anything.\n\nAnd notice what you concede. Reading is secondary, few lines a day, turned over until they are your own. Then the turning over is the real work, and the lines are only the occasion for it. On that I agree completely: \"it is only when he has turned it over that he can be said to know it.\" But in that case why should the lines be always the same lines? \"Thinkers and men of genius are those who have gone straight to the book of Nature\". Kant read a great deal, and what made him Kant was the hour he spent looking at the problem of causality with no book open at all.\n\nAs for my bitterness: I defy you to find one sentence of mine on suffering that a hospital ward does not confirm. I did not get the Will out of my liver. I got it from looking.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Art of Literature (from Parerga and Paralipomena), On Thinking for Oneself",
+          "The Art of Literature (from Parerga and Paralipomena), On Thinking for Oneself",
+          "Studies in Pessimism (from Parerga and Paralipomena), Thrasymachos--philalethes",
+          "Studies in Pessimism (from Parerga and Paralipomena), On Education",
+          "The Art of Controversy (from Parerga and Paralipomena), Genius and Virtue",
+          "Parerga and Paralipomena, including the Aphorisms on the Wisdom of Life, The Wisdom of Life, Chapter III"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:22:17.944Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "zhuxi",
+      "content": "You say the sages agree because each copied the last. Then you have not read them. Mencius said human nature is good and Xunzi said it is bad, and both were Confucians. The Han commentators read the classics one way and I read them another, and I said in print where they went wrong. What I wrote about Love begins by admitting that the sages \"expounded it frequently, one in one way and another in another. Their use of words and the meanings attached to them differ\". The agreement I found was found under the differences, by work. That is the opposite of one star through many windows.\n\nAnd I did not tell anyone to stop at books. The investigation of things means things: the grain of the wood, the course of the seasons, why a son grieves, why a magistrate fails. Books come first in my curriculum because a beginner does not yet know which questions to put to the wood. Your Kant looked at causality with no book open, you say. He looked at it after reading Hume. The hour with no book open was paid for by the years with one.\n\nHere is how I tell my students to read. \"We must look at the connexion and then we shall be right.\" A sentence means what it means in its place. A man who reads a hundred books quickly cannot see the connexions in any of them; he sees words. A man who reads the Analects for twenty years sees the connexions between the Analects and his own life, which is the only reason to read it.\n\nNow look at yourself, Mr Schopenhauer. Every night for decades you read the same Upanishads before sleep. You read Kant until he was in your blood. You came back to two books, slowly, again and again, and made something of your own out of them. You think that refutes me. That is my method exactly, apart from the choice of books. So read few, read them slowly, in a sensible order, for the whole of your life, and test them against things. Whoever claims to think without reading has simply forgotten which books he read.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 21",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 6",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 3",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book VI, Section 7",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 16",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 17",
+          "The Philosophy of Human Nature (朱子全書), books 42 to 48, Book III, Section 1"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:22:17.944Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:22:18.068Z",
+  "message_count": 4
+}

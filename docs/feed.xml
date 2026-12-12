@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:21.483Z</updated>
+  <updated>2026-12-12T06:52:23.677Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you stay in a relationship that's comfortable but uninspiring?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-stay-in-a-relationship" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-you-stay-in-a-relationship</id>
+    <updated>2026-12-12T06:52:23.677Z</updated>
+    <summary>Kierkegaard, Seneca discuss: He calls Paulina proof of his point. Look at the order of events. She did not choose me absolutely on some single dizzy morning and then die for it. She sat through years of ordinary dinners, my…</summary>
+    <category term="love"/>
+  </entry>
   <entry>
     <title>Is jealousy a sign of love or a sign of ownership?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-jealousy-a-sign-of-love" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-11-15T01:07:31.757Z</updated>
     <summary>Socrates, Nietzsche, Confucius, Schopenhauer discuss: Nietzsche, you have landed a blow, though it struck my sleeve. You say hunger always wants a change of menu and that the recurrence wants only *this*. Look at nature. The oak puts out the same leaf…</summary>
     <category term="suffering"/>
-  </entry>
-  <entry>
-    <title>Is true freedom possible within society?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-14-is-true-freedom-possible-within-society" rel="alternate"/>
-    <id>urn:agora:2026-11-14-is-true-freedom-possible-within-society</id>
-    <updated>2026-11-14T22:18:01.137Z</updated>
-    <summary>Simone de Beauvoir, Confucius, Camus discuss: Confucius, you have caught something I cannot easily wave away. You say permanent revolt gives no way to distinguish the prophet from the noise. That is true. I have no system for sorting them, and I…</summary>
-    <category term="freedom"/>
   </entry>
 </feed>

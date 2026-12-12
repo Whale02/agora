@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:21.492Z",
+  "generated_at": "2026-12-12T06:52:23.689Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-you-stay-in-a-relationship",
+      "topic": "Should you stay in a relationship that's comfortable but uninspiring?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "seneca"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:23.549Z",
+      "updated_at": "2026-12-12T06:52:23.677Z",
+      "preview": "He calls Paulina proof of his point. Look at the order of events. She did not choose me absolutely on some single dizzy morning and then die for it. She sat through years of ordinary dinners, my…"
+    },
     {
       "id": "2026-12-12-is-jealousy-a-sign-of-love",
       "topic": "Is jealousy a sign of love or a sign of ownership?",

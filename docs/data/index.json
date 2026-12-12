@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:09.294Z",
+  "generated_at": "2026-12-12T06:52:11.793Z",
   "conversations": [
+    {
+      "id": "2026-12-12-are-humans-fundamentally-good-or-fundamentally",
+      "topic": "Are humans fundamentally good or fundamentally selfish?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.75,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:11.598Z",
+      "updated_at": "2026-12-12T06:52:11.784Z",
+      "preview": "A clever move, and I will pay for it honestly. Yes, I wrote of \"natural Compassion, which in every man is innate and indestructible\". I meant it. Nobody is wholly without the spark. And yes, in…"
+    },
     {
       "id": "2026-12-12-what-would-you-say-to-someone",
       "topic": "What would you say to someone who feels their life is pointless?",

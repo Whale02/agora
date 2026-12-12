@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:25:45.357Z",
+  "generated_at": "2026-12-12T09:25:47.876Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-you-work-for-a-cause",
+      "topic": "Should you work for a cause or for yourself?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:25:47.760Z",
+      "updated_at": "2026-12-12T09:25:47.864Z",
+      "preview": "Kant thinks his Englishman has me trapped. Let us do the arithmetic properly, since he has asked for it. What can the king take from him? His property, which he could live without, as I lived on…"
+    },
     {
       "id": "2026-12-12-is-hard-work-a-virtue-in",
       "topic": "Is hard work a virtue in itself?",

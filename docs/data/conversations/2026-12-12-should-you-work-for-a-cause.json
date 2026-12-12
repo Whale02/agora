@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-12-should-you-work-for-a-cause",
+  "topic": "Should you work for a cause or for yourself?",
+  "category": "work",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "kant",
+    "epicurus"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T09:25:47.760Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "For yourself. But first find out what your self needs, because most people who say they are working for themselves are working for a fever.\n\nCount with me. Food, shelter, warmth: natural and necessary, and cheap. Bread and water give the highest pleasure to a hungry man. Fine dishes, a bigger house, a name in the city: those are the desires that have no natural limit, and a man who works to satisfy them works forever. I wrote to Idomeneus, who was rich and busy and anxious, \"If you wish to make Pythocles rich, do not give him more money, but diminish his desire.\" And in the sayings my friends collected: \"Poverty, when measured by the natural purpose of life, is great wealth, but unlimited wealth is great poverty.\" So yes, work for yourself, and you will find you need very little work. The rest of your hours are for your friends.\n\nNow, the cause. Every cause I have seen in Athens is a machine for turning a man's peace into someone else's ambition. The orators need you angry. The generals need you brave. The party needs you to believe that your happiness depends on its victory, and it never wins enough to let you go home. That is why I told my friends to release themselves from the prison of affairs and politics, and to live unknown. A man who is never noticed is never envied and never feared.\n\nI am not recommending laziness. In the Garden we work: we write, we teach, we tend the vegetables, we look after one another. But listen to what I said of philosophy: \"In all other occupations the fruit comes painfully after completion, but in philosophy pleasure goes hand in hand with knowledge\". The best work is its own wage. The worst work is done for a reward that keeps moving, and a cause is a reward that keeps moving.\n\nI expect the professor from Königsberg will tell me that working for my own happiness has no moral worth, that only duty counts, that the tradesman who is honest for profit deserves no credit. Let him. My honest tradesman sleeps well. Let us see how his dutiful one sleeps.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letter to Menoeceus, 136",
+          "Letter to Menoeceus",
+          "Fragments, To Idomeneus, Fragments 26 to 29",
+          "Vatican Sayings, Sayings XXXIII to XXXVII",
+          "Letter to Pythocles, 119",
+          "Vatican Sayings, Sayings XXIV to XXVII",
+          "Fragments, Ethics, Fragments 68 to 71",
+          "Letter to Herodotus, 79"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:47.760Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "Epicurus has anticipated my objection and answered it with a joke about sleep. I would rather answer with a steward.\n\nIn the second Critique I asked the reader to imagine someone recommending a man to manage all his affairs. The recommender praises him as prudent, tireless in pursuit of his own interest, and, to remove any suspicion of vulgarity, he praises \"the good taste with which he lives; not seeking his pleasure in money-making, or in coarse wantonness, but in the enlargement of his knowledge, in instructive intercourse with a select circle, and even in relieving the needy\". Does that not sound like the Garden? Plain food, good friends, study, a little charity. And then the recommender adds that this steward will use your money as his own whenever he can do so safely and without discovery. Would you hire him? You would think the recommender was mocking you. That is the whole difference between morality and self-love, and \"even the commonest eye cannot fail to distinguish\" it.\n\nSo I do not say the self-loving man is coarse. Epicurus's self is far more refined than the glutton's. I say only that if your own tranquillity is the final reason for what you do, then the day honesty threatens your tranquillity, honesty will lose, and you will have no principle to reproach yourself with. His honest tradesman deals fairly because fairness pays. The act is right. I wrote that it was done \"neither from duty nor from direct inclination, but merely with a selfish view.\" Change the market and you change the man.\n\nNow, does that mean I tell you to work for a cause? Not if by a cause you mean some goal you have adopted because it moves you, a party, a nation, a glorious future. That is only self-love with a flag. The question gives me two masters and I accept neither. Work from duty. Duty tells you to cultivate your talents, because a rational being cannot will a world in which everyone lets his gifts rust, and to promote the happiness of others, because you could not will a world in which nobody helped anyone. Your own happiness is permitted. It is not the reason.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Critique of Judgement, § 4",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Prolegomena to Any Future Metaphysics, § 60",
+          "Critique of Practical Reason, Book I, Chapter I",
+          "Critique of Practical Reason, Methodology",
+          "Critique of Practical Reason, Book I, Chapter I",
+          "Groundwork of the Metaphysics of Morals, First Section"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:47.760Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "Kant's steward is a good story with a hole in it. He steals whenever he can do it \"safely and without discovery\". There is no such condition. I said in the Principal Doctrines that injustice is not bad in itself but because of the fear that follows it, and that the man who secretly breaks the compact can never be sure he will stay hidden, not tomorrow, not on his deathbed. Every footstep on the stair is the magistrate. My steward does not steal because I have taught him arithmetic: a few drachmas against a lifetime of listening for footsteps. That is a bad trade, and a man who cares for himself in earnest does not make bad trades.\n\nKant says my honest man will turn dishonest when the market changes. Only if he has misunderstood what he is buying. My school holds that men injure one another from three motives, \"hatred, envy, and contempt; and these the wise man overcomes by reason.\" Not by duty. By seeing that hatred and envy are pains he is inflicting on himself.\n\nAnd friendship. Kant thinks self-love must end in a select circle that cheats the outside world. Listen to my own rule: friendship begins in need, but \"One of the friends, however, must make the first advances (just as we have to cast seed into the earth)\". The wise man \"will on occasion die for a friend.\" On the last day of my life, with my bladder blocked and pains as bad as any man has felt, I wrote to Idomeneus asking him to look after the children of Metrodorus, who had died before me. Was that duty? I did it because those children were part of my happiness, as surely as my own breath. Kant would have me ashamed that I wanted to do it.\n\nSo, a cause or yourself? Work for yourself, and enlarge the self until your friends are inside it. A cause asks you to love people you will never see and to sacrifice the ones at your table. I have never understood why that is supposed to be nobler.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Vatican Sayings, Sayings XXIV to XXVII",
+          "Letter to Pythocles",
+          "Letter to Menoeceus",
+          "Fragments, To Idomeneus, Fragments 26 to 29",
+          "Vatican Sayings, Sayings LVI-LVII to LX",
+          "Letter to Pythocles, 119",
+          "Letter to Pythocles",
+          "Vatican Sayings, Sayings XLVI to LI"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:47.760Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "I will not ask Epicurus to be ashamed of his letter to Idomeneus. A dying man who spends his last strength arranging for a dead friend's children is a man I would have been glad to know. I say of such a deed what I say of every kind act done from a warm heart: it deserves praise and encouragement. My question is what happens when the warm heart and the right act come apart, and his philosophy has nothing to say on that day.\n\nIn the Methodology of the second Critique I told the story of an honest man pressed to join the slanderers of an innocent person, say Anne Boleyn, accused by Henry the Eighth. First they offer him gifts and rank, and he refuses; that costs him little. Then \"Amongst these traducers are his best friends, who now renounce his friendship\". His kinsfolk threaten to disinherit him. And at last his own family, in want, beg him to yield. Now apply the Garden's arithmetic. His friends are inside the enlarged self, Epicurus says. Every one of them is on the side of the lie. Tranquillity lies in yielding. The footsteps on the stair belong to the king's men if he refuses, not if he consents. What does the calculus advise? I think we both know, and I think we both know he ought to refuse.\n\nThen the Garden itself. A fourth man in my Groundwork sees others in wretchedness and says, \"What concern is it of mine? Let everyone be as happy as Heaven pleases, or as he can make himself\". He harms no one. He only declines to help. That is what living unknown comes to when everyone does it: a world of pleasant gardens and no one on the road to Jericho.\n\nSo here is my answer to the question, plainly. Do not work for yourself, because happiness needs no commandment; \"one never commands anyone to do what he of himself infallibly wishes to do.\" Do not work for a cause merely because it excites you. Work for what you could will every rational being to work for. That is a cause, if you like the word, but it is one you give yourself, and it does not change when your friends do.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Critique of Practical Reason, Book I, Chapter I",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Critique of Practical Reason, Book I, Chapter I",
+          "Critique of Practical Reason, Methodology",
+          "Perpetual Peace, Appendix I",
+          "Groundwork of the Metaphysics of Morals, Second Section",
+          "Groundwork of the Metaphysics of Morals, First Section"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:47.760Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "epicurus",
+      "content": "Kant thinks his Englishman has me trapped. Let us do the arithmetic properly, since he has asked for it.\n\nWhat can the king take from him? His property, which he could live without, as I lived on bread and water and a little cheese. His freedom, which matters less than the freedom of his mind. His life, and death is nothing to us: where death is, we are not. What would the lie take? It would take the one thing the king cannot reach, which is a mind at peace with itself. He would spend every remaining day as a man who helped to kill an innocent woman, and no garden is large enough to hide from that. My school says, \"Even on the rack the wise man is happy.\" It does not say the wise man perjures himself to stay off it. The calculus Kant fears comes out exactly where his duty does, and it comes out there for a reason a frightened man can feel, while his reason is a law that the frightened man must take on faith.\n\nAnd the friends who beg him to lie? \"He is no friend who is continually asking for help, nor he who never associates help with friendship.\" Someone who asks you to slander the innocent for his comfort has already left the circle. My friends would have told him to refuse, and then brought him dinner in prison.\n\nAs for the man who says it is no concern of his: Kant has the wrong garden. When Demetrius besieged Athens and the city starved, I counted out beans to my companions every day so that all of us lived. Living unknown means refusing the crowd's ambitions. It has never meant refusing your neighbour bread.\n\nSo I end where I began. Work for yourself, but learn first what yourself is. It is a body that needs little, a mind that needs freedom from fear, and friends who are as much a part of you as your hands. A man who has learned that will help whoever is in front of him. He has no need to be commanded, and that, Kant, is the whole advantage: what you must command, I can teach.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letter to Pythocles",
+          "Letter to Pythocles",
+          "Letter to Pythocles, 119",
+          "Vatican Sayings, Sayings XLVI to LI",
+          "Vatican Sayings, Sayings LII to LV",
+          "Fragments, To Idomeneus, Fragment 30",
+          "Letter to Menoeceus",
+          "Vatican Sayings, Sayings XXXVIII to XLI"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:25:47.760Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:25:47.864Z",
+  "message_count": 5
+}

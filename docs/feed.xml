@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:25:45.343Z</updated>
+  <updated>2026-12-12T09:25:47.864Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you work for a cause or for yourself?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-work-for-a-cause" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-you-work-for-a-cause</id>
+    <updated>2026-12-12T09:25:47.864Z</updated>
+    <summary>Kant, Epicurus discuss: Kant thinks his Englishman has me trapped. Let us do the arithmetic properly, since he has asked for it. What can the king take from him? His property, which he could live without, as I lived on…</summary>
+    <category term="work"/>
+  </entry>
   <entry>
     <title>Is hard work a virtue in itself?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-hard-work-a-virtue-in" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:20:12.448Z</updated>
     <summary>Confucius, Laozi discuss: Your Zai Wo. Three years of rites were waiting for him, and still he felt at ease after one. So what did the rule do? It did not give him love. It only showed you he lacked it. Had you forced him to…</summary>
     <category term="freedom"/>
-  </entry>
-  <entry>
-    <title>Is it better for a leader to be feared or loved?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-for-a-leader" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-better-for-a-leader</id>
-    <updated>2026-12-12T09:19:34.432Z</updated>
-    <summary>Confucius, Laozi discuss: Eight rows of dancers in the Ji courtyard. You tell that story as proof that an empty chair gets seized. Look at it again. Why did the Ji family want the eight rows? Because the rites had made eight…</summary>
-    <category term="action"/>
   </entry>
 </feed>

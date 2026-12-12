@@ -500,5 +500,265 @@
       "arendt"
     ],
     "used": true
+  },
+  {
+    "question": "Is it possible to love someone you don't respect?",
+    "category": "love",
+    "suggested": [
+      "aristotle",
+      "kierkegaard",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is romantic love an illusion nature plays on us?",
+    "category": "love",
+    "suggested": [
+      "schopenhauer",
+      "plato",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is hard work a virtue in itself?",
+    "category": "work",
+    "suggested": [
+      "confucius",
+      "zhuangzi",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you work for a cause or for yourself?",
+    "category": "work",
+    "suggested": [
+      "kant",
+      "epicurus",
+      "marcus-aurelius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is free will an illusion?",
+    "category": "freedom",
+    "suggested": [
+      "schopenhauer",
+      "kant",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Do rules make us free or keep us small?",
+    "category": "freedom",
+    "suggested": [
+      "confucius",
+      "laozi",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does pain teach anything that pleasure cannot?",
+    "category": "suffering",
+    "suggested": [
+      "epicurus",
+      "nietzsche",
+      "seneca"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is grief a weakness to overcome or a debt we owe the dead?",
+    "category": "suffering",
+    "suggested": [
+      "seneca",
+      "confucius",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Can we know anything for certain?",
+    "category": "knowledge",
+    "suggested": [
+      "wittgenstein",
+      "plato",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to know the truth or to be at peace?",
+    "category": "knowledge",
+    "suggested": [
+      "epicurus",
+      "nietzsche",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is the self something you find or something you build?",
+    "category": "self",
+    "suggested": [
+      "wang-yangming",
+      "aristotle",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you trust your gut over your reasoning?",
+    "category": "self",
+    "suggested": [
+      "wang-yangming",
+      "kant",
+      "zhuxi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Do our tools change who we are?",
+    "category": "technology",
+    "suggested": [
+      "zhuangzi",
+      "aristotle",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Would a perfectly comfortable life be a good life?",
+    "category": "technology",
+    "suggested": [
+      "epicurus",
+      "nietzsche",
+      "marcus-aurelius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it ever right to lie?",
+    "category": "virtue",
+    "suggested": [
+      "kant",
+      "confucius",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does a good intention excuse a bad result?",
+    "category": "virtue",
+    "suggested": [
+      "kant",
+      "aristotle",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Would living forever make life more meaningful or less?",
+    "category": "meaning",
+    "suggested": [
+      "epicurus",
+      "schopenhauer",
+      "marcus-aurelius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is happiness the point of life?",
+    "category": "meaning",
+    "suggested": [
+      "aristotle",
+      "kant",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is human nature fixed, or can it be remade?",
+    "category": "nature",
+    "suggested": [
+      "zhuxi",
+      "nietzsche",
+      "aristotle"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should we live according to nature?",
+    "category": "nature",
+    "suggested": [
+      "marcus-aurelius",
+      "laozi",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you follow rules or judge each case on its own?",
+    "category": "action",
+    "suggested": [
+      "kant",
+      "aristotle",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better for a leader to be feared or loved?",
+    "category": "action",
+    "suggested": [
+      "confucius",
+      "laozi",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should children be taught obedience or independence?",
+    "category": "education",
+    "suggested": [
+      "confucius",
+      "kant",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to read many books or a few deeply?",
+    "category": "education",
+    "suggested": [
+      "schopenhauer",
+      "zhuxi",
+      "seneca"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does philosophy actually change how anyone lives?",
+    "category": "meta",
+    "suggested": [
+      "epicurus",
+      "wittgenstein",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should a philosopher have to live by their own philosophy?",
+    "category": "meta",
+    "suggested": [
+      "seneca",
+      "nietzsche",
+      "schopenhauer"
+    ],
+    "used": false
   }
 ]

@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:22:20.188Z",
+  "generated_at": "2026-12-12T09:22:22.681Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-a-philosopher-have-to-live",
+      "topic": "Should a philosopher have to live by their own philosophy?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.75,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:22:22.455Z",
+      "updated_at": "2026-12-12T09:22:22.668Z",
+      "preview": "A performance. You think you have caught me there, and it is the one place you cannot. Years before Nero's centurion came, I wrote to Lucilius about exactly that afternoon. Everything a man says…"
+    },
     {
       "id": "2026-12-12-does-philosophy-actually-change-how-anyone",
       "topic": "Does philosophy actually change how anyone lives?",

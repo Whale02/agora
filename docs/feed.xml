@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:22:20.175Z</updated>
+  <updated>2026-12-12T09:22:22.668Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should a philosopher have to live by their own philosophy?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-a-philosopher-have-to-live" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-a-philosopher-have-to-live</id>
+    <updated>2026-12-12T09:22:22.668Z</updated>
+    <summary>Seneca, Nietzsche discuss: A performance. You think you have caught me there, and it is the one place you cannot. Years before Nero's centurion came, I wrote to Lucilius about exactly that afternoon. Everything a man says…</summary>
+    <category term="meta"/>
+  </entry>
   <entry>
     <title>Does philosophy actually change how anyone lives?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-philosophy-actually-change-how-anyone" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:19:27.532Z</updated>
     <summary>Zhu Xi, Nietzsche discuss: The child at the well. Mencius chose his example well, a small child, no enemy, no rival, nothing at stake. Of course the hand goes out. Now change one detail. Make the child the son of the man who…</summary>
     <category term="nature"/>
-  </entry>
-  <entry>
-    <title>Is happiness the point of life?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-happiness-the-point-of-life" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-happiness-the-point-of-life</id>
-    <updated>2026-12-12T09:19:24.907Z</updated>
-    <summary>Aristotle, Kant discuss: The jewel in a box. I like the image, and I will answer it with a man who is not in a box. Take an upright man in the greatest distress, which he could escape by one small lie, perhaps a lie that…</summary>
-    <category term="meaning"/>
   </entry>
 </feed>

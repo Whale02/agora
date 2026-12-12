@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:59.215Z",
+  "generated_at": "2026-12-12T06:53:01.598Z",
   "conversations": [
+    {
+      "id": "2026-12-12-should-you-try-to-be-consistent",
+      "topic": "Should you try to be consistent, or embrace contradiction?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.75,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:53:01.390Z",
+      "updated_at": "2026-12-12T06:53:01.587Z",
+      "preview": "Both ends in one man, held by a harness. I have met that man. I taught him for three years at Mieza. Alexander was magnanimous to Darius's family and cruel at Tyre. He wept over his friends and,…"
+    },
     {
       "id": "2026-12-12-is-authenticity-possible-or-are-we",
       "topic": "Is authenticity possible, or are we always performing?",

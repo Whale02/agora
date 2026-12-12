@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:59.204Z</updated>
+  <updated>2026-12-12T06:53:01.587Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you try to be consistent, or embrace contradiction?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-try-to-be-consistent" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-you-try-to-be-consistent</id>
+    <updated>2026-12-12T06:53:01.587Z</updated>
+    <summary>Nietzsche, Aristotle discuss: Both ends in one man, held by a harness. I have met that man. I taught him for three years at Mieza. Alexander was magnanimous to Darius's family and cruel at Tyre. He wept over his friends and,…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>Is authenticity possible, or are we always performing?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-authenticity-possible-or-are-we" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:13.768Z</updated>
     <summary>Laozi, Hannah Arendt discuss: You have taken my refuser into your water, and she will not stay there. Water yields to everything and obeys nothing because it has no self to give or withhold. Her refusal comes from the fact that…</summary>
     <category term="action"/>
-  </entry>
-  <entry>
-    <title>Are humans fundamentally good or fundamentally selfish?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-are-humans-fundamentally-good-or-fundamentally" rel="alternate"/>
-    <id>urn:agora:2026-12-12-are-humans-fundamentally-good-or-fundamentally</id>
-    <updated>2026-12-12T06:52:11.784Z</updated>
-    <summary>Wang Yangming, Schopenhauer discuss: A clever move, and I will pay for it honestly. Yes, I wrote of &quot;natural Compassion, which in every man is innate and indestructible&quot;. I meant it. Nobody is wholly without the spark. And yes, in…</summary>
-    <category term="nature"/>
   </entry>
 </feed>

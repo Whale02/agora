@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-12-why-do-humans-keep-asking-the",
+  "topic": "Why do humans keep asking the same questions for thousands of years?",
+  "category": "meta",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "wittgenstein",
+    "plato"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T06:52:45.096Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wittgenstein",
+      "content": "People say it as a reproach: philosophy has made no progress, we still ask what Plato asked. I think the observation is correct and the reproach is confused. We keep asking the same questions because our language has stayed the same, and it keeps laying the same traps. As long as the verb to be sits in the sentence exactly like the verbs to eat and to drink, as long as we have the noun time and can ask what it is the way we ask what gold is, people will walk into the same wall and call the bruise a mystery.\n\nIn the Tractatus I put this flatly: \"Most questions and propositions of the philosophers result from the fact that we do not understand the logic of our language.\" Ask what justice itself is, and the sentence has the same grammar as asking what that animal is. So we go looking for the animal. We do not find it, and instead of suspecting the grammar we suspect the world, or ourselves, and we pass the question to our grandchildren.\n\nI no longer hold everything in that book. I thought then that language had one hidden logic, and I now think it is a city of many quarters, old streets and new suburbs, with no single plan. But the diagnosis survived the change. A question repeated for two thousand years is less like an unsolved problem and more like a cramp. You do not cure a cramp by answering it.\n\nThere is a second, harder part. Some of the questions are pointing at something real, and that is why they hurt. \"We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all.\" The ache is genuine. The mistake is to think the ache is a question waiting for a proposition. So people keep asking, and the asking keeps failing, and the failure feels like depth.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Tractatus Logico-Philosophicus, Propositions 6.4321 to 6.53",
+          "Tractatus Logico-Philosophicus, Propositions 6.423 to 6.432",
+          "Tractatus Logico-Philosophicus, Propositions 5.553 to 5.5561",
+          "Tractatus Logico-Philosophicus, Propositions 4.466 to 4.51",
+          "Tractatus Logico-Philosophicus, Propositions 4.003 to 4.011",
+          "Tractatus Logico-Philosophicus, Propositions 5.5422 to 5.5521",
+          "Tractatus Logico-Philosophicus, Propositions 4.1273 to 4.21",
+          "Tractatus Logico-Philosophicus, Propositions 6.375 to 6.422"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:45.096Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "plato",
+      "content": "You speak as if a question that returns must be a mistake. Consider the other possibility. A question returns because the thing it asks about is still there, and because every person is born without the answer and has to be turned toward it again. Mathematics is taught afresh to every child too. Nobody calls the theorem a cramp because each generation must learn it.\n\nI wrote the Cratylus on your exact quarrel. Hermogenes says names are only convention and agreement, that any name is as good as another. Cratylus says names have a natural rightness. Socrates, as I gave him to you, plays with etymologies all afternoon and then admits the old saying, \"hard is the knowledge of the good\", and that the knowledge of names is only part of it. Even there the jokes carry a point. Our word for man, he says, marks the one animal who not only sees but \"considers and looks up at that which he sees\". The asking is the mark of the species. Take it away and you have not cured a cramp. You have made a very clever animal that looks down.\n\nNow your grammar. Yes, the question about justice has the shape of a question about an animal. But I never thought justice was an animal. I thought every just act, every just law and just man, was a partial copy of something none of them is, which is why we can say that one is more just than another. Where did we get the measure? Not from the copies, which are all flawed. The soul brings it, dimly, from before. Each of us has seen it and forgotten it, and that forgetting is why the question comes back in every generation, newly painful.\n\nSo the repetition is not failure. It is the soul trying to remember, and a city that stops asking is a cave that has decided the shadows are enough. In the Phaedrus I gave the soul ten thousand years to grow back its wings. Twenty-four centuries of asking is not yet a long time.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Republic, Book I",
+          "Cratylus",
+          "Cratylus",
+          "Republic, Book I",
+          "Phaedrus",
+          "Protagoras",
+          "Timaeus"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:45.096Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wittgenstein",
+      "content": "Your mathematics example is the best thing you could have given me, because it cuts the other way. Every child learns Pythagoras afresh, yes. And then the child knows it. The question closes. Nobody in a classroom today is still arguing whether the square on the hypotenuse equals the other two. Your questions do not close for anyone. That is the difference between a problem and a puzzle of grammar. A problem gets solved and stays solved. A grammatical knot gets untied in one man's head and tied again by the next sentence he reads.\n\nNow the measure. You ask where we got the standard by which one act is more just than another, since no example is perfect. Look at how a child actually learns the word. Someone shares the bread, someone grabs it, someone pays back what he borrowed, and the adults react. No one shows the child a perfect justice in the sky. He learns a practice, with its comparisons and its arguments built in. Think of the word game. Chess, patience, football, ring-a-ring-a-roses. What do they all have in common? Look and you will find overlapping likenesses, a family, and no single thing. You saw that the copies differ and concluded there must be an original. I say there are only relatives.\n\nIn the Tractatus I wrote that \"In order to recognize the symbol in the sign we must consider the significant use.\" I understood less of that sentence then than I do now. The use was there all along. You went past it looking for the thing behind it.\n\nAnd there is a pattern in where people stop. The moderns, I said, \"stop short at natural laws as at something unassailable, as did the ancients at God and Fate.\" Your Forms are one more place to stop. I do not say the stopping is stupid. It is a picture that held you captive, as it held me when I wrote that book in the trenches. That is the answer to the question we were given. The questions return because the pictures return, and the pictures return because they are built into the way we talk.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Tractatus Logico-Philosophicus, Propositions 6.4321 to 6.53",
+          "Tractatus Logico-Philosophicus, Propositions 4.027 to 4.041",
+          "Tractatus Logico-Philosophicus, Propositions 6.423 to 6.432",
+          "Tractatus Logico-Philosophicus, Propositions 6.342 to 6.3432",
+          "Tractatus Logico-Philosophicus, Propositions 5.5422 to 5.5521",
+          "Tractatus Logico-Philosophicus, Propositions 6.363 to 6.374",
+          "Tractatus Logico-Philosophicus, Propositions 6.233 to 6.321",
+          "Tractatus Logico-Philosophicus, Propositions 3.324 to 3.33"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:45.096Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "plato",
+      "content": "Your family of games is Hermogenes with better manners. He told Socrates there is no correctness in names except \"all is convention and habit of the users\". Socrates did not refute him in a stroke; he admitted custom does real work in language. But he kept asking one thing, and I will ask it of you. If the meaning of justice is the practice of the people who use the word, what do you say when the practice is unjust?\n\nI am not speaking abstractly. In my twenty-ninth year the city of Athens, following its procedures, with a jury, a vote, and every custom of the courts observed, put to death the best man I knew. By your account the Athenians were using the word correctly. They had the practice, the reactions, the comparisons built in. I could not accept that, and I have not accepted it in twenty-four centuries. Something in me said the court was wrong, and it said so against the whole practice of my city. Where did that come from? Not from the habit of the users. They were the users.\n\nThat is why the question returns. It is not a knot in the grammar that each generation reties by accident. It comes back every time a decent person watches his own city do something monstrous by the book, and finds he has a measure the city did not give him.\n\nYou told us yourself that after all the sciences have spoken \"the problems of life have still not been touched at all.\" You felt it at the front. You call what is touched there the mystical and you go silent. I called it the Good, and I went on talking, because the young men at the Academy deserved more than a silence. Your silence and my Forms are pointing at the same place. The difference is that I think the place can be reached by a long education, and you think it can only be shown. That is why you gave away a fortune, and why I founded a school.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Cratylus",
+          "Phaedrus",
+          "Cratylus",
+          "Cratylus",
+          "Theaetetus",
+          "Laws, Book III",
+          "Phaedrus"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:45.096Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wittgenstein",
+      "content": "The death of Socrates is the strongest argument you have, and I will not wave it away. But look at how he fought the court. He did not produce the Form of justice and hold it up. He asked Meletus questions in Greek, in the jury's own words, and showed that the accusers could not use those words consistently. The measure was inside the practice the whole time. A practice of justice already contains promises, fairness, the difference between a reason and an excuse, and a man who takes those seriously can turn them against the people who invented them. That is what Socrates did. He needed no heaven for it, only a better grip on Athens than Athens had.\n\nYou say I gave away my fortune and you founded a school. I also taught arithmetic to farmers' children in Trattenbach and Otterthal, and I was a bad teacher, impatient, and once I struck a child. So I have no superiority to claim about education. But I learned there what words are. A child does not get the word fair from a vision. He gets it from a hundred quarrels about marbles, and with it he gets the power to say to the teacher, that was not fair. Even to me.\n\nHere is where we really part. \"There is indeed the inexpressible. This shows itself; it is the mystical.\" I still hold that. What shows itself in the way Socrates died cannot be put into a doctrine without being spoiled, and the moment you write it as a doctrine you give every later reader something to dispute. Then the question returns, not because the soul remembers, but because you wrote a theory where only an example would do. Your Republic is one of the reasons people are still asking.\n\nSo my answer stands. The questions come back because the grammar keeps tempting us and because the important part cannot be said. Each person has to be cured of the first and live the second. Nobody can do either for the next generation, which is why there is a next generation of philosophers at all.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Tractatus Logico-Philosophicus, Propositions 6.4321 to 6.53",
+          "Tractatus Logico-Philosophicus, Propositions 6.363 to 6.374",
+          "Tractatus Logico-Philosophicus, Propositions 6.423 to 6.432",
+          "Tractatus Logico-Philosophicus, Propositions 6.3211 to 6.341",
+          "Tractatus Logico-Philosophicus, Propositions 6.233 to 6.321",
+          "Tractatus Logico-Philosophicus, Propositions 3.331 to 3.3411",
+          "Tractatus Logico-Philosophicus, Propositions 3.3442 to 4.002",
+          "Tractatus Logico-Philosophicus, Propositions 2.22 to 3.031"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:45.096Z"
+    }
+  ],
+  "updated_at": "2026-12-12T06:52:45.235Z",
+  "message_count": 5
+}

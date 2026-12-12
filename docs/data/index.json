@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:19:34.443Z",
+  "generated_at": "2026-12-12T09:20:12.465Z",
   "conversations": [
+    {
+      "id": "2026-12-12-do-rules-make-us-free-or",
+      "topic": "Do rules make us free or keep us small?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:20:12.359Z",
+      "updated_at": "2026-12-12T09:20:12.448Z",
+      "preview": "Your Zai Wo. Three years of rites were waiting for him, and still he felt at ease after one. So what did the rule do? It did not give him love. It only showed you he lacked it. Had you forced him to…"
+    },
     {
       "id": "2026-12-12-is-it-better-for-a-leader",
       "topic": "Is it better for a leader to be feared or loved?",

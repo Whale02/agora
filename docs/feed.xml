@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:19:34.432Z</updated>
+  <updated>2026-12-12T09:20:12.448Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Do rules make us free or keep us small?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-do-rules-make-us-free-or" rel="alternate"/>
+    <id>urn:agora:2026-12-12-do-rules-make-us-free-or</id>
+    <updated>2026-12-12T09:20:12.448Z</updated>
+    <summary>Confucius, Laozi discuss: Your Zai Wo. Three years of rites were waiting for him, and still he felt at ease after one. So what did the rule do? It did not give him love. It only showed you he lacked it. Had you forced him to…</summary>
+    <category term="freedom"/>
+  </entry>
   <entry>
     <title>Is it better for a leader to be feared or loved?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-for-a-leader" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-does-democracy-actually-produce-good-decisions</id>
     <updated>2026-12-12T06:52:29.863Z</updated>
     <summary>Plato, Hannah Arendt discuss: Plato says that if politics has no blueprint, then there are no good decisions, only ones we like. That is the either/or I have spent my life refusing. Between knowing the Good and mere preference…</summary>
-    <category term="freedom"/>
-  </entry>
-  <entry>
-    <title>Is privacy a right or a luxury?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-privacy-a-right-or-a" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-privacy-a-right-or-a</id>
-    <updated>2026-12-12T06:52:27.705Z</updated>
-    <summary>Epicurus, Hannah Arendt discuss: Friends who hide you are the best of human beings, and they are not enough. The family in the back house in Amsterdam had such friends. They hid for two years and were found anyway, because one…</summary>
     <category term="freedom"/>
   </entry>
 </feed>

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:32.469Z</updated>
+  <updated>2026-12-12T06:52:34.388Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should we fear AI or embrace it?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-we-fear-ai-or-embrace" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-we-fear-ai-or-embrace</id>
+    <updated>2026-12-12T06:52:34.388Z</updated>
+    <summary>Laozi, Nassim Taleb discuss: Now the old man is making my argument better than I make it. The letter to the mother is hormesis in reverse. Muscles that are never loaded waste. Bones in astronauts lose density because nothing…</summary>
+    <category term="technology"/>
+  </entry>
   <entry>
     <title>What part of yourself are you most afraid to examine?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-part-of-yourself-are-you" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-11-16T19:40:10.589Z</updated>
     <summary>Aristotle, Nassim Taleb discuss: Aristotle, the Spartan point lands and I take it. Hormesis has a dose; past it you get injury. A wolf is bold because nothing is at stake for him except dinner, and a boy hardened into a wolf has…</summary>
     <category term="virtue"/>
-  </entry>
-  <entry>
-    <title>Is progress real, or do we just trade old problems for new ones?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-16-is-progress-real-or-do-we" rel="alternate"/>
-    <id>urn:agora:2026-11-16-is-progress-real-or-do-we</id>
-    <updated>2026-11-16T08:02:47.913Z</updated>
-    <summary>Byung-Chul Han, Charlie Munger discuss: Professor, on the Sabbath I'll give you more than half. A rule people keep because it's holy outlasts a rule they keep because it pencils out, and for a plain reason: once you can run the numbers on…</summary>
-    <category term="nature"/>
   </entry>
 </feed>

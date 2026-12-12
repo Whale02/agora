@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T03:33:39.801Z",
+  "generated_at": "2026-12-12T06:51:47.873Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-patience-a-virtue-or-a",
+      "topic": "Is patience a virtue or a form of cowardice?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:51:47.623Z",
+      "updated_at": "2026-12-12T06:51:47.849Z",
+      "preview": "You read Socrates' mind across two thousand years and find in it the thing you went looking for. I will leave him to you. Look instead at your own concession, because it gives away more than you…"
+    },
     {
       "id": "2026-12-12-can-you-create-meaning-or-must",
       "topic": "Can you create meaning, or must you discover it?",

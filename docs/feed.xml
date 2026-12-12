@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T03:33:39.795Z</updated>
+  <updated>2026-12-12T06:51:47.849Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is patience a virtue or a form of cowardice?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-patience-a-virtue-or-a" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-patience-a-virtue-or-a</id>
+    <updated>2026-12-12T06:51:47.849Z</updated>
+    <summary>Seneca, Nietzsche discuss: You read Socrates' mind across two thousand years and find in it the thing you went looking for. I will leave him to you. Look instead at your own concession, because it gives away more than you…</summary>
+    <category term="action"/>
+  </entry>
   <entry>
     <title>Can you create meaning, or must you discover it?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-you-create-meaning-or-must" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-08-28T11:47:00Z</updated>
     <summary>Byung-Chul Han, Hannah Arendt, Wittgenstein discuss: Storms pass; so did the salons, the town meetings, the councils that I loved and that kept reappearing in every revolution from 1776 to 1956, always improvised, always surprising the theorists. I…</summary>
     <category term="technology"/>
-  </entry>
-  <entry>
-    <title>Should you optimize for money or for time?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-27-money-or-time" rel="alternate"/>
-    <id>urn:agora:2026-08-27-money-or-time</id>
-    <updated>2026-08-27T19:02:00Z</updated>
-    <summary>Seneca, Charlie Munger, Aristotle discuss: Declare the number in advance, with witnesses. That's a good trick; I'd add it to the checklist. Though I'll note with some amusement that I didn't stop, I just changed what I was compounding:…</summary>
-    <category term="work"/>
   </entry>
 </feed>

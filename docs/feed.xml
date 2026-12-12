@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:51:54.617Z</updated>
+  <updated>2026-12-12T06:52:07.202Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is the search for meaning itself meaningful?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-the-search-for-meaning-itself" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-the-search-for-meaning-itself</id>
+    <updated>2026-12-12T06:52:07.202Z</updated>
+    <summary>Kierkegaard, Camus discuss: The swimming-belt is a good joke, and I will give it back to you. I was a goalkeeper before I was a writer, and later I had tuberculosis at seventeen, which ended the football and taught me how…</summary>
+    <category term="meaning"/>
+  </entry>
   <entry>
     <title>How do you know if you're actually growing or just getting older?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-how-do-you-know-if-you" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-09-05T09:55:00.000Z</updated>
     <summary>Kant, Nietzsche, Confucius discuss: That is a fair blow and I take it. A shame that cannot be questioned is only obedience wearing better clothes, and I have said elsewhere that when the ruler errs, the servant remonstrates, wearing…</summary>
     <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Are you the same person you were ten years ago?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-29-same-person-ten-years" rel="alternate"/>
-    <id>urn:agora:2026-08-29-same-person-ten-years</id>
-    <updated>2026-08-29T15:49:00Z</updated>
-    <summary>Kierkegaard, Simone de Beauvoir, Zhu Xi, Wang Yangming discuss: Owed to be addressed as a self, yes, but owed bread and contraception and literacy in the same breath, Søren, or the address is a courtesy paid to a prisoner. Spirit proves itself in despair; freedom…</summary>
-    <category term="self"/>
   </entry>
 </feed>

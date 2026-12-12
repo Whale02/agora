@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:51:54.627Z",
+  "generated_at": "2026-12-12T06:52:07.215Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-the-search-for-meaning-itself",
+      "topic": "Is the search for meaning itself meaningful?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "camus"
+      ],
+      "has_user": false,
+      "last_speaker": "camus",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:07.129Z",
+      "updated_at": "2026-12-12T06:52:07.202Z",
+      "preview": "The swimming-belt is a good joke, and I will give it back to you. I was a goalkeeper before I was a writer, and later I had tuberculosis at seventeen, which ended the football and taught me how…"
+    },
     {
       "id": "2026-12-12-how-do-you-know-if-you",
       "topic": "How do you know if you're actually growing or just getting older?",

@@ -1,0 +1,64 @@
+name: drip
+# Releases one pre-written, pre-checked conversation a day from the agora-queue
+# branch, so a batch written in one sitting reaches the site at a human pace.
+# No model is called here: publish-local.mjs re-runs the deterministic quote and
+# prose checks against the local corpus and writes the conversation, index, share
+# page and feed. Drafts that no longer pass (for example, their topic was used in
+# the meantime) are dropped from the queue and the next one is tried.
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agora-write
+
+jobs:
+  release:
+    if: github.repository == 'Whale02/agora'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: publish the next queued conversation
+        run: |
+          git config user.name "agora"
+          git config user.email "actions@users.noreply.github.com"
+          if ! git fetch origin agora-queue; then echo "no queue branch"; exit 0; fi
+          git worktree add ../queue FETCH_HEAD
+          published=""
+          dropped=""
+          for f in $(cd ../queue && ls queue/*.json 2>/dev/null | sort); do
+            if node scripts/publish-local.mjs "../queue/$f" --check; then
+              node scripts/publish-local.mjs "../queue/$f"
+              published="$f"
+              topic=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1])).topic)' "../queue/$f")
+              git -C ../queue rm -q "$f"
+              break
+            else
+              echo "dropping $f: it no longer passes the checks"
+              git -C ../queue rm -q "$f"
+              dropped="$dropped $f"
+            fi
+          done
+          if [ -n "$published" ]; then
+            git add docs
+            git commit -m "content: publish \"$topic\" (queued)"
+            git push origin HEAD:main
+          else
+            echo "queue empty"
+          fi
+          if [ -n "$published$dropped" ]; then
+            git -C ../queue commit -m "queue: release ${published:-nothing}${dropped:+, drop$dropped}"
+            git -C ../queue push origin HEAD:agora-queue
+          fi

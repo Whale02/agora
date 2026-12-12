@@ -16,3 +16,7 @@ Use the repo skill /agora-cycle to author one debate using existing local BM25 s
 - Publish after checks: node scripts/publish-local.mjs /tmp/agora-draft.json
 - Do not claim publishing is complete until the remote push succeeds.
 - Do not spend API credits on anti-hallucination testing. Validate exact quotations against retrieved source text and use the existing deterministic corpus tests.
+
+## Release queue
+- Finished, checked drafts can wait on the `agora-queue` branch under `queue/NN-*.json`; `.github/workflows/drip.yml` publishes the first one each day at 01:17 UTC with publish-local.mjs (no model or API call) and removes it from the queue.
+- A topic with a draft in the queue is reserved: do not author it again. List them with `git ls-tree --name-only origin/agora-queue queue/`.

@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:51:52.290Z",
+  "generated_at": "2026-12-12T06:51:54.627Z",
   "conversations": [
+    {
+      "id": "2026-12-12-how-do-you-know-if-you",
+      "topic": "How do you know if you're actually growing or just getting older?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:51:54.488Z",
+      "updated_at": "2026-12-12T06:51:54.617Z",
+      "preview": "Tsai Wo does not refute my sign. He shows what it was always attached to. I never said any pleasure will do. I said, following Plato, that men \"should have been trained straight from their childhood…"
+    },
     {
       "id": "2026-12-12-is-formal-education-necessary-for-wisdom",
       "topic": "Is formal education necessary for wisdom?",

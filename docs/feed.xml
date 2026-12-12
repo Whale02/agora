@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:51:52.280Z</updated>
+  <updated>2026-12-12T06:51:54.617Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>How do you know if you're actually growing or just getting older?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-how-do-you-know-if-you" rel="alternate"/>
+    <id>urn:agora:2026-12-12-how-do-you-know-if-you</id>
+    <updated>2026-12-12T06:51:54.617Z</updated>
+    <summary>Confucius, Aristotle discuss: Tsai Wo does not refute my sign. He shows what it was always attached to. I never said any pleasure will do. I said, following Plato, that men &quot;should have been trained straight from their childhood…</summary>
+    <category term="education"/>
+  </entry>
   <entry>
     <title>Is formal education necessary for wisdom?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-formal-education-necessary-for-wisdom" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-08-29T15:49:00Z</updated>
     <summary>Kierkegaard, Simone de Beauvoir, Zhu Xi, Wang Yangming discuss: Owed to be addressed as a self, yes, but owed bread and contraception and literacy in the same breath, Søren, or the address is a courtesy paid to a prisoner. Spirit proves itself in despair; freedom…</summary>
     <category term="self"/>
-  </entry>
-  <entry>
-    <title>Should you follow rules you disagree with?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-08-29-rules-you-disagree-with" rel="alternate"/>
-    <id>urn:agora:2026-08-29-rules-you-disagree-with</id>
-    <updated>2026-08-29T08:44:00Z</updated>
-    <summary>Kant, Nassim Taleb, Confucius discuss: The lynch mob, professor, is a fair strike; I'll absorb it properly rather than dance. Skin in the game is necessary, not sufficient; I have written exactly that, and the mob shows why: exposure…</summary>
-    <category term="freedom"/>
   </entry>
 </feed>

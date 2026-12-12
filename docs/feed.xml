@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:53:01.587Z</updated>
+  <updated>2026-12-12T09:19:24.907Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is happiness the point of life?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-happiness-the-point-of-life" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-happiness-the-point-of-life</id>
+    <updated>2026-12-12T09:19:24.907Z</updated>
+    <summary>Aristotle, Kant discuss: The jewel in a box. I like the image, and I will answer it with a man who is not in a box. Take an upright man in the greatest distress, which he could escape by one small lie, perhaps a lie that…</summary>
+    <category term="meaning"/>
+  </entry>
   <entry>
     <title>Should you try to be consistent, or embrace contradiction?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-try-to-be-consistent" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-how-do-you-know-when-to</id>
     <updated>2026-12-12T06:52:15.790Z</updated>
     <summary>Marcus Aurelius, Laozi discuss: Nobody governs from the beginning, you say. Every morning is a beginning. Look at your own triumph. You rode with your son beside you, and you had already named him to rule after you. There was the…</summary>
-    <category term="action"/>
-  </entry>
-  <entry>
-    <title>When is doing nothing the wisest choice?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-when-is-doing-nothing-the-wisest" rel="alternate"/>
-    <id>urn:agora:2026-12-12-when-is-doing-nothing-the-wisest</id>
-    <updated>2026-12-12T06:52:13.768Z</updated>
-    <summary>Laozi, Hannah Arendt discuss: You have taken my refuser into your water, and she will not stay there. Water yields to everything and obeys nothing because it has no self to give or withhold. Her refusal comes from the fact that…</summary>
     <category term="action"/>
   </entry>
 </feed>

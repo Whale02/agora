@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:14:06.391Z",
+  "generated_at": "2026-12-12T09:19:24.924Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-happiness-the-point-of-life",
+      "topic": "Is happiness the point of life?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "aristotle",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "kant",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:24.678Z",
+      "updated_at": "2026-12-12T09:19:24.907Z",
+      "preview": "The jewel in a box. I like the image, and I will answer it with a man who is not in a box. Take an upright man in the greatest distress, which he could escape by one small lie, perhaps a lie that…"
+    },
     {
       "id": "2026-12-12-should-you-try-to-be-consistent",
       "topic": "Should you try to be consistent, or embrace contradiction?",

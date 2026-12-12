@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:25.690Z</updated>
+  <updated>2026-12-12T06:52:27.705Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is privacy a right or a luxury?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-privacy-a-right-or-a" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-privacy-a-right-or-a</id>
+    <updated>2026-12-12T06:52:27.705Z</updated>
+    <summary>Epicurus, Hannah Arendt discuss: Friends who hide you are the best of human beings, and they are not enough. The family in the back house in Amsterdam had such friends. They hid for two years and were found anyway, because one…</summary>
+    <category term="freedom"/>
+  </entry>
   <entry>
     <title>What would you do if money were irrelevant?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-would-you-do-if-money" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-11-15-should-we-try-to-control-nature</id>
     <updated>2026-11-15T16:26:57.584Z</updated>
     <summary>Laozi, Kant, Nassim Taleb, Epicurus discuss: Laozi, you ask which comes first in my garden, the study or the stillness. The stillness is the end, and the study is only medicine. I grant that a man born without fears would need no physics at…</summary>
-    <category term="nature"/>
-  </entry>
-  <entry>
-    <title>What can we learn from animals that we've forgotten?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-15-what-can-we-learn-from-animals" rel="alternate"/>
-    <id>urn:agora:2026-11-15-what-can-we-learn-from-animals</id>
-    <updated>2026-11-15T07:55:02.764Z</updated>
-    <summary>Zhuangzi, Schopenhauer discuss: Zhuangzi, your stick is well aimed, and I take it. Most of the misery a dog actually meets has a man at the other end of it: the chain, the cart, the vivisector's table. Bo-le is a European too; we…</summary>
     <category term="nature"/>
   </entry>
 </feed>

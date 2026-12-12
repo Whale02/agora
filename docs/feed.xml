@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:25:42.908Z</updated>
+  <updated>2026-12-12T09:25:45.343Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is hard work a virtue in itself?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-hard-work-a-virtue-in" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-hard-work-a-virtue-in</id>
+    <updated>2026-12-12T09:25:45.343Z</updated>
+    <summary>Confucius, Zhuangzi discuss: Somebody else built my road? I wove sandals for a living in a back lane of Meng and once had to go and beg a loan of grain from the Marquis of Jianhe. Nobody built me anything. But I take his point…</summary>
+    <category term="work"/>
+  </entry>
   <entry>
     <title>Is romantic love an illusion nature plays on us?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-romantic-love-an-illusion-nature" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-is-it-better-for-a-leader</id>
     <updated>2026-12-12T09:19:34.432Z</updated>
     <summary>Confucius, Laozi discuss: Eight rows of dancers in the Ji courtyard. You tell that story as proof that an empty chair gets seized. Look at it again. Why did the Ji family want the eight rows? Because the rites had made eight…</summary>
-    <category term="action"/>
-  </entry>
-  <entry>
-    <title>Should you follow rules or judge each case on its own?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-follow-rules-or-judge" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-you-follow-rules-or-judge</id>
-    <updated>2026-12-12T09:19:32.189Z</updated>
-    <summary>Kant, Aristotle discuss: I thank Kant for the murderer at the door. It settles the matter better than anything I could have invented. Here is a man whose friend trusts him with his life, and the rule tells him to open his…</summary>
     <category term="action"/>
   </entry>
 </feed>

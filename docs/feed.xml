@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T09:20:19.726Z</updated>
+  <updated>2026-12-12T09:20:32.915Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it better to know the truth or to be at peace?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-know-the" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-it-better-to-know-the</id>
+    <updated>2026-12-12T09:20:32.915Z</updated>
+    <summary>Epicurus, Nietzsche discuss: Yes. I decided in advance, and I will not apologise for it. I told Pythocles that knowledge of the heavens &quot;has no other end in view than peace of mind and firm conviction.&quot; A doctor who studies the…</summary>
+    <category term="knowledge"/>
+  </entry>
   <entry>
     <title>Can we know anything for certain?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-we-know-anything-for-certain" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:38.611Z</updated>
     <summary>Confucius, Seneca discuss: Terror and fond regard. Yes. You have read me more accurately in one afternoon than the Senate did in twenty years, and I will not argue with the diagnosis. I loved the boy. I was afraid of the man.…</summary>
     <category term="virtue"/>
-  </entry>
-  <entry>
-    <title>Has technology made us happier?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-has-technology-made-us-happier" rel="alternate"/>
-    <id>urn:agora:2026-12-12-has-technology-made-us-happier</id>
-    <updated>2026-12-12T06:52:36.346Z</updated>
-    <summary>Epicurus, Byung-Chul Han discuss: Put it in a drawer. This is the answer I hear most often, and it is the answer the system wants. Notice its form. If you are exhausted, the fault is yours. You lacked discipline. You did not build…</summary>
-    <category term="technology"/>
   </entry>
 </feed>

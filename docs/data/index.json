@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T09:20:19.737Z",
+  "generated_at": "2026-12-12T09:20:32.932Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-it-better-to-know-the",
+      "topic": "Is it better to know the truth or to be at peace?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:32.764Z",
+      "updated_at": "2026-12-12T09:20:32.915Z",
+      "preview": "Yes. I decided in advance, and I will not apologise for it. I told Pythocles that knowledge of the heavens \"has no other end in view than peace of mind and firm conviction.\" A doctor who studies the…"
+    },
     {
       "id": "2026-12-12-can-we-know-anything-for-certain",
       "topic": "Can we know anything for certain?",

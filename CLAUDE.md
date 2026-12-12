@@ -15,6 +15,7 @@ Use the repo skill /agora-cycle to author one debate using existing local BM25 s
 - Check a new draft: node scripts/publish-local.mjs /tmp/agora-draft.json --check
 - Publish after checks: node scripts/publish-local.mjs /tmp/agora-draft.json
 - Do not claim publishing is complete until the remote push succeeds.
+- Follow writing/debate-standards.md for argument quality (clash, responsiveness, no straw men, no recycled anecdotes or stock closers).
 - Do not spend API credits on anti-hallucination testing. Validate exact quotations against retrieved source text and use the existing deterministic corpus tests.
 
 ## Release queue

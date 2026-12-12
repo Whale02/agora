@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:13.768Z</updated>
+  <updated>2026-12-12T06:52:15.790Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>How do you know when to fight and when to let go?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-how-do-you-know-when-to" rel="alternate"/>
+    <id>urn:agora:2026-12-12-how-do-you-know-when-to</id>
+    <updated>2026-12-12T06:52:15.790Z</updated>
+    <summary>Marcus Aurelius, Laozi discuss: Nobody governs from the beginning, you say. Every morning is a beginning. Look at your own triumph. You rode with your son beside you, and you had already named him to rule after you. There was the…</summary>
+    <category term="action"/>
+  </entry>
   <entry>
     <title>When is doing nothing the wisest choice?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-when-is-doing-nothing-the-wisest" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-11-12T20:48:00Z</updated>
     <summary>Byung-Chul Han, Marcus Aurelius, Nassim Taleb discuss: The emperor just used my own argument against me and I am not sure he is wrong. But I will say this. Marcus compounds his virtue in a tent where the only technology is a candle. Put Marcus in a…</summary>
     <category term="technology"/>
-  </entry>
-  <entry>
-    <title>What's more important: being kind or being honest?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-kind-or-honest" rel="alternate"/>
-    <id>urn:agora:2026-09-05-kind-or-honest</id>
-    <updated>2026-09-05T18:36:00.000Z</updated>
-    <summary>Kant, Confucius, Nietzsche discuss: Then the table did its work. 君子以文會友，以友輔仁。The noble person meets friends through culture, and by their friendship helps his virtue. That is not a compliment to us. It is a description of what just…</summary>
-    <category term="virtue"/>
   </entry>
 </feed>

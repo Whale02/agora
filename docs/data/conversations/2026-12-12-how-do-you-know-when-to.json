@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-12-how-do-you-know-when-to",
+  "topic": "How do you know when to fight and when to let go?",
+  "category": "action",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "marcus-aurelius",
+    "laozi"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T06:52:15.743Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "marcus-aurelius",
+      "content": "I spent most of my reign fighting, so I had better not pretend the answer is always to let go. Fourteen years on the Danube against the Marcomanni and the Quadi. I did not choose that war, and I did not leave it, because the frontier was mine to hold and the people behind it were mine to protect.\n\nBut the line I drew for myself was never between fighting and not fighting. It was between two kinds of things. I wrote: \"Let there be freedom from perturbations with respect to the things which come from the external cause; and let there be justice in the things done by virtue of the internal cause\". Your own act, your own judgment, whether you lie, whether you do the just thing: fight for those to the end, and give no ground. The outcome, the weather, whether the enemy breaks, whether men praise you or curse you: let all of that go, even while you are fighting.\n\nSo a soldier can let go in the middle of a battle. He holds his post, and he does not cling to victory. That is the trick of it. Socrates, ordered by the Thirty to bring in Leon of Salamis, refused and went home. He fought, with a refusal, at real risk. What he let go of was his safety, which was never his.\n\nWhen Avidius Cassius raised Syria against me, I was told I should rage. I wanted only the chance to pardon him, and his own officers killed him before I could. The rebellion I would fight. The hatred I let go. The rule is short enough to carry: \"If it is not right, do not do it: if it is not true, do not say it.\" Everything else, give back to nature when she asks.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Meditations, Book I, 5-7",
+          "Meditations, Book XI, 38-39",
+          "Meditations, Book IX, 1",
+          "Meditations, Book XII, 16-19",
+          "Meditations, Book X, 13-15",
+          "Meditations, Book IX, 30-32",
+          "Meditations, Book VIII, 51-53",
+          "Meditations, Book VII, 64-66"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:15.743Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "laozi",
+      "content": "Fourteen years. The emperor tells this as a story about duty. I hear it as a story about lateness.\n\n\"Action should be taken before a thing has made its appearance; order should be secured before disorder has begun.\" The tree that fills your arms was a sprout once, and a sprout can be pulled with two fingers. The great war on the river was a small quarrel at a border post, a tribute withheld, a chief insulted, many years before. Whoever knows when to fight fights then, when it is small, quietly, and nobody calls it a battle. By the time there are legions, the choice is already gone. You did not choose to fight. You arrived after the choosing.\n\nYour rule has two rooms, inner and outer. Hold the inner, let go the outer. It is neat, like a fort. But the one who builds the strongest wall around his rightness is also holding something hard. I wrote, \"If we could renounce our benevolence and discard our righteousness, the people would again become filial and kindly.\" Your rightness is your last possession, Marcus. You will not let go of it even in the middle of the slaughter. So the slaughter goes on, rightly.\n\nThe man of the Tao does fight, I do not deny it. But weapons, I said, are for \"the compulsion of necessity\", and the victor stands in the place of mourning. \"He who has killed multitudes of men should weep for them with the bitterest grief\". How do you know when to fight? When it is still small, and when after it you would weep. If you would hold a triumph in Rome afterwards, let go.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Daodejing (道德经), Chapter 67",
+          "Daodejing (道德经), Chapter 68",
+          "Daodejing (道德经), Chapter 54",
+          "Daodejing (道德经), Chapter 19",
+          "Daodejing (道德经), Chapter 31",
+          "Daodejing (道德经), Chapter 64",
+          "Daodejing (道德经), Chapter 2",
+          "Daodejing (道德经), Chapter 21"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:15.743Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "marcus-aurelius",
+      "content": "Lateness. That one lands, and I will not wave it off. But see what it asks of a man. The tribes crossed the river in my first years, the year the army came back from the East with the plague in it, and they reached Aquileia in Italy. Where was the sprout I should have pulled? It was in the reign of my predecessor, or his, or in a famine among the Germans that no Roman saw. The sprout is always obvious to whoever stands afterwards. The one who has to decide stands in the middle, with a grown tree in front of him. Your counsel is wise for a man who governs from the beginning. Nobody does.\n\nAnd yes, I rode in a triumph, with my son beside me. You may count that against me. I wrote my notes partly to keep myself from enjoying it.\n\nNow my rightness, which you say I clutch. Think about what letting it go would mean in practice. Socrates had only his rightness when the Thirty sent for him, and his refusal is the reason anyone remembers that day. Throw away righteousness and the people become kind again, you say. Perhaps in a village of a hundred families. In the street, when someone is told to fetch Leon of Salamis, something has to say no.\n\nFor everything else I agree with you more than you think. I wrote about the man in the gymnasium who tears you with his nails: we do not hate him, we just keep clear of him. \"For it is in our power, as I said, to get out of the way, and to have no suspicion nor hatred.\" That is most of life. Most quarrels deserve a step aside. So here is my answer, sharpened. Fight only for the thing that would make you a different man if you surrendered it. Let go of the rest, including the wish to have been early.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Meditations, Book IV, 1-3",
+          "Meditations, Book XII, 16-19",
+          "Meditations, Book VI, 17-20",
+          "Meditations, Book III, 5-6",
+          "Meditations, Book IX, 30-32",
+          "Meditations, Book X, 13-15"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:15.743Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "laozi",
+      "content": "Nobody governs from the beginning, you say. Every morning is a beginning. Look at your own triumph. You rode with your son beside you, and you had already named him to rule after you. There was the sprout, in the chariot, at arm's length. You wrote twelve books on being a good man and did not pull it. I do not blame you for loving him. I say only that the next war, and the worse one inside Rome, was small enough to hold that day. \"people in their conduct of affairs are constantly ruining them when they are on the eve of success\". A man is never more careless than at his triumph.\n\nSocrates I give you. But look at what he did. He went home. He did not march on the Thirty or raise a party in the agora. He stood still where he was told to move. That is the soft thing, and it is why it could not be broken. \"With that gentleness I can be bold\". You call it rightness held to the end. I call it water that would not run uphill. We are describing the same man from two sides of the river.\n\nHere is where we part, and I will not blur it. You fight for what would change you if you surrendered it. That makes the self the measure, and the self is the thing that most needs to be let go. I say fight only what is still small, still soft, still easy to scatter, and only when you would weep at the end. When it has grown hard and big and you feel your rightness rising in your chest, that is the moment to be most suspicious of yourself. The stiff tree is the one the wind breaks.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Daodejing (道德经), Chapter 31",
+          "Daodejing (道德经), Chapter 64",
+          "Daodejing (道德经), Chapter 19",
+          "Daodejing (道德经), Chapter 14",
+          "Daodejing (道德经), Chapter 20",
+          "Daodejing (道德经), Chapter 38",
+          "Daodejing (道德经), Chapter 67",
+          "Daodejing (道德经), Chapter 39"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:15.743Z"
+    }
+  ],
+  "updated_at": "2026-12-12T06:52:15.790Z",
+  "message_count": 4
+}

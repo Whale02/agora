@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:13.777Z",
+  "generated_at": "2026-12-12T06:52:15.801Z",
   "conversations": [
+    {
+      "id": "2026-12-12-how-do-you-know-when-to",
+      "topic": "How do you know when to fight and when to let go?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:15.743Z",
+      "updated_at": "2026-12-12T06:52:15.790Z",
+      "preview": "Nobody governs from the beginning, you say. Every morning is a beginning. Look at your own triumph. You rode with your son beside you, and you had already named him to rule after you. There was the…"
+    },
     {
       "id": "2026-12-12-when-is-doing-nothing-the-wisest",
       "topic": "When is doing nothing the wisest choice?",

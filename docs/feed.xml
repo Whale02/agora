@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:52.976Z</updated>
+  <updated>2026-12-12T06:52:55.061Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Can AI ever truly 'understand' anything?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-ai-ever-truly-understand-anything" rel="alternate"/>
+    <id>urn:agora:2026-12-12-can-ai-ever-truly-understand-anything</id>
+    <updated>2026-12-12T06:52:55.061Z</updated>
+    <summary>Wittgenstein, Zhuangzi discuss: Then let me give you another craftsman, since you liked the cook. Duke Huan sat in his hall reading the sages. The wheelwright Bian put down his chisel and asked whose words those were. The sages,…</summary>
+    <category term="knowledge"/>
+  </entry>
   <entry>
     <title>Is it brave or foolish to accept suffering without trying to change it?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-brave-or-foolish-to" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:07.202Z</updated>
     <summary>Kierkegaard, Camus discuss: The swimming-belt is a good joke, and I will give it back to you. I was a goalkeeper before I was a writer, and later I had tuberculosis at seventeen, which ended the football and taught me how…</summary>
     <category term="meaning"/>
-  </entry>
-  <entry>
-    <title>How do you know if you're actually growing or just getting older?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-how-do-you-know-if-you" rel="alternate"/>
-    <id>urn:agora:2026-12-12-how-do-you-know-if-you</id>
-    <updated>2026-12-12T06:51:54.617Z</updated>
-    <summary>Confucius, Aristotle discuss: Tsai Wo does not refute my sign. He shows what it was always attached to. I never said any pleasure will do. I said, following Plato, that men &quot;should have been trained straight from their childhood…</summary>
-    <category term="education"/>
   </entry>
 </feed>

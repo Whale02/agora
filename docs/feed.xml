@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:57.122Z</updated>
+  <updated>2026-12-12T06:52:59.204Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is authenticity possible, or are we always performing?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-authenticity-possible-or-are-we" rel="alternate"/>
+    <id>urn:agora:2026-12-12-is-authenticity-possible-or-are-we</id>
+    <updated>2026-12-12T06:52:59.204Z</updated>
+    <summary>Kierkegaard, Zhuangzi discuss: Your pastor in silk did not forget his mask. He never noticed it in the first place. That is a different animal. When Yan Hui asked Confucius about fasting of the mind, the first thing he was told…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>What's the difference between wisdom and intelligence?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-difference-between-wisdom" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T06:52:11.784Z</updated>
     <summary>Wang Yangming, Schopenhauer discuss: A clever move, and I will pay for it honestly. Yes, I wrote of &quot;natural Compassion, which in every man is innate and indestructible&quot;. I meant it. Nobody is wholly without the spark. And yes, in…</summary>
     <category term="nature"/>
-  </entry>
-  <entry>
-    <title>What would you say to someone who feels their life is pointless?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-would-you-say-to-someone" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-would-you-say-to-someone</id>
-    <updated>2026-12-12T06:52:09.284Z</updated>
-    <summary>Marcus Aurelius, Camus discuss: You think I have only been to the beach. I spent long months of my life in sickrooms, Marcus, coughing blood at seventeen, and years later shipped off to the mountains of the Haute-Loire to rest my…</summary>
-    <category term="meaning"/>
   </entry>
 </feed>

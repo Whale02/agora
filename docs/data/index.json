@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:52:57.135Z",
+  "generated_at": "2026-12-12T06:52:59.215Z",
   "conversations": [
+    {
+      "id": "2026-12-12-is-authenticity-possible-or-are-we",
+      "topic": "Is authenticity possible, or are we always performing?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:59.128Z",
+      "updated_at": "2026-12-12T06:52:59.204Z",
+      "preview": "Your pastor in silk did not forget his mask. He never noticed it in the first place. That is a different animal. When Yan Hui asked Confucius about fasting of the mind, the first thing he was told…"
+    },
     {
       "id": "2026-12-12-what-s-the-difference-between-wisdom",
       "topic": "What's the difference between wisdom and intelligence?",

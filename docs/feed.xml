@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T06:52:38.611Z</updated>
+  <updated>2026-12-12T06:52:40.824Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Does life need a purpose to be worth living?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-life-need-a-purpose-to" rel="alternate"/>
+    <id>urn:agora:2026-12-12-does-life-need-a-purpose-to</id>
+    <updated>2026-12-12T06:52:40.824Z</updated>
+    <summary>Kant, Zhuangzi discuss: The honest man at Henry's court is a good story, Professor, and I notice you need a king, a false charge, a ruined family, and a scaffold before your purpose shows its worth. I would rather not be…</summary>
+    <category term="meaning"/>
+  </entry>
   <entry>
     <title>Is it possible to be a good person in a corrupt system?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-possible-to-be-a" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T03:33:39.795Z</updated>
     <summary>Nietzsche, Plato discuss: Very well, I grant the word. Something in me was found before it was made: the instinct that can tell rising life from sinking life. Call that discovery if it comforts you. But look at what kind of…</summary>
     <category term="meaning"/>
-  </entry>
-  <entry>
-    <title>Is it better to act imperfectly or wait for the perfect moment?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-act-imperfectly" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-better-to-act-imperfectly</id>
-    <updated>2026-12-12T03:32:47.291Z</updated>
-    <summary>Wang Yangming, Zhu Xi discuss: A respectable waiting room. I will accept the charge for the students who misuse me, and return one of my own. Someone once brought me the maxim &quot;If a thing is in harmony with the mind, do it,&quot; and I…</summary>
-    <category term="action"/>
   </entry>
 </feed>

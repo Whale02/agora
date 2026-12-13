@@ -1040,5 +1040,293 @@
       "confucius"
     ],
     "used": false
+  },
+  {
+    "question": "Should you tell a friend a hard truth about the person they love?",
+    "category": "love",
+    "suggested": [
+      "confucius",
+      "socrates"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to love or to be loved?",
+    "category": "love",
+    "suggested": [
+      "aristotle",
+      "epicurus"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you stop working when you can afford to?",
+    "category": "work",
+    "suggested": [
+      "seneca",
+      "marcus-aurelius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does the way you earn your living shape your character?",
+    "category": "work",
+    "suggested": [
+      "aristotle",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should some books be banned?",
+    "category": "freedom",
+    "suggested": [
+      "plato",
+      "arendt"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to be poor and free, or secure and in someone's service?",
+    "category": "freedom",
+    "suggested": [
+      "zhuangzi",
+      "seneca"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you hide your pain from others?",
+    "category": "suffering",
+    "suggested": [
+      "marcus-aurelius",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it right to bring children into a world full of suffering?",
+    "category": "suffering",
+    "suggested": [
+      "schopenhauer",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you trust experts?",
+    "category": "knowledge",
+    "suggested": [
+      "plato",
+      "taleb"
+    ],
+    "used": false
+  },
+  {
+    "question": "Can you know what is good and still fail to do it?",
+    "category": "knowledge",
+    "suggested": [
+      "zhuxi",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is changing your mind often a sign of wisdom?",
+    "category": "knowledge",
+    "suggested": [
+      "munger",
+      "kant"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you care what others think of you?",
+    "category": "self",
+    "suggested": [
+      "marcus-aurelius",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is regret useful?",
+    "category": "self",
+    "suggested": [
+      "nietzsche",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is pride a vice?",
+    "category": "self",
+    "suggested": [
+      "laozi",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to be just or to seem just?",
+    "category": "virtue",
+    "suggested": [
+      "plato",
+      "epicurus"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is moderation always a virtue?",
+    "category": "virtue",
+    "suggested": [
+      "aristotle",
+      "taleb"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does a good person need luck to be happy?",
+    "category": "virtue",
+    "suggested": [
+      "aristotle",
+      "seneca"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does a meaningful life need other people?",
+    "category": "meaning",
+    "suggested": [
+      "aristotle",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to be remembered or forgotten?",
+    "category": "meaning",
+    "suggested": [
+      "marcus-aurelius",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Do animals have rights?",
+    "category": "nature",
+    "suggested": [
+      "kant",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is city life bad for the soul?",
+    "category": "nature",
+    "suggested": [
+      "laozi",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you compromise your principles to get something done?",
+    "category": "action",
+    "suggested": [
+      "confucius",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it wrong to do nothing when you could help?",
+    "category": "action",
+    "suggested": [
+      "wang-yangming",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should schools teach morality?",
+    "category": "education",
+    "suggested": [
+      "zhuxi",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to learn from books or from life?",
+    "category": "education",
+    "suggested": [
+      "schopenhauer",
+      "zhuxi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Can goodness be taught?",
+    "category": "education",
+    "suggested": [
+      "wang-yangming",
+      "seneca"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should we use technology to make ourselves stronger and smarter?",
+    "category": "technology",
+    "suggested": [
+      "nietzsche",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is a life spent being entertained a wasted life?",
+    "category": "technology",
+    "suggested": [
+      "han",
+      "epicurus"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you argue to win or to find the truth?",
+    "category": "meta",
+    "suggested": [
+      "schopenhauer",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is philosophy for everyone or only for the few?",
+    "category": "meta",
+    "suggested": [
+      "epicurus",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Are there things that cannot be said but still matter most?",
+    "category": "knowledge",
+    "suggested": [
+      "wittgenstein",
+      "zhuxi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does marriage kill romantic love?",
+    "category": "love",
+    "suggested": [
+      "beauvoir",
+      "kierkegaard"
+    ],
+    "used": false
   }
 ]

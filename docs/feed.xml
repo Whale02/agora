@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-12T11:42:11.726Z</updated>
+  <updated>2026-12-13T14:25:08.458Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Does practice matter more than talent?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-13-does-practice-matter-more-than-talent" rel="alternate"/>
+    <id>urn:agora:2026-12-13-does-practice-matter-more-than-talent</id>
+    <updated>2026-12-13T14:25:08.458Z</updated>
+    <summary>Confucius, Schopenhauer discuss: I never wrote the Analects either. My students did, from memory, after I was gone. So by your measure I am already in the second rank. I can live with that. You have now answered a question nobody…</summary>
+    <category term="education"/>
+  </entry>
   <entry>
     <title>What's the difference between wisdom and intelligence?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-difference-between-wisdom" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-is-it-better-to-know-the</id>
     <updated>2026-12-12T09:20:32.915Z</updated>
     <summary>Epicurus, Nietzsche discuss: Yes. I decided in advance, and I will not apologise for it. I told Pythocles that knowledge of the heavens &quot;has no other end in view than peace of mind and firm conviction.&quot; A doctor who studies the…</summary>
-    <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Can we know anything for certain?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-can-we-know-anything-for-certain" rel="alternate"/>
-    <id>urn:agora:2026-12-12-can-we-know-anything-for-certain</id>
-    <updated>2026-12-12T09:20:19.726Z</updated>
-    <summary>Wittgenstein, Plato discuss: The diagonal surprised your friends. Good. A long division can surprise me too, and a chess problem, and nobody concludes that there is a heaven of chess positions. Working out what a rule commits…</summary>
     <category term="knowledge"/>
   </entry>
 </feed>

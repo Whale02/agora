@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-12T11:45:00.444Z",
+  "generated_at": "2026-12-13T14:25:08.467Z",
   "conversations": [
+    {
+      "id": "2026-12-13-does-practice-matter-more-than-talent",
+      "topic": "Does practice matter more than talent?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-13T14:25:08.353Z",
+      "updated_at": "2026-12-13T14:25:08.458Z",
+      "preview": "I never wrote the Analects either. My students did, from memory, after I was gone. So by your measure I am already in the second rank. I can live with that. You have now answered a question nobody…"
+    },
     {
       "id": "2026-12-12-what-s-the-difference-between-wisdom",
       "topic": "What's the difference between wisdom and intelligence?",

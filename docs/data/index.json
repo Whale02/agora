@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-13T14:25:08.467Z",
+  "generated_at": "2026-12-14T15:35:37.692Z",
   "conversations": [
+    {
+      "id": "2026-12-14-who-was-the-greatest-philosopher-and",
+      "topic": "Who was the greatest philosopher, and why?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "zhuxi"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-14T15:35:37.530Z",
+      "updated_at": "2026-12-14T15:35:37.679Z",
+      "preview": "Banned at sixty-seven and buried under the ban. I did not know that, and it changes my opinion of you, if not of your argument. We were both born out of season, then. Mine was the cheaper ban:…"
+    },
     {
       "id": "2026-12-13-does-practice-matter-more-than-talent",
       "topic": "Does practice matter more than talent?",

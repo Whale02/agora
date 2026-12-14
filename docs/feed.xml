@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-13T14:25:08.458Z</updated>
+  <updated>2026-12-14T15:35:37.679Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Who was the greatest philosopher, and why?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-14-who-was-the-greatest-philosopher-and" rel="alternate"/>
+    <id>urn:agora:2026-12-14-who-was-the-greatest-philosopher-and</id>
+    <updated>2026-12-14T15:35:37.679Z</updated>
+    <summary>Nietzsche, Zhu Xi discuss: Banned at sixty-seven and buried under the ban. I did not know that, and it changes my opinion of you, if not of your argument. We were both born out of season, then. Mine was the cheaper ban:…</summary>
+    <category term="meta"/>
+  </entry>
   <entry>
     <title>Does practice matter more than talent?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-13-does-practice-matter-more-than-talent" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:20:35.330Z</updated>
     <summary>Wang Yangming, Aristotle discuss: Fifteen years of reading about brave ministers. You think that built my courage. Look at who else did that reading. Every official at that court passed the same examinations on the same classics, and…</summary>
     <category term="self"/>
-  </entry>
-  <entry>
-    <title>Is it better to know the truth or to be at peace?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-know-the" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-better-to-know-the</id>
-    <updated>2026-12-12T09:20:32.915Z</updated>
-    <summary>Epicurus, Nietzsche discuss: Yes. I decided in advance, and I will not apologise for it. I told Pythocles that knowledge of the heavens &quot;has no other end in view than peace of mind and firm conviction.&quot; A doctor who studies the…</summary>
-    <category term="knowledge"/>
   </entry>
 </feed>

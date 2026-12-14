@@ -1328,5 +1328,284 @@
       "kierkegaard"
     ],
     "used": false
+  },
+  {
+    "question": "Is it possible to love everyone equally?",
+    "category": "love",
+    "suggested": [
+      "zhuxi",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it right to end a friendship that no longer works?",
+    "category": "love",
+    "suggested": [
+      "aristotle",
+      "marcus-aurelius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should parents give up their own lives for their children's success?",
+    "category": "love",
+    "suggested": [
+      "fromm",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to master one thing or to know a little of everything?",
+    "category": "work",
+    "suggested": [
+      "plato",
+      "munger"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is competition good for us?",
+    "category": "work",
+    "suggested": [
+      "laozi",
+      "kant"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is leisure more important than work?",
+    "category": "work",
+    "suggested": [
+      "han",
+      "wang-yangming"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is patriotism a virtue?",
+    "category": "freedom",
+    "suggested": [
+      "marcus-aurelius",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should the majority decide what is true?",
+    "category": "freedom",
+    "suggested": [
+      "kant",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Can a person in chains be free?",
+    "category": "freedom",
+    "suggested": [
+      "seneca",
+      "arendt"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you tell a dying person the truth?",
+    "category": "suffering",
+    "suggested": [
+      "kant",
+      "beauvoir"
+    ],
+    "used": false
+  },
+  {
+    "question": "Does suffering make people better or worse?",
+    "category": "suffering",
+    "suggested": [
+      "seneca",
+      "schopenhauer"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should we believe things without evidence?",
+    "category": "knowledge",
+    "suggested": [
+      "munger",
+      "kierkegaard"
+    ],
+    "used": false
+  },
+  {
+    "question": "Can science answer moral questions?",
+    "category": "knowledge",
+    "suggested": [
+      "aristotle",
+      "wittgenstein"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it good to know yourself completely?",
+    "category": "self",
+    "suggested": [
+      "plato",
+      "zhuangzi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Are we made by our habits or by our choices?",
+    "category": "self",
+    "suggested": [
+      "aristotle",
+      "camus"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you change yourself to fit in?",
+    "category": "self",
+    "suggested": [
+      "confucius",
+      "naval"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is shame useful?",
+    "category": "self",
+    "suggested": [
+      "wang-yangming",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you return kindness for injury?",
+    "category": "virtue",
+    "suggested": [
+      "laozi",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it right to punish someone to deter others?",
+    "category": "virtue",
+    "suggested": [
+      "seneca",
+      "kant"
+    ],
+    "used": false
+  },
+  {
+    "question": "What does real courage look like?",
+    "category": "virtue",
+    "suggested": [
+      "plato",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is art necessary for a good life?",
+    "category": "meaning",
+    "suggested": [
+      "schopenhauer",
+      "laozi"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you live for the future or for the present?",
+    "category": "meaning",
+    "suggested": [
+      "marcus-aurelius",
+      "kant"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is it better to be happy or to be great?",
+    "category": "meaning",
+    "suggested": [
+      "naval",
+      "nietzsche"
+    ],
+    "used": false
+  },
+  {
+    "question": "Are men and women different by nature?",
+    "category": "nature",
+    "suggested": [
+      "aristotle",
+      "beauvoir"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is the body a prison or a home?",
+    "category": "nature",
+    "suggested": [
+      "plato",
+      "confucius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you speak up when everyone around you is silent?",
+    "category": "action",
+    "suggested": [
+      "socrates",
+      "epicurus"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you think things through before acting, or act and learn?",
+    "category": "action",
+    "suggested": [
+      "zhuxi",
+      "taleb"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should you learn from people whose views you reject?",
+    "category": "education",
+    "suggested": [
+      "seneca",
+      "plato"
+    ],
+    "used": false
+  },
+  {
+    "question": "Is memorizing texts a waste of time?",
+    "category": "education",
+    "suggested": [
+      "zhuxi",
+      "marcus-aurelius"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should machines make moral decisions?",
+    "category": "technology",
+    "suggested": [
+      "aristotle",
+      "munger"
+    ],
+    "used": false
+  },
+  {
+    "question": "Should we fear losing our work to machines?",
+    "category": "technology",
+    "suggested": [
+      "arendt",
+      "naval"
+    ],
+    "used": false
   }
 ]

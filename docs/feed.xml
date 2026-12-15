@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-14T15:35:37.679Z</updated>
+  <updated>2026-12-15T20:18:06.913Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Can a friendship survive one friend becoming far more successful?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-15-can-a-friendship-survive-one-friend" rel="alternate"/>
+    <id>urn:agora:2026-12-15-can-a-friendship-survive-one-friend</id>
+    <updated>2026-12-15T20:18:06.913Z</updated>
+    <summary>Aristotle, Epicurus discuss: You have made my argument for me, Aristotle, and then refused to sign it. You say the true test is whether the friend left behind can be glad, without reservation, at the other's rise. Agreed. Now…</summary>
+    <category term="love"/>
+  </entry>
   <entry>
     <title>Who was the greatest philosopher, and why?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-14-who-was-the-greatest-philosopher-and" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-should-you-trust-your-gut-over</id>
     <updated>2026-12-12T09:20:37.809Z</updated>
     <summary>Wang Yangming, Kant discuss: On examples we agree completely, and you have walked into my house without knocking. A student once wrote to me that he would study the bearing of the sages and copy it. I told him that was like…</summary>
-    <category term="self"/>
-  </entry>
-  <entry>
-    <title>Is the self something you find or something you build?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-the-self-something-you-find" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-the-self-something-you-find</id>
-    <updated>2026-12-12T09:20:35.330Z</updated>
-    <summary>Wang Yangming, Aristotle discuss: Fifteen years of reading about brave ministers. You think that built my courage. Look at who else did that reading. Every official at that court passed the same examinations on the same classics, and…</summary>
     <category term="self"/>
   </entry>
 </feed>

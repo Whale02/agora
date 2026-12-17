@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-16T12:20:41.123Z</updated>
+  <updated>2026-12-17T07:13:31.047Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should philosophers stay out of politics?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-17-should-philosophers-stay-out-of-politics" rel="alternate"/>
+    <id>urn:agora:2026-12-17-should-philosophers-stay-out-of-politics</id>
+    <updated>2026-12-17T07:13:31.047Z</updated>
+    <summary>Plato, Epicurus discuss: You quote my Apology well, and you stop one page too early. Socrates also said: &quot;The only office of state which I ever held, O men of Athens, was that of senator&quot;. His tribe held the presidency when…</summary>
+    <category term="meta"/>
+  </entry>
   <entry>
     <title>Is boredom a problem to solve or a signal to listen to?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-16-is-boredom-a-problem-to-solve" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-would-a-perfectly-comfortable-life-be</id>
     <updated>2026-12-12T09:21:42.461Z</updated>
     <summary>Epicurus, Nietzsche discuss: Borrowed? Friendship sits at the center of my doctrine, Friedrich, not at its edge. &quot;Of all the means which are procured by wisdom to ensure happiness throughout the whole of life, by far the most…</summary>
-    <category term="technology"/>
-  </entry>
-  <entry>
-    <title>Do our tools change who we are?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-do-our-tools-change-who-we" rel="alternate"/>
-    <id>urn:agora:2026-12-12-do-our-tools-change-who-we</id>
-    <updated>2026-12-12T09:20:40.098Z</updated>
-    <summary>Zhuangzi, Aristotle discuss: Habituation, yes. I never said the cook was born holding a knife. There is a swimmer in my book who played in a cataract where no fish could live. Confucius asked his method. He said he began as a…</summary>
     <category term="technology"/>
   </entry>
 </feed>

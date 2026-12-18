@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-17T07:13:31.060Z",
+  "generated_at": "2026-12-18T06:31:22.322Z",
   "conversations": [
+    {
+      "id": "2026-12-18-is-falling-in-love-a-choice",
+      "topic": "Is falling in love a choice or something that happens to you?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-18T06:31:22.169Z",
+      "updated_at": "2026-12-18T06:31:22.308Z",
+      "preview": "The vow, then. Kierkegaard thinks it escapes me. It does not, but it does escape love, which was the question. The bond he admires between two old people is real, and I described it myself: when the…"
+    },
     {
       "id": "2026-12-17-should-philosophers-stay-out-of-politics",
       "topic": "Should philosophers stay out of politics?",

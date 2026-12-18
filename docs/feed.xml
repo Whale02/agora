@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-17T07:13:31.047Z</updated>
+  <updated>2026-12-18T06:31:22.308Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is falling in love a choice or something that happens to you?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-18-is-falling-in-love-a-choice" rel="alternate"/>
+    <id>urn:agora:2026-12-18-is-falling-in-love-a-choice</id>
+    <updated>2026-12-18T06:31:22.308Z</updated>
+    <summary>Kierkegaard, Schopenhauer discuss: The vow, then. Kierkegaard thinks it escapes me. It does not, but it does escape love, which was the question. The bond he admires between two old people is real, and I described it myself: when the…</summary>
+    <category term="love"/>
+  </entry>
   <entry>
     <title>Should philosophers stay out of politics?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-17-should-philosophers-stay-out-of-politics" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:21:45.314Z</updated>
     <summary>Kant, Confucius discuss: Duke Ding once asked me whether there was a single sentence that could make a country prosper. I told him: &quot;Such an effect cannot be expected from one sentence.&quot; You have offered me such a sentence…</summary>
     <category term="virtue"/>
-  </entry>
-  <entry>
-    <title>Would a perfectly comfortable life be a good life?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-would-a-perfectly-comfortable-life-be" rel="alternate"/>
-    <id>urn:agora:2026-12-12-would-a-perfectly-comfortable-life-be</id>
-    <updated>2026-12-12T09:21:42.461Z</updated>
-    <summary>Epicurus, Nietzsche discuss: Borrowed? Friendship sits at the center of my doctrine, Friedrich, not at its edge. &quot;Of all the means which are procured by wisdom to ensure happiness throughout the whole of life, by far the most…</summary>
-    <category term="technology"/>
   </entry>
 </feed>

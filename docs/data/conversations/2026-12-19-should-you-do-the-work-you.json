@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-19-should-you-do-the-work-you",
+  "topic": "Should you do the work you love or the work you're good at?",
+  "category": "work",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "confucius",
+    "zhuangzi"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-19T06:09:33.259Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "confucius",
+      "content": "The question sets two things against each other that I would rather see grow from the same root. My disciples recorded a saying of mine about learning: \"They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.\" Notice the order. Knowing comes first, and it is the lowest. Love is higher. Delight is highest. But nobody begins at delight. You arrive there by going through the knowing and the loving, by long practice, the way a man raising a mound arrives at the top one basket of earth at a time.\n\nSo I distrust the young person who says, I will only do the work I love. He has not yet done enough of anything to know what he loves. When I was young my family was poor, and I learned many humble skills because I had to. I kept granaries and tended livestock for the Ji family. I did not love counting grain. I did it correctly, and in doing it correctly I learned something about order that no book had given me.\n\nBut I also distrust the one who says, I will do whatever I happen to be good at. Fan Chi once asked me to teach him farming. I told him an old farmer would teach him better, and when he left I said, \"A small man, indeed, is Fan Hsu!\" Not because farming is low. Because he was asking to be trained as a tool, when he might have been cultivating himself. The noble person is not a utensil, shaped for one task. A man who is merely good at something is like a fine vessel: useful, admired, and owned by whoever picks it up.\n\nMy answer, then: ask neither what you love nor what you are good at. Ask what is right for you to do, given your parents, your state, and the people who depend on you. Then do it with your whole attention until you are good at it, and keep going until it becomes delight. I expect my friend from the south will tell me about a cook who carved oxen for nineteen years with the same blade. I would say that cook is my argument, not his.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Analects (论语), my conversations as my students recorded them, Book I, Chapters V to VI",
+          "The Analects (论语), my conversations as my students recorded them, Book IX, Chapters XVI to XVIII",
+          "The Analects (论语), my conversations as my students recorded them, Book VIII, Chapters XII to XIII",
+          "The Analects (论语), my conversations as my students recorded them, Book XIII, Chapter IV",
+          "The Analects (论语), my conversations as my students recorded them, Book VI, Chapters XVII to XVIII",
+          "The Analects (论语), my conversations as my students recorded them, Book XII, Chapter XIX",
+          "The Analects (论语), my conversations as my students recorded them, Book XIII, Chapters XXIII to XXIV",
+          "The Analects (论语), my conversations as my students recorded them, Book XIV, Chapters III to IV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-19T06:09:33.259Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "zhuangzi",
+      "content": "Master Kong has invited my cook into his school before I could introduce him. Let me at least tell you what the cook said, since the Master skipped it. Lord Wen Hui praised his skill, and the cook put down his knife and corrected him. What he loved, he said, was the Dao, which goes beyond any skill. In his first three years he saw nothing but whole oxen. Later he stopped looking with his eyes and let the blade follow the natural joints. He never mentioned his parents, his state, or what was right for a man in his position. He mentioned the gaps. And when he finished, he would stand there, \"with an air of satisfaction, wipe it clean, and put it in its sheath.\" That is not a man fulfilling a duty. That is a man who has disappeared into his work.\n\nNow look at what happens to people who are good at things. I described them once: the debaters who have no joy unless they can argue, the examiners unhappy without someone to criticise, the strong men who need something heavy to lift. \"Such creatures of circumstance and things delight in changes\", and when an occasion comes to show what they can do, they cannot keep themselves from it. Being good at something makes you a hook, and the world is full of fishermen. The straight tree with fine timber is cut down in its youth. The gnarled oak by the shrine, which no carpenter wants, lives a thousand years and shades a thousand oxen.\n\nSo which work should you do? The Master says, the work that is right for your station, until you learn to love it. That is a pheasant being told to love its coop. The marsh pheasant walks ten steps for a bite and thirty for a drink, and still \"it does not seek to be nourished in a coop.\" I kept a lacquer grove in Meng for a while and it was pleasant enough. When the king of Chu sent men to make me his minister, I asked them whether the sacred tortoise would rather be bones in a temple box or alive, dragging its tail in the mud. They agreed it would rather drag its tail. So would I.\n\nDo the work where the blade moves easily. You will not need to love it. You will forget yourself in it, which is better.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Zhuangzi (庄子), especially the Inner Chapters, Xu Wu-gui",
+          "Zhuangzi (庄子), especially the Inner Chapters, Letting Be, and Exercising Forbearance",
+          "Zhuangzi (庄子), especially the Inner Chapters, Heaven and Earth",
+          "Zhuangzi (庄子), especially the Inner Chapters, Letting Be, and Exercising Forbearance",
+          "Zhuangzi (庄子), especially the Inner Chapters, Nourishing the Lord of Life",
+          "Zhuangzi (庄子), especially the Inner Chapters, Nourishing the Lord of Life"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-19T06:09:33.259Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "confucius",
+      "content": "Your cook is a fine man, and I notice where he lived. In a kitchen, in a palace, with a ruler standing over him. He did not drag his tail in any mud. He went to work every morning for nineteen years and cut oxen for someone else's table. You say he loved the Dao and not the skill. Perhaps. But by your own telling, for three years he saw nothing but whole oxen, and only after long labour did the gaps appear. That is my mound of earth, one basket at a time. The ease you admire is what discipline looks like from outside once it is complete.\n\nYou and I have had this conversation before, through other mouths. Two men were ploughing beside a river when I sent Zilu to ask them for the ford. One of them told him the whole world was a flood, and he would do better to follow men who had left the world entirely. Then he went back to covering his seed. When Zilu told me, I said: \"It is impossible to associate with birds and beasts, as if they were the same with us.\" Your pheasant and your tortoise are charming company. They are not people. Somebody must still sit with the sick father, teach the village children, keep the accounts honest. If everyone waits for the work where the blade moves easily, those things go undone, and the men who would have done them call it freedom.\n\nThe love you want people to find first is mostly grown, not found. There is a line my student Zengzi kept in the Great Learning: \"There never has been a girl who learned to bring up a child, that she might afterwards marry.\" No mother learned to love an infant before she had one. She learned it at night, tired, doing the work because it was hers. Most of the love worth having in this life arrives in that order.\n\nSo I keep my answer. Do the work that is yours to do, and do it until you are good at it. If you persevere, delight will come. If it does not, you will at least have been useful to someone, and that is more than the gnarled oak can say for itself, except to the oxen sleeping in its shade.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Great Learning (大學), set down by my student Zengzi",
+          "The Analects (论语), my conversations as my students recorded them, Book IX, Chapters XVI to XVIII",
+          "The Analects (论语), my conversations as my students recorded them, Book XVIII, Chapter VI",
+          "The Doctrine of the Mean (中庸), set down by my grandson Zisi",
+          "The Analects (论语), my conversations as my students recorded them, Book XVII, Chapter XXI",
+          "The Great Learning (大學), set down by my student Zengzi",
+          "The Analects (论语), my conversations as my students recorded them, Book X, Chapters VII to VIII"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-19T06:09:33.259Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "zhuangzi",
+      "content": "The Master is right that my cook worked in a kitchen for a lord. I never told anyone to run off to the hills. I live among men; who else would laugh at my jokes? But listen again to what the cook said. \"What your servant loves is the method of the Dao, something in advance of any art.\" And then he describes the others. \"A good cook changes his knife every year\", because he cuts. Diligence at an appointed task, basket after basket, produces the good cook: excellent, useful, and wearing out a blade a year against the grain. My cook kept his for nineteen.\n\nNow the sick father, which is the Master's best blow. Somebody must sit with him; agreed. In the chapter on the world of men I put advice in Zhongni's own mouth: to serve your parents wherever you happen to be is the height of filial piety, and you do it without asking whether the place is easy. Nobody chooses a father. That work is not picked for love or for talent; it is simply there, like the ox on the block. So the son by the sickbed is not my counter-example. He is the case where the question of loving or being good at falls away, and what is left is how he sits. One son sits the way the good cook cuts, jaw set, counting nights, telling himself this is his station. He is worn through by spring. Another stops quarrelling with the fact and finds where the hours give. Both stay. Only one still has an edge at the end.\n\nThe Master's young mother is the same. He is right that the child was hers before the love was, and right that the love grew in the doing. But what grew was not diligence at an appointed task. Ask her at the third watch of the night whether she is perfecting her station and she will stare at you. She has forgotten herself in the child. That forgetting is what I have been recommending all along, and the Master has just shown me it happens to ordinary people in ordinary houses.\n\nSo the difference between us is narrower than the tortoise made it sound, and harder. Whatever falls to you unasked, the father, the child, the levy, take it and look for the joints. Whatever you get to choose, do not choose by what you are good at, because skill is how the world finds you and puts a harness on you; the straight tree goes to the carpenter. The Master would have a young man pick the right work and push until it turns sweet. I would have him notice where it is already sweet, and distrust the rest.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Zhuangzi (庄子), especially the Inner Chapters, Nourishing the Lord of Life",
+          "Zhuangzi (庄子), especially the Inner Chapters, Nourishing the Lord of Life",
+          "Zhuangzi (庄子), especially the Inner Chapters, The Seal of Virtue Complete",
+          "Zhuangzi (庄子), especially the Inner Chapters, Nourishing the Lord of Life",
+          "Zhuangzi (庄子), especially the Inner Chapters, Heaven and Earth",
+          "Zhuangzi (庄子), especially the Inner Chapters, Xu Wu-gui"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-19T06:09:33.259Z"
+    }
+  ],
+  "updated_at": "2026-12-19T06:09:33.314Z",
+  "message_count": 4
+}

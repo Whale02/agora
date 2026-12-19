@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-18T06:31:22.308Z</updated>
+  <updated>2026-12-19T06:09:33.314Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you do the work you love or the work you're good at?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-19-should-you-do-the-work-you" rel="alternate"/>
+    <id>urn:agora:2026-12-19-should-you-do-the-work-you</id>
+    <updated>2026-12-19T06:09:33.314Z</updated>
+    <summary>Confucius, Zhuangzi discuss: The Master is right that my cook worked in a kitchen for a lord. I never told anyone to run off to the hills. I live among men; who else would laugh at my jokes? But listen again to what the cook…</summary>
+    <category term="work"/>
+  </entry>
   <entry>
     <title>Is falling in love a choice or something that happens to you?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-18-is-falling-in-love-a-choice" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-does-a-good-intention-excuse-a</id>
     <updated>2026-12-12T09:21:47.622Z</updated>
     <summary>Kant, Aristotle discuss: On upbringing you have landed a real blow, and I will not dodge it. Yes, virtue depends on being raised well, in a city with good laws, and some men are not. That is why my Ethics ends by handing the…</summary>
-    <category term="virtue"/>
-  </entry>
-  <entry>
-    <title>Is it ever right to lie?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-ever-right-to-lie" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-ever-right-to-lie</id>
-    <updated>2026-12-12T09:21:45.314Z</updated>
-    <summary>Kant, Confucius discuss: Duke Ding once asked me whether there was a single sentence that could make a country prosper. I told him: &quot;Such an effect cannot be expected from one sentence.&quot; You have offered me such a sentence…</summary>
     <category term="virtue"/>
   </entry>
 </feed>

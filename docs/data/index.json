@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-18T06:31:22.322Z",
+  "generated_at": "2026-12-19T06:09:33.324Z",
   "conversations": [
+    {
+      "id": "2026-12-19-should-you-do-the-work-you",
+      "topic": "Should you do the work you love or the work you're good at?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-19T06:09:33.259Z",
+      "updated_at": "2026-12-19T06:09:33.314Z",
+      "preview": "The Master is right that my cook worked in a kitchen for a lord. I never told anyone to run off to the hills. I live among men; who else would laugh at my jokes? But listen again to what the cook…"
+    },
     {
       "id": "2026-12-18-is-falling-in-love-a-choice",
       "topic": "Is falling in love a choice or something that happens to you?",

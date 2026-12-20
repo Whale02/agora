@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-19T06:09:33.314Z</updated>
+  <updated>2026-12-20T06:14:17.796Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Must we obey a law we believe is unjust?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-20-must-we-obey-a-law-we" rel="alternate"/>
+    <id>urn:agora:2026-12-20-must-we-obey-a-law-we</id>
+    <updated>2026-12-20T06:14:17.796Z</updated>
+    <summary>Plato, Kant discuss: Your strongest charge is that my test lives in the afterwards, and that whoever applies it on the day must already know what is just. Take your own example. The motion to try the generals in a body…</summary>
+    <category term="freedom"/>
+  </entry>
   <entry>
     <title>Should you do the work you love or the work you're good at?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-19-should-you-do-the-work-you" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:21:49.731Z</updated>
     <summary>Epicurus, Schopenhauer discuss: Your gods are the best witness I could have called, Epicurus, and you have called them for me. Look at what you had to do to make them blessed and immortal at once. You put them in the empty spaces…</summary>
     <category term="meaning"/>
-  </entry>
-  <entry>
-    <title>Does a good intention excuse a bad result?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-a-good-intention-excuse-a" rel="alternate"/>
-    <id>urn:agora:2026-12-12-does-a-good-intention-excuse-a</id>
-    <updated>2026-12-12T09:21:47.622Z</updated>
-    <summary>Kant, Aristotle discuss: On upbringing you have landed a real blow, and I will not dodge it. Yes, virtue depends on being raised well, in a city with good laws, and some men are not. That is why my Ethics ends by handing the…</summary>
-    <category term="virtue"/>
   </entry>
 </feed>

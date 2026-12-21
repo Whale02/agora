@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-20T06:14:17.796Z</updated>
+  <updated>2026-12-21T07:13:50.538Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is money a path to freedom or a new kind of chain?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-21-is-money-a-path-to-freedom" rel="alternate"/>
+    <id>urn:agora:2026-12-21-is-money-a-path-to-freedom</id>
+    <updated>2026-12-21T07:13:50.538Z</updated>
+    <summary>Seneca, Epicurus discuss: Keep the interest, Seneca. Truth is the one property that grows when it is stolen. You say the poor man fearing for his last coin is as chained as the senator. I agree that fear is the chain. But…</summary>
+    <category term="work"/>
+  </entry>
   <entry>
     <title>Must we obey a law we believe is unjust?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-20-must-we-obey-a-law-we" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:22:15.785Z</updated>
     <summary>Confucius, Kant discuss: Your boy of ten is the best witness either of us has called. You say he recognised a law in the honest man, and that the story only encouraged what reason already held. Then ask how a boy of ten…</summary>
     <category term="education"/>
-  </entry>
-  <entry>
-    <title>Would living forever make life more meaningful or less?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-would-living-forever-make-life-more" rel="alternate"/>
-    <id>urn:agora:2026-12-12-would-living-forever-make-life-more</id>
-    <updated>2026-12-12T09:21:49.731Z</updated>
-    <summary>Epicurus, Schopenhauer discuss: Your gods are the best witness I could have called, Epicurus, and you have called them for me. Look at what you had to do to make them blessed and immortal at once. You put them in the empty spaces…</summary>
-    <category term="meaning"/>
   </entry>
 </feed>

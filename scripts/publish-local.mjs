@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import { ENGINE_VERSION, PATHS } from "../engine/config.mjs";
 import { philosophers, readJSON, writeJSON, ownPages, slopHits, newId, saveConversation } from "../engine/lib.mjs";
+import { checkMessages } from "../engine/fact-checks.mjs";
 
 const [file, option] = process.argv.slice(2);
 if (!file || ![undefined, "--check"].includes(option)) {
@@ -26,6 +27,8 @@ if (!Array.isArray(draft.messages) || draft.messages.length < 4 || draft.message
 if (typeof draft.heat !== "number" || draft.heat < 0 || draft.heat > 1) {
   fail("heat must be a number from 0 to 1, estimated without API scoring");
 }
+const factProblems = checkMessages(draft.messages);
+if (factProblems.length) fail("fact check: " + factProblems.join("; "));
 const messages = [];
 const stamped = new Date().toISOString();
 for (const [index, m] of draft.messages.entries()) {

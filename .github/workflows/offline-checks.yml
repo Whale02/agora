@@ -8,6 +8,7 @@ on:
       - "docs/data/passages/**"
       - "docs/data/philosophers.json"
       - "docs/data/topics.json"
+      - "docs/data/conversations/**"
       - "CLAUDE.md"
       - ".claude/skills/**"
       - ".github/workflows/offline-checks.yml"
@@ -30,5 +31,9 @@ jobs:
         run: npm ci
       - name: offline corpus and retrieval checks
         run: node engine/test-retrieve.mjs
+      - name: every published quotation is in its speaker's corpus
+        run: node engine/test-quotes.mjs
+      - name: fact traps and borrowed authorship
+        run: node engine/test-facts.mjs
       - name: publisher syntax check
         run: node --check scripts/publish-local.mjs

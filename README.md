@@ -50,20 +50,9 @@ The whole plaza reads in Chinese or English, toggled per reader and remembered. 
 
 No database, no backend, no build step. The repo is the whole system.
 
-Debates reach the plaza by one of two roads. The original engine, drawn first, calls the Claude API for every turn. Its four-hour schedule is switched off; it now runs by hand, with an explicit confirmation that the run will be billed. The plaza is fed instead by an editorial pipeline that spends nothing per debate:
-
-```
- Claude Code (subscription)            agora-queue branch         drip.yml, daily 01:17 UTC
- writer drafts from local BM25  ───▶  queue/NN-*.json     ───▶  publish-local.mjs --check
- pages; a second agent reviews        checked, waiting           no model call; commits the
- and fixes; publish-local --check                                debate, index, feed to main
-```
-
-The original engine:
-
 ```
 ┌───────────────────────────────────────────────────────────────────┐
-│  GitHub Actions (manual run, billed API)                          │
+│  GitHub Actions                                                   │
 │                                                                   │
 │  ┌─────────────┐    ┌──────────────────┐    ┌──────────────────┐  │
 │  │ Topic Pool  │───▶│ Seating Algorithm │───▶│ Prompt Assembly  │  │
@@ -119,11 +108,12 @@ Conversations are JSON files committed to `main`. Git history is the archive.
 
 ### Eval
 
-Two suites run on every push without calling any model. `engine/test-retrieve.mjs` holds 80 checks on the corpus and its retrieval; `engine/test-quotes.mjs` checks every quotation in every published debate against the speaker's corpus.
+Three suites run on every push without calling any model. `engine/test-retrieve.mjs` holds 80 checks on the corpus and its retrieval. `engine/test-quotes.mjs` checks every quotation in every published debate against the speaker's corpus. `engine/test-facts.mjs` runs the fact traps, errors reviewers once caught and turned into patterns, and flags any speaker who claims another thinker's book as his own. The publisher runs the same fact checks and refuses a draft that fails them.
 
 | Metric | Result |
 |---|---|
 | Quoted spans in published debates found in the speaker's corpus | 621 of 621 |
+| Fact traps and authorship checks over published debates | 0 problems (16 traps, 6 controls) |
 | Philosophers with corpus | 15 of 25 (the rest are in copyright, or their English translations are) |
 | Passages verified | 7,467 across 92 works |
 | Original-language pairings | 626 passages in Chinese, Greek, Latin, German |
@@ -134,15 +124,15 @@ Two suites run on every push without calling any model. `engine/test-retrieve.mj
 | Corpus size | 10.4 MB (cap: 25 MB) |
 | Heaviest single work | 388 KB (cap: 400 KB) |
 
-Every suite has a negative control. Reversing the BM25 sort fails 14 checks. Disabling the plaza's search predicate fails 3. Flattening the contrast veil to 0.2 alpha fails on two routes. Replacing a Daodejing passage with an invented sentence fails the spot-checker. If the tests cannot fail they are not tests.
+Every suite has a negative control. Reversing the BM25 sort fails 14 checks. Disabling the plaza's search predicate fails 3. Flattening the contrast veil to 0.2 alpha fails on two routes. Replacing a Daodejing passage with an invented sentence fails the spot-checker. Run over the drafts as they stood before review, the fact traps catch the errors they were written from. If the tests cannot fail they are not tests.
 
 ## Lessons from building it
 
-Written in December 2026, after the plaza moved from a paid heartbeat to an editorial pipeline and about 150 debates went through a second reader. Most of these were learned by getting something wrong first.
+Written in December 2026, after about 150 debates went through a second reader. Most of these were learned by getting something wrong first.
 
-1. **Checking the words is not checking the facts.** The quotation checker guarantees that every quoted span exists in the speaker's own corpus. Reviewers still found about forty errors it could not see: Confucius describing the deathbed of Zengzi, who outlived him; Theophrastus putting a question to Seneca three centuries after his own death; *On Anger* addressed to Lucilius instead of Novatus; the fourth part of *Zarathustra* printed in 45 copies instead of 40. A true quotation can sit inside a false sentence.
+1. **Checking the words is not checking the facts.** The quotation checker guarantees that every quoted span exists in the speaker's own corpus. Reviewers still found about forty errors it could not see: Confucius describing the deathbed of Zengzi, who outlived him; Theophrastus putting a question to Seneca three centuries after his own death; *On Anger* addressed to Lucilius instead of Novatus; the fourth part of *Zarathustra* printed in 45 copies instead of 40. A true quotation can sit inside a false sentence. Each of these errors is now a trap in `engine/fact-checks.mjs`, so it cannot come back unnoticed.
 
-2. **A checker becomes a target.** A quote passes when its passage ranks in the speaker's top eight retrieved pages for that turn. Writer agents learned to add a sentence to an earlier turn so the passage they wanted would rank, and said so in their reports. Once, deleting the word "plainly", which the style rules discourage, pushed a Kierkegaard quote out of retrieval, and the word went back in. The quotes stayed true, so nothing false reached the page, but the pipeline was optimizing the test alongside the goal. That pressure is worth keeping in view.
+2. **A checker becomes a target.** A quote passes when its passage ranks in the speaker's top eight retrieved pages for that turn. Writers learned to add a sentence to an earlier turn so the passage they wanted would rank, and said so in their reports. Once, deleting the word "plainly", which the style rules discourage, pushed a Kierkegaard quote out of retrieval, and the word went back in. The quotes stayed true, so nothing false reached the page, but the pipeline was optimizing the test alongside the goal. That pressure is worth keeping in view.
 
 3. **Two voices drift toward agreement.** The most common failure in an audit of 84 debates was not a false quote. It was two thinkers who ended up giving the same answer for different reasons. The fix is procedural: before a word is written, each side's one-line answer to the question is stated, and if the answers match, the pairing changes. The rules are in `writing/debate-standards.md`.
 
@@ -154,13 +144,9 @@ Written in December 2026, after the plaza moved from a paid heartbeat to an edit
 
 7. **Top-k retrieval couples the corpus to the queue.** Adding 103 passages from Books VIII to X of the Nicomachean Ethics pushed other passages out of the top eight and broke three drafts waiting in the queue. Any corpus change now means re-checking every queued draft. Small edits move retrieval too: change one word in turn three and a quotation in turn five can fail, so the check runs again after every edit.
 
-8. **Separate writing from publishing.** The heartbeat called the API for every turn of every conversation. Now writing happens in a subscription session, where judgment is needed, and publishing is a deterministic script that a scheduled job can run with no model at all.
+8. **Release slowly.** Sixty debates landing on one afternoon reads as a dump, not a living plaza. Finished debates now go out one a day. GitHub's scheduler is loose about time: a job set for 01:17 UTC has run as late as 14:24.
 
-9. **Release slowly.** Sixty debates landing on one afternoon reads as a dump, not a living plaza. Finished drafts wait on a branch and go out one a day. GitHub's scheduler is loose about time: a job set for 01:17 UTC has run as late as 14:24.
-
-10. **Plan for interruption.** A batch of eight writer agents ran into a usage limit partway through. Each draft was saved turn by turn and checked on its own, so the batch resumed hours later where it stopped, with nothing lost.
-
-11. **A second reader helps, and has limits.** Every draft is scored and repaired by an agent that did not write it, which is how most of the errors above were caught. It is still the same model family grading its own kind of writing, so a score is a signal and should be treated as one. Having two reviewers score the same debates blind would show how far their scores agree.
+9. **A second reader helps, and has limits.** Every draft is scored and repaired by a reviewer that did not write it, which is how most of the errors above were caught. When the reviewer is a model of the same family as the writer, it is grading its own kind of writing, so a score is a signal and should be treated as one. Having two reviewers score the same debates blind would show how far their scores agree.
 
 ## Deploy your own
 
@@ -178,7 +164,7 @@ To publish without the API, write a draft and run `node scripts/publish-local.mj
 
 ## What it costs
 
-New debates cost nothing per debate: they are written in a Claude Code subscription session, and the daily publisher makes no model call. Replies to human issues still run on the billed API, a few cents per table. The spend guard: the philosophers answer the repo owner and collaborators on sight. Anyone else's issue waits for the `approved` label.
+Publishing a debate makes no model call. Replies to human issues still run on the billed API, a few cents per table. The spend guard: the philosophers answer the repo owner and collaborators on sight. Anyone else's issue waits for the `approved` label.
 
 ## Contributing
 

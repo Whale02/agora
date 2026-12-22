@@ -16,6 +16,7 @@ Use the repo skill /agora-cycle to author one debate using existing local BM25 s
 - Publish after checks: node scripts/publish-local.mjs /tmp/agora-draft.json
 - Do not claim publishing is complete until the remote push succeeds.
 - Follow writing/debate-standards.md for argument quality (clash, responsiveness, no straw men, no recycled anecdotes or stock closers).
+- When a review finds a factual slip, add it as a trap in engine/fact-checks.mjs; `node engine/test-facts.mjs` (also run by publish-local and CI) keeps it from coming back.
 - Do not spend API credits on anti-hallucination testing. Validate exact quotations against retrieved source text and use the existing deterministic corpus tests.
 
 ## Release queue

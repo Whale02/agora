@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-21T07:13:50.538Z</updated>
+  <updated>2026-12-22T07:30:28.671Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is envy ever useful?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-22-is-envy-ever-useful" rel="alternate"/>
+    <id>urn:agora:2026-12-22-is-envy-ever-useful</id>
+    <updated>2026-12-22T07:30:28.671Z</updated>
+    <summary>Schopenhauer, Aristotle discuss: Potter against potter, yes, and philosopher against philosopher. I will confess my own case before you find it. In 1820 I announced my lectures in Berlin for the very hour at which Hegel lectured. He…</summary>
+    <category term="suffering"/>
+  </entry>
   <entry>
     <title>Is money a path to freedom or a new kind of chain?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-21-is-money-a-path-to-freedom" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-is-it-better-to-read-many</id>
     <updated>2026-12-12T09:22:18.068Z</updated>
     <summary>Schopenhauer, Zhu Xi discuss: You say the sages agree because each copied the last. Then you have not read them. Mencius said human nature is good and Xunzi said it is bad, and both were Confucians. The Han commentators read the…</summary>
-    <category term="education"/>
-  </entry>
-  <entry>
-    <title>Should children be taught obedience or independence?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-children-be-taught-obedience-or" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-children-be-taught-obedience-or</id>
-    <updated>2026-12-12T09:22:15.785Z</updated>
-    <summary>Confucius, Kant discuss: Your boy of ten is the best witness either of us has called. You say he recognised a law in the honest man, and that the story only encouraged what reason already held. Then ask how a boy of ten…</summary>
     <category term="education"/>
   </entry>
 </feed>

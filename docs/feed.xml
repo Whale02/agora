@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-22T07:30:28.671Z</updated>
+  <updated>2026-12-23T07:12:14.771Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Does having more choices make us freer?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-23-does-having-more-choices-make-us" rel="alternate"/>
+    <id>urn:agora:2026-12-23-does-having-more-choices-make-us</id>
+    <updated>2026-12-23T07:12:14.771Z</updated>
+    <summary>Kierkegaard, Epicurus discuss: Your best stroke is the friend who dies when the arithmetic says go. You think that at that moment something other than measurement has taken over. I say you have measured too narrowly. A man who…</summary>
+    <category term="freedom"/>
+  </entry>
   <entry>
     <title>Is envy ever useful?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-22-is-envy-ever-useful" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:22:20.175Z</updated>
     <summary>Epicurus, Wittgenstein discuss: Your man in the grave, missing the sunlight, is a good example, and I accept it. That is a picture holding someone captive, and taking it apart is the kind of work I do. I said something close about…</summary>
     <category term="meta"/>
-  </entry>
-  <entry>
-    <title>Is it better to read many books or a few deeply?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-it-better-to-read-many" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-it-better-to-read-many</id>
-    <updated>2026-12-12T09:22:18.068Z</updated>
-    <summary>Schopenhauer, Zhu Xi discuss: You say the sages agree because each copied the last. Then you have not read them. Mencius said human nature is good and Xunzi said it is bad, and both were Confucians. The Han commentators read the…</summary>
-    <category term="education"/>
   </entry>
 </feed>

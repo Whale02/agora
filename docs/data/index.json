@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-23T07:12:14.786Z",
+  "generated_at": "2026-12-24T07:23:02.504Z",
   "conversations": [
+    {
+      "id": "2026-12-24-should-you-forgive-someone-who-isn",
+      "topic": "Should you forgive someone who isn't sorry?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.75,
+      "message_count": 5,
+      "created_at": "2026-12-24T07:23:02.289Z",
+      "updated_at": "2026-12-24T07:23:02.491Z",
+      "preview": "Corsica. You found the soft place, and I will not cover it. In the Consolation to Polybius I told a grieving freedman that \"as long as your divinity is before your eyes, it can find no means of…"
+    },
     {
       "id": "2026-12-23-does-having-more-choices-make-us",
       "topic": "Does having more choices make us freer?",

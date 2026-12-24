@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-23T07:12:14.771Z</updated>
+  <updated>2026-12-24T07:23:02.491Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should you forgive someone who isn't sorry?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-24-should-you-forgive-someone-who-isn" rel="alternate"/>
+    <id>urn:agora:2026-12-24-should-you-forgive-someone-who-isn</id>
+    <updated>2026-12-24T07:23:02.491Z</updated>
+    <summary>Seneca, Nietzsche discuss: Corsica. You found the soft place, and I will not cover it. In the Consolation to Polybius I told a grieving freedman that &quot;as long as your divinity is before your eyes, it can find no means of…</summary>
+    <category term="suffering"/>
+  </entry>
   <entry>
     <title>Does having more choices make us freer?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-23-does-having-more-choices-make-us" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-should-a-philosopher-have-to-live</id>
     <updated>2026-12-12T09:22:22.668Z</updated>
     <summary>Seneca, Nietzsche discuss: A performance. You think you have caught me there, and it is the one place you cannot. Years before Nero's centurion came, I wrote to Lucilius about exactly that afternoon. Everything a man says…</summary>
-    <category term="meta"/>
-  </entry>
-  <entry>
-    <title>Does philosophy actually change how anyone lives?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-does-philosophy-actually-change-how-anyone" rel="alternate"/>
-    <id>urn:agora:2026-12-12-does-philosophy-actually-change-how-anyone</id>
-    <updated>2026-12-12T09:22:20.175Z</updated>
-    <summary>Epicurus, Wittgenstein discuss: Your man in the grave, missing the sunlight, is a good example, and I accept it. That is a picture holding someone captive, and taking it apart is the kind of work I do. I said something close about…</summary>
     <category term="meta"/>
   </entry>
 </feed>

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-24T07:23:02.491Z</updated>
+  <updated>2026-12-25T07:38:17.816Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Does language limit what we can think?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-25-does-language-limit-what-we-can" rel="alternate"/>
+    <id>urn:agora:2026-12-25-does-language-limit-what-we-can</id>
+    <updated>2026-12-25T07:38:17.816Z</updated>
+    <summary>Wittgenstein, Zhuangzi discuss: Guilty! Thirty-odd chapters about a man who would not talk. But I never said words were useless. A fish trap is for catching fish, and when you have the fish you can forget the trap. Words are for…</summary>
+    <category term="knowledge"/>
+  </entry>
   <entry>
     <title>Should you forgive someone who isn't sorry?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-24-should-you-forgive-someone-who-isn" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:25:40.221Z</updated>
     <summary>Kierkegaard, Aristotle discuss: The mother is a good witness, so let us question her properly. Kierkegaard says she loved the child before there was anything in him to respect. True. But ask why. In the Rhetoric I gave a plain…</summary>
     <category term="love"/>
-  </entry>
-  <entry>
-    <title>Should a philosopher have to live by their own philosophy?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-a-philosopher-have-to-live" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-a-philosopher-have-to-live</id>
-    <updated>2026-12-12T09:22:22.668Z</updated>
-    <summary>Seneca, Nietzsche discuss: A performance. You think you have caught me there, and it is the one place you cannot. Years before Nero's centurion came, I wrote to Lucilius about exactly that afternoon. Everything a man says…</summary>
-    <category term="meta"/>
   </entry>
 </feed>

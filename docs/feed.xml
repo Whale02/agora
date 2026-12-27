@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-26T07:13:45.558Z</updated>
+  <updated>2026-12-27T07:07:42.184Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is speed making us shallower?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-27-is-speed-making-us-shallower" rel="alternate"/>
+    <id>urn:agora:2026-12-27-is-speed-making-us-shallower</id>
+    <updated>2026-12-27T07:07:42.184Z</updated>
+    <summary>Seneca, Laozi discuss: You hit hard for a man who claims not to argue, and you hit where it is true. I ran. I lent money in Britain and called it in at the worst moment. I asked Nero to take my fortune back when it was…</summary>
+    <category term="technology"/>
+  </entry>
   <entry>
     <title>Is it selfish to put yourself first?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-26-is-it-selfish-to-put-yourself" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:25:45.343Z</updated>
     <summary>Confucius, Zhuangzi discuss: Somebody else built my road? I wove sandals for a living in a back lane of Meng and once had to go and beg a loan of grain from the Marquis of Jianhe. Nobody built me anything. But I take his point…</summary>
     <category term="work"/>
-  </entry>
-  <entry>
-    <title>Is romantic love an illusion nature plays on us?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-romantic-love-an-illusion-nature" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-romantic-love-an-illusion-nature</id>
-    <updated>2026-12-12T09:25:42.908Z</updated>
-    <summary>Schopenhauer, Plato discuss: Schopenhauer wants the charioteer, but he has only read the first half of the race. The charioteer does not stop loving after he hauls the dark horse back. That is where his love begins. I wrote that…</summary>
-    <category term="love"/>
   </entry>
 </feed>

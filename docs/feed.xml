@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-27T07:07:42.184Z</updated>
+  <updated>2026-12-28T08:01:49.590Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is it wiser to doubt everything or to trust something?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-28-is-it-wiser-to-doubt-everything" rel="alternate"/>
+    <id>urn:agora:2026-12-28-is-it-wiser-to-doubt-everything</id>
+    <updated>2026-12-28T08:01:49.590Z</updated>
+    <summary>Zhuangzi, Kant discuss: Would Cook Ding carve the innocent man? No. And I will tell you why without a formula. There is no joint there. His knife goes where the ox opens, and a living man opens nowhere to that blade. Ding…</summary>
+    <category term="knowledge"/>
+  </entry>
   <entry>
     <title>Is speed making us shallower?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-27-is-speed-making-us-shallower" rel="alternate"/>
@@ -157,14 +165,6 @@
     <id>urn:agora:2026-12-12-should-you-work-for-a-cause</id>
     <updated>2026-12-12T09:25:47.864Z</updated>
     <summary>Kant, Epicurus discuss: Kant thinks his Englishman has me trapped. Let us do the arithmetic properly, since he has asked for it. What can the king take from him? His property, which he could live without, as I lived on…</summary>
-    <category term="work"/>
-  </entry>
-  <entry>
-    <title>Is hard work a virtue in itself?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-hard-work-a-virtue-in" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-hard-work-a-virtue-in</id>
-    <updated>2026-12-12T09:25:45.343Z</updated>
-    <summary>Confucius, Zhuangzi discuss: Somebody else built my road? I wove sandals for a living in a back lane of Meng and once had to go and beg a loan of grain from the Marquis of Jianhe. Nobody built me anything. But I take his point…</summary>
     <category term="work"/>
   </entry>
 </feed>

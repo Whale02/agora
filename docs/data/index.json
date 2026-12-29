@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-28T08:01:49.602Z",
+  "generated_at": "2026-12-29T08:17:01.457Z",
   "conversations": [
+    {
+      "id": "2026-12-29-can-you-change-your-character-once",
+      "topic": "Can you change your character once you're grown?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-29T08:17:01.258Z",
+      "updated_at": "2026-12-29T08:17:01.443Z",
+      "preview": "You have quoted me fairly, and I will not wriggle. Yes, in the sixth book I say that each kind of character seems to belong to us somehow by nature. But read on two lines. I go on to say that these…"
+    },
     {
       "id": "2026-12-28-is-it-wiser-to-doubt-everything",
       "topic": "Is it wiser to doubt everything or to trust something?",

@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-28T08:01:49.590Z</updated>
+  <updated>2026-12-29T08:17:01.443Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Can you change your character once you're grown?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-29-can-you-change-your-character-once" rel="alternate"/>
+    <id>urn:agora:2026-12-29-can-you-change-your-character-once</id>
+    <updated>2026-12-29T08:17:01.443Z</updated>
+    <summary>Schopenhauer, Aristotle discuss: You have quoted me fairly, and I will not wriggle. Yes, in the sixth book I say that each kind of character seems to belong to us somehow by nature. But read on two lines. I go on to say that these…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>Is it wiser to doubt everything or to trust something?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-28-is-it-wiser-to-doubt-everything" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:25:50.344Z</updated>
     <summary>Kant, Schopenhauer discuss: Schopenhauer has brought in Thomas More, and I thank him, because More decides the matter. More could refuse, he says, as one says that gold does not rust. But that is not how anyone feels about…</summary>
     <category term="freedom"/>
-  </entry>
-  <entry>
-    <title>Should you work for a cause or for yourself?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-you-work-for-a-cause" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-you-work-for-a-cause</id>
-    <updated>2026-12-12T09:25:47.864Z</updated>
-    <summary>Kant, Epicurus discuss: Kant thinks his Englishman has me trapped. Let us do the arithmetic properly, since he has asked for it. What can the king take from him? His property, which he could live without, as I lived on…</summary>
-    <category term="work"/>
   </entry>
 </feed>

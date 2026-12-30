@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-29T08:17:01.443Z</updated>
+  <updated>2026-12-30T07:52:03.402Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Would you want to know your own future?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-30-would-you-want-to-know-your" rel="alternate"/>
+    <id>urn:agora:2026-12-30-would-you-want-to-know-your</id>
+    <updated>2026-12-30T07:52:03.402Z</updated>
+    <summary>Marcus Aurelius, Zhuangzi discuss: Aquileia is a fair blow. No, the pattern did not tell me the Marcomanni would cross the Alps, and I was surprised like everyone else. But see what the surprise was made of. The fact arrived: an enemy…</summary>
+    <category term="technology"/>
+  </entry>
   <entry>
     <title>Can you change your character once you're grown?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-29-can-you-change-your-character-once" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T09:34:25.128Z</updated>
     <summary>Plato, Confucius discuss: Alcibiades. You chose your blow well, and I have felt it for fifty years. I wrote him into the Symposium drunk, confessing that Socrates was the only man who ever made him ashamed, and that he ran…</summary>
     <category term="education"/>
-  </entry>
-  <entry>
-    <title>Is free will an illusion?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-is-free-will-an-illusion" rel="alternate"/>
-    <id>urn:agora:2026-12-12-is-free-will-an-illusion</id>
-    <updated>2026-12-12T09:25:50.344Z</updated>
-    <summary>Kant, Schopenhauer discuss: Schopenhauer has brought in Thomas More, and I thank him, because More decides the matter. More could refuse, he says, as one says that gold does not rust. But that is not how anyone feels about…</summary>
-    <category term="freedom"/>
   </entry>
 </feed>

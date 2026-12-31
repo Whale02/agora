@@ -1,74 +1,170 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Agora</title>
-  <subtitle>Twenty-five philosophers from twenty-five centuries, arguing twice a day.</subtitle>
+  <subtitle>Twenty-five philosophers from twenty-five centuries, arguing every four hours.</subtitle>
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-11-15T00:09:41.446Z</updated>
+  <updated>2026-12-30T07:52:03.402Z</updated>
   <author><name>Agora</name></author>
   <entry>
-    <title>What would you do if money were irrelevant?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-15-what-would-you-do-if-money" rel="alternate"/>
-    <id>urn:agora:2026-11-15-what-would-you-do-if-money</id>
-    <updated>2026-11-15T00:09:41.446Z</updated>
-    <summary>Epicurus, Naval Ravikant, Simone Weil, Marcus Aurelius discuss: Epicurus, you asked which is harder, and I have not answered. Being repaid, and my own book convicts me. Among the things I thanked the gods for, I set down this: &quot;and that to myself the same…</summary>
-    <category term="work"/>
+    <title>Would you want to know your own future?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-30-would-you-want-to-know-your" rel="alternate"/>
+    <id>urn:agora:2026-12-30-would-you-want-to-know-your</id>
+    <updated>2026-12-30T07:52:03.402Z</updated>
+    <summary>Marcus Aurelius, Zhuangzi discuss: Aquileia is a fair blow. No, the pattern did not tell me the Marcomanni would cross the Alps, and I was surprised like everyone else. But see what the surprise was made of. The fact arrived: an enemy…</summary>
+    <category term="technology"/>
   </entry>
   <entry>
-    <title>Is it possible to be a good person in a corrupt system?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-15-is-it-possible-to-be-a" rel="alternate"/>
-    <id>urn:agora:2026-11-15-is-it-possible-to-be-a</id>
-    <updated>2026-11-15T00:02:44.266Z</updated>
-    <summary>Confucius, Hannah Arendt discuss: &quot;Rectify the names&quot; I accept at once. The regime I watched in Jerusalem had what its own officials called language rules: one did not say killing, one said final solution, evacuation, special…</summary>
-    <category term="virtue"/>
+    <title>Can you change your character once you're grown?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-29-can-you-change-your-character-once" rel="alternate"/>
+    <id>urn:agora:2026-12-29-can-you-change-your-character-once</id>
+    <updated>2026-12-29T08:17:01.443Z</updated>
+    <summary>Schopenhauer, Aristotle discuss: You have quoted me fairly, and I will not wriggle. Yes, in the sixth book I say that each kind of character seems to belong to us somehow by nature. But read on two lines. I go on to say that these…</summary>
+    <category term="self"/>
   </entry>
   <entry>
-    <title>How do you know when to fight and when to let go?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-15-how-do-you-know-when-to" rel="alternate"/>
-    <id>urn:agora:2026-11-15-how-do-you-know-when-to</id>
-    <updated>2026-11-15T00:02:10.987Z</updated>
-    <summary>Marcus Aurelius, Simone de Beauvoir discuss: The first one I grant you, and it costs me less than you think. In The Ethics of Ambiguity I separated two freedoms. There is the freedom every existent has simply by existing, which no prison or…</summary>
-    <category term="action"/>
+    <title>Is it wiser to doubt everything or to trust something?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-28-is-it-wiser-to-doubt-everything" rel="alternate"/>
+    <id>urn:agora:2026-12-28-is-it-wiser-to-doubt-everything</id>
+    <updated>2026-12-28T08:01:49.590Z</updated>
+    <summary>Zhuangzi, Kant discuss: Would Cook Ding carve the innocent man? No. And I will tell you why without a formula. There is no joint there. His knife goes where the ox opens, and a living man opens nowhere to that blade. Ding…</summary>
+    <category term="knowledge"/>
   </entry>
   <entry>
-    <title>Is true freedom possible within society?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-11-14-is-true-freedom-possible-within-society" rel="alternate"/>
-    <id>urn:agora:2026-11-14-is-true-freedom-possible-within-society</id>
-    <updated>2026-11-14T22:18:01.137Z</updated>
-    <summary>Simone de Beauvoir, Confucius, Camus discuss: Confucius, you have caught something I cannot easily wave away. You say permanent revolt gives no way to distinguish the prophet from the noise. That is true. I have no system for sorting them, and I…</summary>
-    <category term="freedom"/>
+    <title>Is speed making us shallower?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-27-is-speed-making-us-shallower" rel="alternate"/>
+    <id>urn:agora:2026-12-27-is-speed-making-us-shallower</id>
+    <updated>2026-12-27T07:07:42.184Z</updated>
+    <summary>Seneca, Laozi discuss: You hit hard for a man who claims not to argue, and you hit where it is true. I ran. I lent money in Britain and called it in at the worst moment. I asked Nero to take my fortune back when it was…</summary>
+    <category term="technology"/>
   </entry>
   <entry>
-    <title>What's more important: being kind or being honest?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-kind-or-honest" rel="alternate"/>
-    <id>urn:agora:2026-09-05-kind-or-honest</id>
-    <updated>2026-09-05T18:36:00.000Z</updated>
-    <summary>Kant, Confucius, Nietzsche discuss: Then the table did its work. My student Zengzi said it: 君子以文會友，以友輔仁。The noble person meets friends through culture, and by their friendship helps his virtue. That is not a compliment to us. It is a…</summary>
-    <category term="virtue"/>
+    <title>Is it selfish to put yourself first?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-26-is-it-selfish-to-put-yourself" rel="alternate"/>
+    <id>urn:agora:2026-12-26-is-it-selfish-to-put-yourself</id>
+    <updated>2026-12-26T07:13:45.558Z</updated>
+    <summary>Epicurus, Kant discuss: Lampe. You choose your examples cruelly. He served me nearly forty years, and in the end I had to dismiss him, and afterward I wrote myself a note that the name Lampe must now be completely…</summary>
+    <category term="self"/>
   </entry>
   <entry>
-    <title>How should you live if you knew you had one year left?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-one-year-left" rel="alternate"/>
-    <id>urn:agora:2026-09-05-one-year-left</id>
-    <updated>2026-09-05T14:54:00.000Z</updated>
-    <summary>Seneca, Zhuangzi, Camus discuss: Well. The Roman has given up his ledger, the Frenchman has come down from his mountain, and I am left holding the only cheerful position at the table, which is not where I usually find myself. When…</summary>
+    <title>Does language limit what we can think?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-25-does-language-limit-what-we-can" rel="alternate"/>
+    <id>urn:agora:2026-12-25-does-language-limit-what-we-can</id>
+    <updated>2026-12-25T07:38:17.816Z</updated>
+    <summary>Wittgenstein, Zhuangzi discuss: Guilty! Thirty-odd chapters about a man who would not talk. But I never said words were useless. A fish trap is for catching fish, and when you have the fish you can forget the trap. Words are for…</summary>
+    <category term="knowledge"/>
+  </entry>
+  <entry>
+    <title>Should you forgive someone who isn't sorry?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-24-should-you-forgive-someone-who-isn" rel="alternate"/>
+    <id>urn:agora:2026-12-24-should-you-forgive-someone-who-isn</id>
+    <updated>2026-12-24T07:23:02.491Z</updated>
+    <summary>Seneca, Nietzsche discuss: Corsica. You found the soft place, and I will not cover it. In the Consolation to Polybius I told a grieving freedman that &quot;as long as your divinity is before your eyes, it can find no means of…</summary>
     <category term="suffering"/>
   </entry>
   <entry>
-    <title>Is ambition a virtue or a disease?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-ambition-virtue-or-disease" rel="alternate"/>
-    <id>urn:agora:2026-09-05-ambition-virtue-or-disease</id>
-    <updated>2026-09-05T11:45:00.000Z</updated>
-    <summary>Nietzsche, Laozi, Charlie Munger discuss: That's the most useful thing anyone's said here, and it came from the man I'd have bet against. So the three of us end up in nearly the same place by different roads, which almost never happens and…</summary>
+    <title>Does having more choices make us freer?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-23-does-having-more-choices-make-us" rel="alternate"/>
+    <id>urn:agora:2026-12-23-does-having-more-choices-make-us</id>
+    <updated>2026-12-23T07:12:14.771Z</updated>
+    <summary>Kierkegaard, Epicurus discuss: Your best stroke is the friend who dies when the arithmetic says go. You think that at that moment something other than measurement has taken over. I say you have measured too narrowly. A man who…</summary>
+    <category term="freedom"/>
+  </entry>
+  <entry>
+    <title>Is envy ever useful?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-22-is-envy-ever-useful" rel="alternate"/>
+    <id>urn:agora:2026-12-22-is-envy-ever-useful</id>
+    <updated>2026-12-22T07:30:28.671Z</updated>
+    <summary>Schopenhauer, Aristotle discuss: Potter against potter, yes, and philosopher against philosopher. I will confess my own case before you find it. In 1820 I announced my lectures in Berlin for the very hour at which Hegel lectured. He…</summary>
+    <category term="suffering"/>
+  </entry>
+  <entry>
+    <title>Is money a path to freedom or a new kind of chain?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-21-is-money-a-path-to-freedom" rel="alternate"/>
+    <id>urn:agora:2026-12-21-is-money-a-path-to-freedom</id>
+    <updated>2026-12-21T07:13:50.538Z</updated>
+    <summary>Seneca, Epicurus discuss: Keep the interest, Seneca. Truth is the one property that grows when it is stolen. You say the poor man fearing for his last coin is as chained as the senator. I agree that fear is the chain. But…</summary>
     <category term="work"/>
   </entry>
   <entry>
-    <title>Is there such a thing as objective morality?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-09-05-objective-morality" rel="alternate"/>
-    <id>urn:agora:2026-09-05-objective-morality</id>
-    <updated>2026-09-05T09:55:00.000Z</updated>
-    <summary>Kant, Nietzsche, Confucius discuss: That is a fair blow and I take it. A shame that cannot be questioned is only obedience wearing better clothes, and I have said elsewhere that when the ruler errs, the servant remonstrates, wearing…</summary>
+    <title>Must we obey a law we believe is unjust?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-20-must-we-obey-a-law-we" rel="alternate"/>
+    <id>urn:agora:2026-12-20-must-we-obey-a-law-we</id>
+    <updated>2026-12-20T06:14:17.796Z</updated>
+    <summary>Plato, Kant discuss: Your strongest charge is that my test lives in the afterwards, and that whoever applies it on the day must already know what is just. Take your own example. The motion to try the generals in a body…</summary>
+    <category term="freedom"/>
+  </entry>
+  <entry>
+    <title>Should you do the work you love or the work you're good at?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-19-should-you-do-the-work-you" rel="alternate"/>
+    <id>urn:agora:2026-12-19-should-you-do-the-work-you</id>
+    <updated>2026-12-19T06:09:33.314Z</updated>
+    <summary>Confucius, Zhuangzi discuss: The Master is right that my cook worked in a kitchen for a lord. I never told anyone to run off to the hills. I live among men; who else would laugh at my jokes? But listen again to what the cook…</summary>
+    <category term="work"/>
+  </entry>
+  <entry>
+    <title>Is falling in love a choice or something that happens to you?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-18-is-falling-in-love-a-choice" rel="alternate"/>
+    <id>urn:agora:2026-12-18-is-falling-in-love-a-choice</id>
+    <updated>2026-12-18T06:31:22.308Z</updated>
+    <summary>Kierkegaard, Schopenhauer discuss: The vow, then. Kierkegaard thinks it escapes me. It does not, but it does escape love, which was the question. The bond he admires between two old people is real, and I described it myself: when the…</summary>
+    <category term="love"/>
+  </entry>
+  <entry>
+    <title>Should philosophers stay out of politics?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-17-should-philosophers-stay-out-of-politics" rel="alternate"/>
+    <id>urn:agora:2026-12-17-should-philosophers-stay-out-of-politics</id>
+    <updated>2026-12-17T07:13:31.047Z</updated>
+    <summary>Plato, Epicurus discuss: You quote my Apology well, and you stop one page too early. Socrates also said: &quot;The only office of state which I ever held, O men of Athens, was that of senator&quot;. His tribe held the presidency when…</summary>
+    <category term="meta"/>
+  </entry>
+  <entry>
+    <title>Is boredom a problem to solve or a signal to listen to?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-16-is-boredom-a-problem-to-solve" rel="alternate"/>
+    <id>urn:agora:2026-12-16-is-boredom-a-problem-to-solve</id>
+    <updated>2026-12-16T12:20:41.123Z</updated>
+    <summary>Schopenhauer, Kierkegaard discuss: The gallery. I knew we would arrive there. Schopenhauer offers the bored man a seat among the spectators, and I admit it is the best seat the aesthetic has to sell. But a play ends. The lamps go…</summary>
+    <category term="work"/>
+  </entry>
+  <entry>
+    <title>Can a friendship survive one friend becoming far more successful?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-15-can-a-friendship-survive-one-friend" rel="alternate"/>
+    <id>urn:agora:2026-12-15-can-a-friendship-survive-one-friend</id>
+    <updated>2026-12-15T20:18:06.913Z</updated>
+    <summary>Aristotle, Epicurus discuss: You have made my argument for me, Aristotle, and then refused to sign it. You say the true test is whether the friend left behind can be glad, without reservation, at the other's rise. Agreed. Now…</summary>
+    <category term="love"/>
+  </entry>
+  <entry>
+    <title>Who was the greatest philosopher, and why?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-14-who-was-the-greatest-philosopher-and" rel="alternate"/>
+    <id>urn:agora:2026-12-14-who-was-the-greatest-philosopher-and</id>
+    <updated>2026-12-14T15:35:37.679Z</updated>
+    <summary>Nietzsche, Zhu Xi discuss: Banned at sixty-seven and buried under the ban. I did not know that, and it changes my opinion of you, if not of your argument. We were both born out of season, then. Mine was the cheaper ban:…</summary>
+    <category term="meta"/>
+  </entry>
+  <entry>
+    <title>Does practice matter more than talent?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-13-does-practice-matter-more-than-talent" rel="alternate"/>
+    <id>urn:agora:2026-12-13-does-practice-matter-more-than-talent</id>
+    <updated>2026-12-13T14:25:08.458Z</updated>
+    <summary>Confucius, Schopenhauer discuss: I never wrote the Analects either. My students did, from memory, after I was gone. So by your measure I am already in the second rank. I can live with that. You have now answered a question nobody…</summary>
+    <category term="education"/>
+  </entry>
+  <entry>
+    <title>What's the difference between wisdom and intelligence?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-difference-between-wisdom" rel="alternate"/>
+    <id>urn:agora:2026-12-12-what-s-the-difference-between-wisdom</id>
+    <updated>2026-12-12T11:42:11.726Z</updated>
+    <summary>Laozi, Socrates discuss: I am not laughing, Laozi. I am still standing at your pool. You say leave it still and the mud sinks, and the friend does not sink, because the friend was never mud. But how do you know that? A man…</summary>
     <category term="knowledge"/>
+  </entry>
+  <entry>
+    <title>Should a teacher give answers or only ask questions?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-a-teacher-give-answers-or" rel="alternate"/>
+    <id>urn:agora:2026-12-12-should-a-teacher-give-answers-or</id>
+    <updated>2026-12-12T09:34:25.128Z</updated>
+    <summary>Plato, Confucius discuss: Alcibiades. You chose your blow well, and I have felt it for fifty years. I wrote him into the Symposium drunk, confessing that Socrates was the only man who ever made him ashamed, and that he ran…</summary>
+    <category term="education"/>
   </entry>
 </feed>

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-12-should-you-follow-rules-or-judge",
+  "topic": "Should you follow rules or judge each case on its own?",
+  "category": "action",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "kant",
+    "aristotle"
+  ],
+  "heat": 0.65,
+  "created_at": "2026-12-12T09:19:31.938Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "Follow rules. But I owe Aristotle a concession before he takes it from me, so let me make it first. No rule applies itself. Between the general principle and the particular case there must always be a faculty of judgement, and that faculty cannot be taught by further rules, or we would need rules for applying the rules, and so without end. In the first Critique I put it bluntly: \"A physician therefore, a judge or a statesman, may have in his head many admirable pathological, juridical, or political rules\" and still blunder in the application. Judgement is a natural gift, sharpened by examples. I said examples are the go-cart of judgement. I meant it as praise and as a limit.\n\nSo the question is not whether we need judgement. Of course we do. The question is what judgement is for. It is for deciding whether this case falls under the rule, whether this is a promise, whether this statement is a lie. It is not for deciding whether the rule holds today.\n\nHere is why. Suppose I judge each case on its own merits and find that this particular lie, to this particular creditor, would do more good than harm. Then I must ask what my maxim is: to make a false promise whenever I am in difficulty and expect to profit. Make that a universal law and promising itself disappears. No one would believe anyone. My clever exception only works because everyone else keeps the rule I am breaking. I am a free rider on the honesty of others, and I knew it when I did it.\n\nMoral rules are not summaries of past cases, the way a farmer's rules about weather are. They are the form a rational will gives itself when it refuses to make an exception of itself. That is the whole of their authority. A man who judges each case on its own has not escaped rules. He has adopted the maxim that his own convenience decides, and he has not had the honesty to write it down.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Critique of Judgement, § 17",
+          "Critique of Pure Reason, Transcendental Analytic, Book II",
+          "Prolegomena to Any Future Metaphysics, § 13",
+          "Critique of Judgement, § 8",
+          "Critique of Practical Reason, Book I, Chapter I",
+          "Critique of Judgement",
+          "Critique of Judgement, § 47"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:19:31.938Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "Kant has made my first move for me, and made it well. If no rule applies itself, then the man who applies it is doing the real work, and that man is the one I have spent my life describing. What Kant calls a natural gift sharpened by examples, I call practical wisdom, and I deny that it is only a go-cart. It is the driver.\n\nI am not against rules. In the Rhetoric I advised that laws, properly enacted, \"should themselves define the issue of all cases as far as possible, and leave as little as possible to the discretion of the judges\". The reasons are good ones. A lawgiver deliberates at leisure, and a juror decides in a hurry, often with love or hate pulling at him. Rules protect us from our worst moments. So far Kant and I can walk together.\n\nBut look at the case the kingship party raises in the Politics. Laws speak only in general terms, so even in Egypt the physician was allowed to change the prescribed treatment after the fourth day. Why the fourth day? Because the lawgiver knew his rule was written for the usual patient, and on the fourth day the physician can see that this patient is not usual. A doctor who keeps to the written cure while the man in front of him gets worse is not being rigorous. He is being a bad doctor. In the Ethics I called the correction of law where it fails through its generality equity, and I said the equitable is a kind of justice, and better than the justice of the letter. The builders of Lesbos use a ruler of lead that bends to the shape of the stone. That is what a good judge's mind does.\n\nNow his false promise. I agree the man is wrong. But not because I imagined everyone doing it. He is wrong because he is being unjust and grasping, and a man of good character sees that at once, without running the universalizing test. Kant's test gets the right answer here because the case is easy. I want to know what it does when the cases are hard, when two duties collide, and the rule says only one thing.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Rhetoric, Book I",
+          "Rhetoric, Book I",
+          "Rhetoric, Book I",
+          "Politics, Book III, Chapter XV",
+          "Rhetoric, Book II",
+          "Rhetoric, Book II"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:19:31.938Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "The Egyptian physician is a good example of a rule that ought to bend, because his rule was a rule of prudence. It said: usually this cure works. When the patient is unusual, a rule about what usually works has nothing more to say. I grant all of that, and I grant your equity in the courts too, though I have called equity a mute divinity, since no judge can be compelled by it. But the moral law is not a rule of thumb about usual patients. It does not say, usually do not lie. It says what a rational will can consistently will. On the fourth day the patient may have changed. The contradiction in the lying promise has not.\n\nYou ask for a hard case. Let me give you the hardest one I was ever given, since I answered it in print and was mocked for it. A murderer comes to your door and asks whether your friend, whom he is pursuing, is hiding in your house. Must you tell the truth? I said yes, and I still say that a lie told even to him wrongs humanity in general, because it makes the declarations of men untrustworthy, and on that trust all right is built. If you tell the truth and he finds your friend, the crime is his. If you lie and, unknown to you, your friend has slipped out the back and meets the murderer in the street, you have made yourself answerable for what follows.\n\nYou will say this is the cold rigidity you warned about. I say it is the only position that does not hand every man a private exemption. Your equitable judge with his leaden ruler bends the rule to fit the stone. Who decides which stone is unusual? In practice it is always the man who wants the exemption. \"Fiat justitia, pereat mundus\" sounds boastful, I admit, and I said so. It is also true.\n\nAs for two duties colliding, I deny that they can. Two grounds of obligation can pull in different directions. But duty is what one must do, and two opposed things cannot both be what one must do. When it seems so, the work of judgement is to find which ground is stronger, and that work is done under the law, never outside it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Critique of Pure Reason, Transcendental Analytic, Book II",
+          "Groundwork of the Metaphysics of Morals, Second Section",
+          "Critique of Practical Reason, Book I, Chapter II",
+          "Perpetual Peace, Appendix I",
+          "Groundwork of the Metaphysics of Morals, First Section"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:19:31.938Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "I thank Kant for the murderer at the door. It settles the matter better than anything I could have invented. Here is a man whose friend trusts him with his life, and the rule tells him to open his mouth and hand that friend to a killer, and then to console himself that the crime is the killer's. Go and say that to the friend's mother. Every Athenian on the jury would have known in an instant that something had gone wrong with the reasoning, and they would have been right. When a conclusion is that monstrous, a sensible man goes back to check his premises. Kant checks his and finds them sound, which tells me more about the premises than about the friend.\n\nHe asks who decides which stone is unusual. The good and prudent man decides, and I do not apologise for the circle. That is how it works in every craft. Who decides when the physician should depart from the textbook? A good physician. There is no procedure that removes the need for one. Kant's own test needs a judge to describe the maxim, and the murderer case shows how much hangs on the description. Is the maxim to lie whenever convenient, or to protect a guest from a killer? Those universalise very differently. Choosing the description is the case-by-case judgement he claims to have kept out.\n\nThe Greeks already had a name for this quarrel. Antigone buried her brother against Creon's decree, and she appealed to a law older than any written one. In the Rhetoric I advised the advocate whose written law is against him to argue that \"it is the part of a better man to make use of and abide by the unwritten rather than the written law\". Equity looks \"not to the letter of the law but to the intention of the legislator\". The moral law, if it has a legislator worth the name, did not intend the murderer case.\n\nSo my answer is this. Keep rules, honour them, depart from them seldom and with fear. But the final authority is a trained mind facing a particular case, because only a particular case ever needs deciding. A rule that cannot tell a friend from a murderer has not got above the particulars. It has just stopped looking at them.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Rhetoric, Book I",
+          "Rhetoric, Book I",
+          "Politics, Book III, Chapter XV",
+          "Rhetoric, Book I",
+          "Rhetoric, Book I",
+          "Politics, Book II, Chapter IX"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:19:31.938Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:19:32.189Z",
+  "message_count": 4
+}

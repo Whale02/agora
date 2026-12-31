@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-12-are-humans-fundamentally-good-or-fundamentally",
+  "topic": "Are humans fundamentally good or fundamentally selfish?",
+  "category": "nature",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "wang-yangming",
+    "schopenhauer"
+  ],
+  "heat": 0.75,
+  "created_at": "2026-12-12T06:52:11.598Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "Good. I will not hedge it. My students wrote down my answer when they pressed me on the ordinary man, the one who cannot keep his temper or his balance: \"The nature of all men is good.\" I said it to people who had every reason to doubt it. I had been flogged at court, sent to Longchang among the Miao and the snakes, and later I spent years putting down rebellions. I have seen what men do. I still say it.\n\nLook at the mistake that makes people think otherwise. They imagine two minds in us, a noble one and a selfish one, wrestling forever. There is no second mind. When a student pushed me on this I told him: \"If corrupted by human aims and passions, it is called a selfish mind. When a selfish mind is rectified it is an upright mind\". And then, plainly, \"Originally there were not two minds.\" Selfishness is the good mind covered over, the way dust covers a mirror. Dust is real. It is not the mirror.\n\nYou want proof you can check today, not a doctrine. Let a child stumble toward a well in front of any man you choose: a thief, a tax farmer, a bandit I have hanged. Before he calculates anything, before he thinks of reward or reputation, his heart jumps. That jump is liangzhi, the knowing that was not taught. Selfishness always comes second. It needs a moment to think. Goodness arrives before the thinking.\n\nSo the teaching is not to manufacture virtue. It is to stop burying what is there and to act on the first pang before the calculation talks you out of it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letters, Book III",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 94",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 10",
+          "Letters, Book III",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Letters, Book IV, 187",
+          "Letters, Book III"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:11.598Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "schopenhauer",
+      "content": "Your child at the well is a good witness, and I will not dismiss him. I will count him. In On the Basis of Morality I sorted every motive a human being can have, and I found that the springs of conduct \"are three, namely, Egoism, Malice, Compassion\". The pang you describe is compassion, real and unbought, and it is the only thing in us with moral worth. I have built my ethics on it. Where we part is on the arithmetic.\n\nTake any act of kindness you like and ask what moved it. Hope of reward in heaven, hope of a good name, the calculation that this man may help me later, the wish to shame some third person who did nothing. When I examined the beneficent act I had to conclude about its motive: \"But it much more usually springs from the first class.\" Egoism. The pure case, where \"another's distress, of itself alone, without any further consideration, must be my motive\", exists. It is a rare bird. You have shown me one feather and declared the sky full of them.\n\nAnd I distrust your mirror. You say the dust is not the mirror. Very well, I say the dust is the mirror. Beneath the man is the Will, a blind hunger to go on living and to have more, and every individual is that hunger in one particular costume. Egoism is not a film on our nature. It is our nature seen from the inside, the Will mistaking its one appearance for the whole world.\n\nLast, your method assumes a man can be polished into something else. I doubt it. I wrote that \"fortune may always change, but not character.\" The cruel man of forty was a cruel boy of ten. You hanged bandits, Wang. You did not reform them by pointing at their liangzhi first.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Parerga and Paralipomena, including the Aphorisms on the Wisdom of Life, The Wisdom of Life, Chapter IV",
+          "Studies in Pessimism (from Parerga and Paralipomena), On Education",
+          "Parerga and Paralipomena, including the Aphorisms on the Wisdom of Life, The Wisdom of Life, Chapter II",
+          "Parerga and Paralipomena, including the Aphorisms on the Wisdom of Life, The Wisdom of Life, Chapter IV",
+          "On the Basis of Morality, Part III, Chapter VII",
+          "On the Basis of Morality, Part III, Chapter VII"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:11.598Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "I do not dispute your census. I wrote in a letter that \"For several thousand years people have mutually boasted of their knowledge; they have crushed one another because of power, and wrangled with one another for gain.\" I know the record as well as you do. But a census of clouds is not a proof that there is no sun. You counted motives after the deliberation. I am talking about the moment before it.\n\nAnd you have given away more than you notice. Why does compassion have worth for you? Because in it a man sees through the division between himself and the sufferer. You took that from the Upanishads. I took it from Mencius, and in my Inquiry on the Great Learning I said the small man \"makes a cleavage between things, and distinguishes between himself and others\". The great man treats heaven, earth and the myriad things as one body. When the youth sees a child fall into a well, \"he certainly will experience a feeling of alarm and distress\". Now ask yourself which is deeper, Schopenhauer: the unity that compassion reveals, or the separation that egoism assumes? By your own metaphysics, separation is the illusion. Then egoism is the dust, and I win the point on your ground.\n\nAs for the bandits. I hanged some, yes. Most I pardoned when they surrendered, and then I built village compacts and schools in the hills of southern Jiangxi so their sons would not need to be bandits. My students like to tell of a thief I questioned who stripped off his clothes one by one on my order, defiant, until only the last piece remained, and there he stopped and would not go on. Ashamed. A man made only of Will has nothing to be ashamed of. That shame was his liangzhi, still awake under all the dust.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 10",
+          "Inquiry Regarding the Great Learning (大学问), Inquiry, 1-2",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I",
+          "Letters, Book III, 143",
+          "Letters, Book IV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:11.598Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "schopenhauer",
+      "content": "A clever move, and I will pay for it honestly. Yes, I wrote of \"natural Compassion, which in every man is innate and indestructible\". I meant it. Nobody is wholly without the spark. And yes, in compassion the veil of individuation becomes thin and one being recognizes itself in another. But you have drawn the wrong conclusion from my metaphysics. What lies under the veil is not your bright mirror. It is the Will, one blind hunger, and in the world of appearances that one hunger is split into millions of mouths that eat one another. The unity is real. It is the unity of a creature tearing at its own flesh without knowing it.\n\nSo innate goodness, granted, as a grain. But malice is innate too, and egoism is innate in a far larger dose, and the proportion is fixed at birth. Read the newspapers with me. A mother kills her five-year-old with boiling oil. In Algiers a man wins a quarrel and tears out the other man's jawbone as a trophy, and leaves him alive. \"There is nothing that revolts our moral sense so much as cruelty.\" We ask, how is it possible to be so utterly bereft of compassion? Your answer is dust on a mirror. Mine is that her character contained very little of it, and nothing will ever put more in.\n\nAs for your thief. A man who will strip to the last garment before an official and stop there is showing shame, and shame is the fear of how one looks to others. That is honor, the most social of egoisms. You found the cloth, not the conscience.\n\nMy answer, then. Fundamentally, humans are Will, and the Will in each of us is selfish. Goodness exists as the rare moment the Will sees through itself. Teach as if it were common and you will spend your life disappointed. Treat it as rare and you will at least recognize it when it turns up, which is more than the optimists manage.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "On the Basis of Morality, Part III, Chapter VII",
+          "On the Basis of Morality, Part III, Chapter VII",
+          "On the Basis of Morality, Part III, Chapter VIII",
+          "On the Basis of Morality, Part III, Chapter IV",
+          "On the Basis of Morality, Part I, Chapter I",
+          "On the Basis of Morality, Part IV, Chapter II"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T06:52:11.598Z"
+    }
+  ],
+  "updated_at": "2026-12-12T06:52:11.784Z",
+  "message_count": 4
+}

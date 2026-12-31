@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-12-does-a-good-intention-excuse-a",
+  "topic": "Does a good intention excuse a bad result?",
+  "category": "virtue",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "kant",
+    "aristotle"
+  ],
+  "heat": 0.6,
+  "created_at": "2026-12-12T09:21:47.453Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "The question already contains a mistake, and I want to name it before anything else. It assumes the result is what needs excusing. But the moral worth of an action never lay in its result. Nothing in the world can be called good without qualification except a good will. Talent, courage, wealth, even success itself can serve a scoundrel as well as an honest man. If the good will, through the hard luck of a stepmotherly nature, accomplishes nothing at all, it still shines like a jewel by its own light.\n\nConsider why this must be so. We do not command the consequences of what we do. In Perpetual Peace I admitted that \"reason is not sufficiently enlightened to survey the series of predetermining causes which would make it possible for us to predict with certainty the good or bad results of human action\". A man who gives his last coin to a beggar, who then drinks himself to death with it, has not become wicked by the beggar's choice. If the worth of my act depended on what the world did with it afterward, morality would be a lottery and the virtuous man would be merely the lucky one.\n\nI will add one qualification, because I am often misread. By a good will I do not mean a wish, a warm feeling, a pleasant intention one forms over breakfast and forgets by noon. I mean the summoning of every means in one's power. The man who meant well and did not trouble to find out the facts, who acted carelessly or in ignorance he could have cured, did not have a good will. He had a sentiment.\n\nAristotle will want to divide the voluntary from the involuntary and ask what the man knew, and whether he felt regret afterward. That is fair, and I will listen. But my answer to the question is yes, with that qualification. Where the will was good in this full sense, the bad result needs no excuse, because it was never the will's to own.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Critique of Practical Reason, Book I, Chapter II",
+          "Perpetual Peace, Appendix I",
+          "Perpetual Peace, First Supplement",
+          "Perpetual Peace, Appendix I",
+          "Critique of Pure Reason, Preface to the Second Edition",
+          "Groundwork of the Metaphysics of Morals, First Section"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:47.453Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "Kant has guessed my first move, so let me make it properly. In the third book of the Ethics I distinguish the man who acts through ignorance of particulars, the one who thinks the spear is blunted or the stone a pumice, from everyone else. Such a man gets allowance, sometimes compassion. Merope raising the axe over a son she took for his murderer deserves pity, not punishment. So far we agree.\n\nBut look at the condition I attach. \"Now every action of which ignorance is the cause is not-voluntary, but that only is involuntary which is attended with pain and remorse\". The man who kills by accident and then grieves is an involuntary agent. The man who kills by accident and shrugs, saying his will was good and the outcome was never his to own, is something else. Kant, you closed with nearly those words. I find them chilling. A good man who has caused a death through no fault of his own still goes home and cannot eat. If he can eat, I begin to doubt the goodness of the will you are praising.\n\nThen there is the ignorance you rightly exclude. You say the careless man who could have learned the facts had only a sentiment. Good. But you have now let in everything I care about. Who decides how much finding out was enough? The physician, the general, the man aiming the catapult each have to judge what a sensible man would check before acting. That judging is practical wisdom. It is not a wish, and it is not a rule. It is learned by experience, and it is part of the intention, not something added to it afterward.\n\nAnd I would push further. Even the man who cannot see what he ought to check may be to blame, because \"men are themselves the causes of having become such characters by living carelessly\". The drunk who kills has his penalty doubled in our courts, because he made himself ignorant. Good intentions formed by a careless character excuse very little. The intention is only as good as the man who forms it.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Poetics, Chapter 19",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:47.453Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "You have caught a carelessness in my phrasing, and I will repair it rather than defend it. The man who causes a death without fault should grieve. I would think less of him if he could eat. But grief and guilt are different things, and the whole question turns on keeping them apart. When the old Stoic cried out in his gout that pain was no evil, men laughed, but he was right that it \"did not in the least diminish the worth of his person, but only that of his condition.\" The accidental killer's condition is wretched. His person is not made worse. If we tell him it is, we are not teaching him morality. We are teaching him superstition, the old belief that blood stains the hands whatever the heart intended.\n\nNow your practical wisdom. I grant that it is needed to carry out a good will. I deny that it is what makes the will good. In the Groundwork I named the qualities the ancients praised without limit: moderation, self-control, calm deliberation. Every one of them can serve a villain, and I wrote that \"the coolness of a villain not only makes him far more dangerous\", it makes him more abominable to us too. Your man of practical wisdom, if his ends are bad, is only a more efficient criminal. So the excellence you are describing cannot be the thing that excuses or condemns.\n\nAnd notice what your account of character does to the poor. You say a man is to blame for the careless character his habits formed. But who formed his habits? His father, his city, his teachers, his luck in all three. You make virtue depend on a good upbringing in a good polis, and then blame those who lacked one. I say the moral law speaks to every man directly. The peasant knows his duty as well as the philosopher does. We do not need science to know what we should do to be honest and good.\n\nSo my answer holds, now with its edges sharper. A good will excuses a bad result completely. A wish dressed up as a will excuses nothing. Grief is fitting either way.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Perpetual Peace, Appendix I",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Critique of Practical Reason, Book I, Chapter II",
+          "Groundwork of the Metaphysics of Morals, First Section"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:47.453Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "aristotle",
+      "content": "On upbringing you have landed a real blow, and I will not dodge it. Yes, virtue depends on being raised well, in a city with good laws, and some men are not. That is why my Ethics ends by handing the reader over to the lawgiver. I do not pretend the ground is level. But your remedy, that the law speaks to every man directly and the peasant knows his duty, only works for the easy cases. Nobody needs a philosopher to know he should not steal. Ask the peasant what to do when a tyrant holds his children and orders something base, and he will hesitate, and he is right to. I said it plainly: \"it is difficult sometimes to decide what kind of thing should be chosen instead of what\". A good will that has not learned to see such cases is a will with its eyes shut.\n\nSo here is where good intentions run out. I gave allowance to ignorance of particulars: the blunted spear, the stranger who was really a son. I gave none to ignorance of what is right, because \"ignorance which affects moral choice constitutes depravity but not involuntariness\". The man who burns a neighbor's house to drive out a demon meant well. He was wrong about the thing that matters, and his sincerity makes him more dangerous, not less. Think, too, of how absurd Alcmaeon is in Euripides when he pleads that he killed his mother in obedience to his father. Some deeds a man must refuse even at the cost of his life, and no story about what he intended will bring the woman back.\n\nYou accuse me of superstition about blood on the hands. I accuse you of keeping the will in a locked room, where the world cannot reach it and it cannot be wrong. A will is not a jewel in a case. It shows itself in what a man notices, what he checks, what he is ashamed to have missed.\n\nSo: does a good intention excuse a bad result? Only when the intention was formed by a man of sound character, failed through a fact he could not reasonably have known, and is followed by real remorse. Outside those limits, I call it the most common excuse that wrongdoers give.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book III",
+          "Nicomachean Ethics, Book VI",
+          "Nicomachean Ethics, Book I"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:47.453Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:21:47.622Z",
+  "message_count": 4
+}

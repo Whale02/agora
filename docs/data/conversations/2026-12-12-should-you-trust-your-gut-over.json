@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-12-should-you-trust-your-gut-over",
+  "topic": "Should you trust your gut over your reasoning?",
+  "category": "self",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "wang-yangming",
+    "kant"
+  ],
+  "heat": 0.7,
+  "created_at": "2026-12-12T09:20:37.660Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "People who ask this question usually want permission. They want me, the man who said the mind itself is principle, to tell them their feelings are wisdom. I will disappoint them, and then I will disappoint Kant.\n\nMost of what people call the gut is the noise of selfish desire. Joy, anger, sorrow, fear, love, hatred and desire are natural, but the moment something is added to them they cloud the mind. Consider the father of the sage-king Shun. Ku Sou felt, deep in his belly, that he was a loving father. He was certain of it. Meanwhile his second wife had turned him against his son, and he tried more than once to have Shun killed. Of him I said: \"As he insisted that he himself was able to love, he was the more unable to do so.\" His gut was sincere and wrong.\n\nBut reasoning is no better refuge. I spent my youth among scholars who could reason their way to any conclusion their careers required. In one of my letters the point is put plainly: \"the thoughts of the human mind may be right or wrong\". Argument can be as crooked as appetite, and it is cleverer at hiding.\n\nThere is a third thing, and it is neither the gut nor the syllogism. Liangzhi, the innate knowing of good, sees a wrong the way the nose takes in a bad smell. Nobody smells the stench first and then reasons that he ought to dislike it. The smelling and the disliking are one act. That is the faculty to trust. It is quick like the gut, but it is not hungry. It is sure like reason, but it does not need premises. And when your gut lies to you, as Ku Sou's did, this same knowing is the faint unease underneath that you are trying not to hear.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Letters, Book III",
+          "Letters, Book III",
+          "Record of Discourses, Book II, 294",
+          "Record of Discourses, Book II",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 75",
+          "Letters, Book III, 134",
+          "Record of Discourses, Book II",
+          "Record of Discourses, Book II, 296"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:37.660Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "I agree with more of this than Wang Yangming expects. The gut is self-love in a hurry, and argument can serve appetite as faithfully as a lawyer serves a client. I would add only that the clever man is the more dangerous of the two, because he can prove to himself that his exception is a principle.\n\nBut the third faculty is where I must stop him. He says the good is known the way the nose knows a stench: at once, without premises. I also grant an immediate moral consciousness. In the Groundwork I wrote: \"What I recognise immediately as a law for me, I recognise with respect.\" So we are both describing something that arrives without a chain of reasoning. The question is what it is. Respect, I said, is a feeling, but \"it is not a feeling received through influence, but is self-wrought by a rational concept\". The law comes first and the feeling follows from it. The feeling is the law's footprint in a sensible creature.\n\nNow look at his nose. A smell is something that happens to me. It is received, and what I am able to smell depends on my constitution and my upbringing. A Parisian and a Prussian will not agree about cheese. If innate knowing works like a nose, then Ku Sou had a nose too, and so did every magistrate who ever felt clean and calm as he signed an unjust sentence. They all felt certain. How is Wang to tell his own clear sight from their clouded one? By feeling more certain? Ku Sou was very certain.\n\nThere is one test that does not depend on how sure I feel, and it is the only one I trust. State what you are about to do as a principle. Ask whether you could will that everyone act on it. If you cannot even say what your innate knowing has told you in a sentence that could be examined, then you have nothing to put on trial, and I would not hand it a magistrate's seal.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Critique of Judgement, § 54",
+          "Critique of Judgement, § 54",
+          "Critique of Pure Reason, Transcendental Dialectic, Book I",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Perpetual Peace, First Definitive Article of Perpetual Peace"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:37.660Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "You say the law is not received from outside but wrought by the mind itself. Professor Kant, that is my whole teaching. The mind is principle. We are closer than the censors in Berlin would have liked.\n\nBut then you build a court, and I will tell you why I distrust it. You said yourself that the clever man can prove his exception is a principle. Who drafts the maxim you put on trial? The same mind, with the same clouds over it. A magistrate who wants to hang a man will not write down a maxim that reads like murder. He will write that thieves who threaten public order should be made examples of, and he will will it universally with a calm heart. Your test examines the sentence. The rot is in the man who wrote the sentence, and he wrote it to pass.\n\nHow do I tell Ku Sou's certainty from the real knowing? Not by feeling more sure. A student once asked me how the innate knowing survives when desires cloud it. I told him that \"at the time that something is superimposed, the intuitive faculty is conscious thereof\". The knowing knows its own clouding. Ku Sou's certainty was loud. Under it there was something quiet that knew he had not been fair to his son. Self-deception takes effort, and the effort is the evidence.\n\nLet me tell you what happened once in a county under my charge. A father and son came to my court suing each other. My clerks wanted them thrown out. I said only that Shun was the most unfilial son who ever lived and Ku Sou the most loving father. Before I had finished, the two of them embraced and left weeping. I gave them no maxim to test. The son heard that the greatest son thought himself unfilial, the father heard that the worst father could be called loving, and each of them saw himself at once. No argument would have reached them that quickly, and none needed to.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 44",
+          "Record of Discourses, Book II, 294",
+          "Record of Discourses, Book II",
+          "Letters, Book III",
+          "Record of Discourses, Book II",
+          "Letters, Book III",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 63-64"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:37.660Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "Your story about the father and son is lovely, and I would like to have been in the room. But notice what you did. You moved them with an example, and in the Groundwork I warned that \"Nor could anything be more fatal to morality than that we should wish to derive it from examples.\" Every example must first be tested by the principle before it can serve as a pattern. Your sentence about Shun worked because Shun really was a good son. A skilled preacher could tell a weeping story about a son who obeyed his father into a crime, and the same tears would flow. Tears prove that something reached the heart. They do not prove it was the right thing.\n\nYour rigged magistrate is a fair objection, and here is my answer. The test is not a court that another man can satisfy with clever drafting. It is a question I put to myself, and it fails precisely where I lie to myself. The magistrate who writes about public order while he means to settle a grudge has not tested his maxim. He has tested a decoy. The categorical imperative cannot protect a man from dishonesty with himself. Nothing can. But it gives an honest man a place to stand when his feelings disagree, and that is more than a quiet unease gives him.\n\nBecause here is the trouble with your quiet unease. I grew up among Pietists in Königsberg. I knew good people who felt that faint discomfort when they danced, or missed a prayer, or ate on a fast day. It was sincere, it was quiet, it lay beneath their certainty exactly as you describe. It was also the residue of their upbringing. How do you tell the innate knowing from the conscience a strict mother installs? From inside they feel the same.\n\nSo to the question we were asked: no. Never trust the gut over reasoning. Trust it as a witness, a fast one, often right, sometimes bribed. Then ask whether what it tells you could stand as a law for every rational being. If Wang's liangzhi is truly the mind giving itself the law, it will pass that question every time and lose nothing by being asked.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Groundwork of the Metaphysics of Morals, Second Section",
+          "Critique of Pure Reason, Preface to the Second Edition",
+          "Critique of Practical Reason, Preface",
+          "Groundwork of the Metaphysics of Morals, Third Section",
+          "Perpetual Peace, Containing the Preliminary Articles of Perpetual Peace Between States"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:37.660Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "wang-yangming",
+      "content": "On examples we agree completely, and you have walked into my house without knocking. A student once wrote to me that he would study the bearing of the sages and copy it. I told him that was like weighing with a steelyard that has no marks on it, or looking for beauty in an unpolished mirror. How would he even recognise a sage, unless the measure was already in him? The bearing of the sage, I said, \"is not in the sage but within myself.\" You say every example must first be tested by the principle. Yes. Where do you keep the principle? Not in a book. You keep it where I keep it.\n\nYour Pietists are a better objection, and I take it seriously. A scruple planted by a strict mother can feel exactly like conscience. Here is how they part. Carry both into the affairs of life and watch what happens. The planted scruple shrinks when you look at it honestly: you ask what harm the dance did, and you find none, and the unease fades. The innate knowing does the opposite. The more honestly you look at the cruelty you were about to commit, the louder it becomes. I never asked anyone to obey the first flicker of feeling. I asked them to extend their knowing into action and see what survives the extending.\n\nNow let me ask you a question, Professor. A child is crawling toward a well. You see it. Do you first state your maxim and ask whether every rational being could will it? Of course not. You run. And if a man did stop to check, I would say he did not yet know that a child is precious. His knowing and his running are one act, and his reasoning would be a delay wearing the robes of care.\n\nSo I answer the question differently from you. The gut, no. Your reasoning, often too late. Trust the innate knowing, which is faster than the first and truer than the second, and spend your life clearing away what dims it. You can test it afterwards if you like. I have never seen it fail an honest test, and I have seen many honest tests come too late to save the child.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Record of Discourses, Book II",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 44",
+          "Record of Discourses, Book II",
+          "Instructions for Practical Living (传习录), as my students recorded them, Book I, 41-43",
+          "Letters, Book III, 146",
+          "Record of Discourses, Book II, 294"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:20:37.660Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:20:37.809Z",
+  "message_count": 5
+}

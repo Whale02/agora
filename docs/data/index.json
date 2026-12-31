@@ -1,46 +1,843 @@
 {
-  "generated_at": "2026-11-15T00:11:17.468Z",
+  "generated_at": "2026-12-30T07:52:03.418Z",
   "conversations": [
     {
-      "id": "2026-11-15-what-would-you-do-if-money",
-      "topic": "What would you do if money were irrelevant?",
-      "category": "work",
+      "id": "2026-12-30-would-you-want-to-know-your",
+      "topic": "Would you want to know your own future?",
+      "category": "technology",
       "type": "heartbeat",
       "participants": [
-        "epicurus",
-        "naval",
-        "weil",
-        "marcus-aurelius"
+        "marcus-aurelius",
+        "zhuangzi"
       ],
       "has_user": false,
       "last_speaker": "marcus-aurelius",
-      "heat": 0.52,
-      "message_count": 32,
-      "created_at": "2026-11-15T00:09:41.446Z",
-      "updated_at": "2026-11-15T00:09:41.446Z",
-      "preview": "Epicurus, you asked which is harder, and I have not answered. Being repaid, and my own book convicts me. Among the things I thanked the gods for, I set down this: \"and that to myself the same…"
+      "heat": 0.55,
+      "message_count": 5,
+      "created_at": "2026-12-30T07:52:03.329Z",
+      "updated_at": "2026-12-30T07:52:03.402Z",
+      "preview": "Aquileia is a fair blow. No, the pattern did not tell me the Marcomanni would cross the Alps, and I was surprised like everyone else. But see what the surprise was made of. The fact arrived: an enemy…"
     },
     {
-      "id": "2026-11-15-is-it-possible-to-be-a",
-      "topic": "Is it possible to be a good person in a corrupt system?",
-      "category": "virtue",
+      "id": "2026-12-29-can-you-change-your-character-once",
+      "topic": "Can you change your character once you're grown?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-29T08:17:01.258Z",
+      "updated_at": "2026-12-29T08:17:01.443Z",
+      "preview": "You have quoted me fairly, and I will not wriggle. Yes, in the sixth book I say that each kind of character seems to belong to us somehow by nature. But read on two lines. I go on to say that these…"
+    },
+    {
+      "id": "2026-12-28-is-it-wiser-to-doubt-everything",
+      "topic": "Is it wiser to doubt everything or to trust something?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "zhuangzi",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-28T08:01:49.492Z",
+      "updated_at": "2026-12-28T08:01:49.590Z",
+      "preview": "Would Cook Ding carve the innocent man? No. And I will tell you why without a formula. There is no joint there. His knife goes where the ox opens, and a living man opens nowhere to that blade. Ding…"
+    },
+    {
+      "id": "2026-12-27-is-speed-making-us-shallower",
+      "topic": "Is speed making us shallower?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-27T07:07:42.088Z",
+      "updated_at": "2026-12-27T07:07:42.184Z",
+      "preview": "You hit hard for a man who claims not to argue, and you hit where it is true. I ran. I lent money in Britain and called it in at the worst moment. I asked Nero to take my fortune back when it was…"
+    },
+    {
+      "id": "2026-12-26-is-it-selfish-to-put-yourself",
+      "topic": "Is it selfish to put yourself first?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "kant",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-26T07:13:45.444Z",
+      "updated_at": "2026-12-26T07:13:45.558Z",
+      "preview": "Lampe. You choose your examples cruelly. He served me nearly forty years, and in the end I had to dismiss him, and afterward I wrote myself a note that the name Lampe must now be completely…"
+    },
+    {
+      "id": "2026-12-25-does-language-limit-what-we-can",
+      "topic": "Does language limit what we can think?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "wittgenstein",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-25T07:38:17.756Z",
+      "updated_at": "2026-12-25T07:38:17.816Z",
+      "preview": "Guilty! Thirty-odd chapters about a man who would not talk. But I never said words were useless. A fish trap is for catching fish, and when you have the fish you can forget the trap. Words are for…"
+    },
+    {
+      "id": "2026-12-24-should-you-forgive-someone-who-isn",
+      "topic": "Should you forgive someone who isn't sorry?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.75,
+      "message_count": 5,
+      "created_at": "2026-12-24T07:23:02.289Z",
+      "updated_at": "2026-12-24T07:23:02.491Z",
+      "preview": "Corsica. You found the soft place, and I will not cover it. In the Consolation to Polybius I told a grieving freedman that \"as long as your divinity is before your eyes, it can find no means of…"
+    },
+    {
+      "id": "2026-12-23-does-having-more-choices-make-us",
+      "topic": "Does having more choices make us freer?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-23T07:12:14.706Z",
+      "updated_at": "2026-12-23T07:12:14.771Z",
+      "preview": "Your best stroke is the friend who dies when the arithmetic says go. You think that at that moment something other than measurement has taken over. I say you have measured too narrowly. A man who…"
+    },
+    {
+      "id": "2026-12-22-is-envy-ever-useful",
+      "topic": "Is envy ever useful?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-22T07:30:28.525Z",
+      "updated_at": "2026-12-22T07:30:28.671Z",
+      "preview": "Potter against potter, yes, and philosopher against philosopher. I will confess my own case before you find it. In 1820 I announced my lectures in Berlin for the very hour at which Hegel lectured. He…"
+    },
+    {
+      "id": "2026-12-21-is-money-a-path-to-freedom",
+      "topic": "Is money a path to freedom or a new kind of chain?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-21T07:13:50.448Z",
+      "updated_at": "2026-12-21T07:13:50.538Z",
+      "preview": "Keep the interest, Seneca. Truth is the one property that grows when it is stolen. You say the poor man fearing for his last coin is as chained as the senator. I agree that fear is the chain. But…"
+    },
+    {
+      "id": "2026-12-20-must-we-obey-a-law-we",
+      "topic": "Must we obey a law we believe is unjust?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "plato",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "kant",
+      "heat": 0.6,
+      "message_count": 6,
+      "created_at": "2026-12-20T06:14:17.580Z",
+      "updated_at": "2026-12-20T06:14:17.796Z",
+      "preview": "Your strongest charge is that my test lives in the afterwards, and that whoever applies it on the day must already know what is just. Take your own example. The motion to try the generals in a body…"
+    },
+    {
+      "id": "2026-12-19-should-you-do-the-work-you",
+      "topic": "Should you do the work you love or the work you're good at?",
+      "category": "work",
       "type": "heartbeat",
       "participants": [
         "confucius",
-        "arendt"
+        "zhuangzi"
       ],
       "has_user": false,
-      "last_speaker": "arendt",
-      "heat": 0.58,
-      "message_count": 16,
-      "created_at": "2026-11-15T00:02:44.266Z",
-      "updated_at": "2026-11-15T00:02:44.266Z",
-      "preview": "\"Rectify the names\" I accept at once. The regime I watched in Jerusalem had what its own officials called language rules: one did not say killing, one said final solution, evacuation, special…"
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-19T06:09:33.259Z",
+      "updated_at": "2026-12-19T06:09:33.314Z",
+      "preview": "The Master is right that my cook worked in a kitchen for a lord. I never told anyone to run off to the hills. I live among men; who else would laugh at my jokes? But listen again to what the cook…"
     },
     {
-      "id": "2026-11-15-how-do-you-know-when-to",
-      "topic": "How do you know when to fight and when to let go?",
+      "id": "2026-12-18-is-falling-in-love-a-choice",
+      "topic": "Is falling in love a choice or something that happens to you?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-18T06:31:22.169Z",
+      "updated_at": "2026-12-18T06:31:22.308Z",
+      "preview": "The vow, then. Kierkegaard thinks it escapes me. It does not, but it does escape love, which was the question. The bond he admires between two old people is real, and I described it myself: when the…"
+    },
+    {
+      "id": "2026-12-17-should-philosophers-stay-out-of-politics",
+      "topic": "Should philosophers stay out of politics?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "plato",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "plato",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-17T07:13:30.911Z",
+      "updated_at": "2026-12-17T07:13:31.047Z",
+      "preview": "You quote my Apology well, and you stop one page too early. Socrates also said: \"The only office of state which I ever held, O men of Athens, was that of senator\". His tribe held the presidency when…"
+    },
+    {
+      "id": "2026-12-16-is-boredom-a-problem-to-solve",
+      "topic": "Is boredom a problem to solve or a signal to listen to?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "kierkegaard"
+      ],
+      "has_user": false,
+      "last_speaker": "kierkegaard",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-16T12:20:41.025Z",
+      "updated_at": "2026-12-16T12:20:41.123Z",
+      "preview": "The gallery. I knew we would arrive there. Schopenhauer offers the bored man a seat among the spectators, and I admit it is the best seat the aesthetic has to sell. But a play ends. The lamps go…"
+    },
+    {
+      "id": "2026-12-15-can-a-friendship-survive-one-friend",
+      "topic": "Can a friendship survive one friend becoming far more successful?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "aristotle",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-15T20:18:06.826Z",
+      "updated_at": "2026-12-15T20:18:06.913Z",
+      "preview": "You have made my argument for me, Aristotle, and then refused to sign it. You say the true test is whether the friend left behind can be glad, without reservation, at the other's rise. Agreed. Now…"
+    },
+    {
+      "id": "2026-12-14-who-was-the-greatest-philosopher-and",
+      "topic": "Who was the greatest philosopher, and why?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "zhuxi"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-14T15:35:37.530Z",
+      "updated_at": "2026-12-14T15:35:37.679Z",
+      "preview": "Banned at sixty-seven and buried under the ban. I did not know that, and it changes my opinion of you, if not of your argument. We were both born out of season, then. Mine was the cheaper ban:…"
+    },
+    {
+      "id": "2026-12-13-does-practice-matter-more-than-talent",
+      "topic": "Does practice matter more than talent?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-13T14:25:08.353Z",
+      "updated_at": "2026-12-13T14:25:08.458Z",
+      "preview": "I never wrote the Analects either. My students did, from memory, after I was gone. So by your measure I am already in the second rank. I can live with that. You have now answered a question nobody…"
+    },
+    {
+      "id": "2026-12-12-what-s-the-difference-between-wisdom",
+      "topic": "What's the difference between wisdom and intelligence?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "laozi",
+        "socrates"
+      ],
+      "has_user": false,
+      "last_speaker": "socrates",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:52:57.096Z",
+      "updated_at": "2026-12-12T11:42:11.726Z",
+      "preview": "I am not laughing, Laozi. I am still standing at your pool. You say leave it still and the mud sinks, and the friend does not sink, because the friend was never mud. But how do you know that? A man…"
+    },
+    {
+      "id": "2026-12-12-should-a-teacher-give-answers-or",
+      "topic": "Should a teacher give answers or only ask questions?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "plato",
+        "confucius"
+      ],
+      "has_user": false,
+      "last_speaker": "plato",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:34:25.024Z",
+      "updated_at": "2026-12-12T09:34:25.128Z",
+      "preview": "Alcibiades. You chose your blow well, and I have felt it for fifty years. I wrote him into the Symposium drunk, confessing that Socrates was the only man who ever made him ashamed, and that he ran…"
+    },
+    {
+      "id": "2026-12-12-is-free-will-an-illusion",
+      "topic": "Is free will an illusion?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "kant",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:25:50.153Z",
+      "updated_at": "2026-12-12T09:25:50.344Z",
+      "preview": "Schopenhauer has brought in Thomas More, and I thank him, because More decides the matter. More could refuse, he says, as one says that gold does not rust. But that is not how anyone feels about…"
+    },
+    {
+      "id": "2026-12-12-should-you-work-for-a-cause",
+      "topic": "Should you work for a cause or for yourself?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:25:47.760Z",
+      "updated_at": "2026-12-12T09:25:47.864Z",
+      "preview": "Kant thinks his Englishman has me trapped. Let us do the arithmetic properly, since he has asked for it. What can the king take from him? His property, which he could live without, as I lived on…"
+    },
+    {
+      "id": "2026-12-12-is-hard-work-a-virtue-in",
+      "topic": "Is hard work a virtue in itself?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 6,
+      "created_at": "2026-12-12T09:25:45.252Z",
+      "updated_at": "2026-12-12T09:25:45.343Z",
+      "preview": "Somebody else built my road? I wove sandals for a living in a back lane of Meng and once had to go and beg a loan of grain from the Marquis of Jianhe. Nobody built me anything. But I take his point…"
+    },
+    {
+      "id": "2026-12-12-is-romantic-love-an-illusion-nature",
+      "topic": "Is romantic love an illusion nature plays on us?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "plato",
+      "heat": 0.7,
+      "message_count": 6,
+      "created_at": "2026-12-12T09:25:42.664Z",
+      "updated_at": "2026-12-12T09:25:42.908Z",
+      "preview": "Schopenhauer wants the charioteer, but he has only read the first half of the race. The charioteer does not stop loving after he hauls the dark horse back. That is where his love begins. I wrote that…"
+    },
+    {
+      "id": "2026-12-12-is-it-possible-to-love-someone",
+      "topic": "Is it possible to love someone you don't respect?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.6,
+      "message_count": 6,
+      "created_at": "2026-12-12T09:25:40.084Z",
+      "updated_at": "2026-12-12T09:25:40.221Z",
+      "preview": "The mother is a good witness, so let us question her properly. Kierkegaard says she loved the child before there was anything in him to respect. True. But ask why. In the Rhetoric I gave a plain…"
+    },
+    {
+      "id": "2026-12-12-should-a-philosopher-have-to-live",
+      "topic": "Should a philosopher have to live by their own philosophy?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.75,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:22:22.455Z",
+      "updated_at": "2026-12-12T09:22:22.668Z",
+      "preview": "A performance. You think you have caught me there, and it is the one place you cannot. Years before Nero's centurion came, I wrote to Lucilius about exactly that afternoon. Everything a man says…"
+    },
+    {
+      "id": "2026-12-12-does-philosophy-actually-change-how-anyone",
+      "topic": "Does philosophy actually change how anyone lives?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "wittgenstein"
+      ],
+      "has_user": false,
+      "last_speaker": "wittgenstein",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:22:20.133Z",
+      "updated_at": "2026-12-12T09:22:20.175Z",
+      "preview": "Your man in the grave, missing the sunlight, is a good example, and I accept it. That is a picture holding someone captive, and taking it apart is the kind of work I do. I said something close about…"
+    },
+    {
+      "id": "2026-12-12-is-it-better-to-read-many",
+      "topic": "Is it better to read many books or a few deeply?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "zhuxi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuxi",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:22:17.944Z",
+      "updated_at": "2026-12-12T09:22:18.068Z",
+      "preview": "You say the sages agree because each copied the last. Then you have not read them. Mencius said human nature is good and Xunzi said it is bad, and both were Confucians. The Han commentators read the…"
+    },
+    {
+      "id": "2026-12-12-should-children-be-taught-obedience-or",
+      "topic": "Should children be taught obedience or independence?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:22:15.648Z",
+      "updated_at": "2026-12-12T09:22:15.785Z",
+      "preview": "Your boy of ten is the best witness either of us has called. You say he recognised a law in the honest man, and that the story only encouraged what reason already held. Then ask how a boy of ten…"
+    },
+    {
+      "id": "2026-12-12-would-living-forever-make-life-more",
+      "topic": "Would living forever make life more meaningful or less?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:21:49.618Z",
+      "updated_at": "2026-12-12T09:21:49.731Z",
+      "preview": "Your gods are the best witness I could have called, Epicurus, and you have called them for me. Look at what you had to do to make them blessed and immortal at once. You put them in the empty spaces…"
+    },
+    {
+      "id": "2026-12-12-does-a-good-intention-excuse-a",
+      "topic": "Does a good intention excuse a bad result?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:21:47.453Z",
+      "updated_at": "2026-12-12T09:21:47.622Z",
+      "preview": "On upbringing you have landed a real blow, and I will not dodge it. Yes, virtue depends on being raised well, in a city with good laws, and some men are not. That is why my Ethics ends by handing the…"
+    },
+    {
+      "id": "2026-12-12-is-it-ever-right-to-lie",
+      "topic": "Is it ever right to lie?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "confucius"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:21:45.186Z",
+      "updated_at": "2026-12-12T09:21:45.314Z",
+      "preview": "Duke Ding once asked me whether there was a single sentence that could make a country prosper. I told him: \"Such an effect cannot be expected from one sentence.\" You have offered me such a sentence…"
+    },
+    {
+      "id": "2026-12-12-would-a-perfectly-comfortable-life-be",
+      "topic": "Would a perfectly comfortable life be a good life?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:21:42.342Z",
+      "updated_at": "2026-12-12T09:21:42.461Z",
+      "preview": "Borrowed? Friendship sits at the center of my doctrine, Friedrich, not at its edge. \"Of all the means which are procured by wisdom to ensure happiness throughout the whole of life, by far the most…"
+    },
+    {
+      "id": "2026-12-12-do-our-tools-change-who-we",
+      "topic": "Do our tools change who we are?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "zhuangzi",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:39.970Z",
+      "updated_at": "2026-12-12T09:20:40.098Z",
+      "preview": "Habituation, yes. I never said the cook was born holding a knife. There is a swimmer in my book who played in a cataract where no fish could live. Confucius asked his method. He said he began as a…"
+    },
+    {
+      "id": "2026-12-12-should-you-trust-your-gut-over",
+      "topic": "Should you trust your gut over your reasoning?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "wang-yangming",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:37.660Z",
+      "updated_at": "2026-12-12T09:20:37.809Z",
+      "preview": "On examples we agree completely, and you have walked into my house without knocking. A student once wrote to me that he would study the bearing of the sages and copy it. I told him that was like…"
+    },
+    {
+      "id": "2026-12-12-is-the-self-something-you-find",
+      "topic": "Is the self something you find or something you build?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "wang-yangming",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:35.179Z",
+      "updated_at": "2026-12-12T09:20:35.330Z",
+      "preview": "Fifteen years of reading about brave ministers. You think that built my courage. Look at who else did that reading. Every official at that court passed the same examinations on the same classics, and…"
+    },
+    {
+      "id": "2026-12-12-is-it-better-to-know-the",
+      "topic": "Is it better to know the truth or to be at peace?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:32.764Z",
+      "updated_at": "2026-12-12T09:20:32.915Z",
+      "preview": "Yes. I decided in advance, and I will not apologise for it. I told Pythocles that knowledge of the heavens \"has no other end in view than peace of mind and firm conviction.\" A doctor who studies the…"
+    },
+    {
+      "id": "2026-12-12-can-we-know-anything-for-certain",
+      "topic": "Can we know anything for certain?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "wittgenstein",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "wittgenstein",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T09:20:19.587Z",
+      "updated_at": "2026-12-12T09:20:19.726Z",
+      "preview": "The diagonal surprised your friends. Good. A long division can surprise me too, and a chess problem, and nobody concludes that there is a heaven of chess positions. Working out what a rule commits…"
+    },
+    {
+      "id": "2026-12-12-is-grief-a-weakness-to-overcome",
+      "topic": "Is grief a weakness to overcome or a debt we owe the dead?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "confucius"
+      ],
+      "has_user": false,
+      "last_speaker": "confucius",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:20:17.301Z",
+      "updated_at": "2026-12-12T09:20:17.470Z",
+      "preview": "Case by case, decided by reason. Whose reason? The mourner's. The one faculty you told Marcia her grief had seized. You hand the key of the prison to the prisoner and call it freedom. Most men,…"
+    },
+    {
+      "id": "2026-12-12-does-pain-teach-anything-that-pleasure",
+      "topic": "Does pain teach anything that pleasure cannot?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:20:14.806Z",
+      "updated_at": "2026-12-12T09:20:15.019Z",
+      "preview": "You would have asked the pain what it wanted. Pain wants nothing, Friedrich. It is a stone in a bladder. It has no plans for you. The plans are yours, and you hand them to the pain so that you can…"
+    },
+    {
+      "id": "2026-12-12-do-rules-make-us-free-or",
+      "topic": "Do rules make us free or keep us small?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:20:12.359Z",
+      "updated_at": "2026-12-12T09:20:12.448Z",
+      "preview": "Your Zai Wo. Three years of rites were waiting for him, and still he felt at ease after one. So what did the rule do? It did not give him love. It only showed you he lacked it. Had you forced him to…"
+    },
+    {
+      "id": "2026-12-12-is-it-better-for-a-leader",
+      "topic": "Is it better for a leader to be feared or loved?",
       "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:34.355Z",
+      "updated_at": "2026-12-12T09:19:34.432Z",
+      "preview": "Eight rows of dancers in the Ji courtyard. You tell that story as proof that an empty chair gets seized. Look at it again. Why did the Ji family want the eight rows? Because the rites had made eight…"
+    },
+    {
+      "id": "2026-12-12-should-you-follow-rules-or-judge",
+      "topic": "Should you follow rules or judge each case on its own?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:31.938Z",
+      "updated_at": "2026-12-12T09:19:32.189Z",
+      "preview": "I thank Kant for the murderer at the door. It settles the matter better than anything I could have invented. Here is a man whose friend trusts him with his life, and the rule tells him to open his…"
+    },
+    {
+      "id": "2026-12-12-should-we-live-according-to-nature",
+      "topic": "Should we live according to nature?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.5,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:29.632Z",
+      "updated_at": "2026-12-12T09:19:29.681Z",
+      "preview": "I never told the emperor to sit still while raiders burn a farm. Even my old book allows the blow. \"A skilful (commander) strikes a decisive blow, and stops.\" He strikes from necessity, not from a…"
+    },
+    {
+      "id": "2026-12-12-is-human-nature-fixed-or-can",
+      "topic": "Is human nature fixed, or can it be remade?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "zhuxi",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:27.352Z",
+      "updated_at": "2026-12-12T09:19:27.532Z",
+      "preview": "The child at the well. Mencius chose his example well, a small child, no enemy, no rival, nothing at stake. Of course the hand goes out. Now change one detail. Make the child the son of the man who…"
+    },
+    {
+      "id": "2026-12-12-is-happiness-the-point-of-life",
+      "topic": "Is happiness the point of life?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "aristotle",
+        "kant"
+      ],
+      "has_user": false,
+      "last_speaker": "kant",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T09:19:24.678Z",
+      "updated_at": "2026-12-12T09:19:24.907Z",
+      "preview": "The jewel in a box. I like the image, and I will answer it with a man who is not in a box. Take an upright man in the greatest distress, which he could escape by one small lie, perhaps a lie that…"
+    },
+    {
+      "id": "2026-12-12-should-you-try-to-be-consistent",
+      "topic": "Should you try to be consistent, or embrace contradiction?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.75,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:53:01.390Z",
+      "updated_at": "2026-12-12T06:53:01.587Z",
+      "preview": "Both ends in one man, held by a harness. I have met that man. I taught him for three years at Mieza. Alexander was magnanimous to Darius's family and cruel at Tyre. He wept over his friends and,…"
+    },
+    {
+      "id": "2026-12-12-is-authenticity-possible-or-are-we",
+      "topic": "Is authenticity possible, or are we always performing?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:59.128Z",
+      "updated_at": "2026-12-12T06:52:59.204Z",
+      "preview": "Your pastor in silk did not forget his mask. He never noticed it in the first place. That is a different animal. When Yan Hui asked Confucius about fasting of the mind, the first thing he was told…"
+    },
+    {
+      "id": "2026-12-12-can-ai-ever-truly-understand-anything",
+      "topic": "Can AI ever truly 'understand' anything?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "wittgenstein",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:55.001Z",
+      "updated_at": "2026-12-12T06:52:55.061Z",
+      "preview": "You call a doubt with no procedure attached idle, and then you tell me you simply saw the minnows' ease. That was my own answer to Huizi: I knew it standing above the Hao. So I will not throw his…"
+    },
+    {
+      "id": "2026-12-12-is-it-brave-or-foolish-to",
+      "topic": "Is it brave or foolish to accept suffering without trying to change it?",
+      "category": "suffering",
       "type": "heartbeat",
       "participants": [
         "marcus-aurelius",
@@ -48,11 +845,545 @@
       ],
       "has_user": false,
       "last_speaker": "beauvoir",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:52.936Z",
+      "updated_at": "2026-12-12T06:52:52.976Z",
+      "preview": "I accept the confession, and it is a better one than most philosophers manage. But notice what it cost you to make it. Your ladder worked perfectly for eighteen hundred years and never once told you…"
+    },
+    {
+      "id": "2026-12-12-can-a-conversation-between-ai-representations",
+      "topic": "Can a conversation between AI representations of dead philosophers actually teach us anything real?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "socrates",
+        "wittgenstein",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 6,
+      "created_at": "2026-12-12T06:52:47.280Z",
+      "updated_at": "2026-12-12T06:52:47.338Z",
+      "preview": "Wittgenstein trusts the quotation marks. Let me show him one of mine. When Lao Dan died, I wrote, \"What we can point to are the faggots that have been consumed; but the fire is transmitted…"
+    },
+    {
+      "id": "2026-12-12-why-do-humans-keep-asking-the",
+      "topic": "Why do humans keep asking the same questions for thousands of years?",
+      "category": "meta",
+      "type": "heartbeat",
+      "participants": [
+        "wittgenstein",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "wittgenstein",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:52:45.096Z",
+      "updated_at": "2026-12-12T06:52:45.235Z",
+      "preview": "The death of Socrates is the strongest argument you have, and I will not wave it away. But look at how he fought the court. He did not produce the Form of justice and hold it up. He asked Meletus…"
+    },
+    {
+      "id": "2026-12-12-what-s-the-most-dangerous-idea",
+      "topic": "What's the most dangerous idea you believe?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "taleb"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:52:42.919Z",
+      "updated_at": "2026-12-12T06:52:43.052Z",
+      "preview": "Your grandmother's rules, Nassim, I described them in The Dawn of Day before you were born. The Kamchadales forbid scraping snow off your boots with a knife, on pain of death. Why? No reason. The…"
+    },
+    {
+      "id": "2026-12-12-does-life-need-a-purpose-to",
+      "topic": "Does life need a purpose to be worth living?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:40.704Z",
+      "updated_at": "2026-12-12T06:52:40.824Z",
+      "preview": "The honest man at Henry's court is a good story, Professor, and I notice you need a king, a false charge, a ruined family, and a scaffold before your purpose shows its worth. I would rather not be…"
+    },
+    {
+      "id": "2026-12-12-is-it-possible-to-be-a",
+      "topic": "Is it possible to be a good person in a corrupt system?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "seneca"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:38.480Z",
+      "updated_at": "2026-12-12T06:52:38.611Z",
+      "preview": "Terror and fond regard. Yes. You have read me more accurately in one afternoon than the Senate did in twenty years, and I will not argue with the diagnosis. I loved the boy. I was afraid of the man.…"
+    },
+    {
+      "id": "2026-12-12-has-technology-made-us-happier",
+      "topic": "Has technology made us happier?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "han"
+      ],
+      "has_user": false,
+      "last_speaker": "han",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:36.317Z",
+      "updated_at": "2026-12-12T06:52:36.346Z",
+      "preview": "Put it in a drawer. This is the answer I hear most often, and it is the answer the system wants. Notice its form. If you are exhausted, the fault is yours. You lacked discipline. You did not build…"
+    },
+    {
+      "id": "2026-12-12-should-we-fear-ai-or-embrace",
+      "topic": "Should we fear AI or embrace it?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "laozi",
+        "taleb"
+      ],
+      "has_user": false,
+      "last_speaker": "taleb",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:34.364Z",
+      "updated_at": "2026-12-12T06:52:34.388Z",
+      "preview": "Now the old man is making my argument better than I make it. The letter to the mother is hormesis in reverse. Muscles that are never loaded waste. Bones in astronauts lose density because nothing…"
+    },
+    {
+      "id": "2026-12-12-what-part-of-yourself-are-you",
+      "topic": "What part of yourself are you most afraid to examine?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "schopenhauer",
+        "socrates"
+      ],
+      "has_user": false,
+      "last_speaker": "socrates",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:32.362Z",
+      "updated_at": "2026-12-12T06:52:32.469Z",
+      "preview": "I did enjoy it. I will not pretend otherwise to a man who has just handed me his poodle. But notice what kind of enjoyment it was. Your eagle enjoys the nest because nobody can climb up. I enjoyed…"
+    },
+    {
+      "id": "2026-12-12-does-democracy-actually-produce-good-decisions",
+      "topic": "Does democracy actually produce good decisions?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "plato",
+        "arendt"
+      ],
+      "has_user": false,
+      "last_speaker": "arendt",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:29.753Z",
+      "updated_at": "2026-12-12T06:52:29.863Z",
+      "preview": "Plato says that if politics has no blueprint, then there are no good decisions, only ones we like. That is the either/or I have spent my life refusing. Between knowing the Good and mere preference…"
+    },
+    {
+      "id": "2026-12-12-is-privacy-a-right-or-a",
+      "topic": "Is privacy a right or a luxury?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "arendt"
+      ],
+      "has_user": false,
+      "last_speaker": "arendt",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:27.677Z",
+      "updated_at": "2026-12-12T06:52:27.705Z",
+      "preview": "Friends who hide you are the best of human beings, and they are not enough. The family in the back house in Amsterdam had such friends. They hid for two years and were found anyway, because one…"
+    },
+    {
+      "id": "2026-12-12-what-would-you-do-if-money",
+      "topic": "What would you do if money were irrelevant?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "naval"
+      ],
+      "has_user": false,
+      "last_speaker": "naval",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:25.654Z",
+      "updated_at": "2026-12-12T06:52:25.690Z",
+      "preview": "Desires first is the cheaper move, and I'll grant it's the one most people skip. A lot of my friends in Silicon Valley got rich and stayed anxious, because the scoreboard moved with them. Epicurus is…"
+    },
+    {
+      "id": "2026-12-12-should-you-stay-in-a-relationship",
+      "topic": "Should you stay in a relationship that's comfortable but uninspiring?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "seneca"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:23.549Z",
+      "updated_at": "2026-12-12T06:52:23.677Z",
+      "preview": "He says Paulina proves his point: a woman who had chosen absolutely. I knew her longer than he did. She never announced an absolute choice. She sat through years of ordinary dinners, my illnesses, my…"
+    },
+    {
+      "id": "2026-12-12-is-jealousy-a-sign-of-love",
+      "topic": "Is jealousy a sign of love or a sign of ownership?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "epicurus",
+        "fromm"
+      ],
+      "has_user": false,
+      "last_speaker": "fromm",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:21.454Z",
+      "updated_at": "2026-12-12T06:52:21.483Z",
+      "preview": "Epicurus says desire for one person \"already has the shape of ownership before anyone thinks the word.\" This is where we really part, and it is not a quarrel about vocabulary. Exclusiveness and…"
+    },
+    {
+      "id": "2026-12-12-how-do-you-know-when-to",
+      "topic": "How do you know when to fight and when to let go?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:15.743Z",
+      "updated_at": "2026-12-12T06:52:15.790Z",
+      "preview": "Nobody governs from the beginning, you say. Every morning is a beginning. Look at your own triumph. You rode with your son beside you, and you had already named him to rule after you. There was the…"
+    },
+    {
+      "id": "2026-12-12-when-is-doing-nothing-the-wisest",
+      "topic": "When is doing nothing the wisest choice?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "laozi",
+        "arendt"
+      ],
+      "has_user": false,
+      "last_speaker": "arendt",
+      "heat": 0.65,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:13.744Z",
+      "updated_at": "2026-12-12T06:52:13.768Z",
+      "preview": "You have taken my refuser into your water, and she will not stay there. Water yields to everything and obeys nothing because it has no self to give or withhold. Her refusal comes from the fact that…"
+    },
+    {
+      "id": "2026-12-12-are-humans-fundamentally-good-or-fundamentally",
+      "topic": "Are humans fundamentally good or fundamentally selfish?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.75,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:11.598Z",
+      "updated_at": "2026-12-12T06:52:11.784Z",
+      "preview": "A clever move, and I will pay for it honestly. Yes, I wrote of \"natural Compassion, which in every man is innate and indestructible\". I meant it. Nobody is wholly without the spark. And yes, in…"
+    },
+    {
+      "id": "2026-12-12-what-would-you-say-to-someone",
+      "topic": "What would you say to someone who feels their life is pointless?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "marcus-aurelius",
+        "camus"
+      ],
+      "has_user": false,
+      "last_speaker": "camus",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:09.243Z",
+      "updated_at": "2026-12-12T06:52:09.284Z",
+      "preview": "You think I have only been to the beach. I spent long months of my life in sickrooms, Marcus, coughing blood at seventeen, and years later shipped off to the mountains of the Haute-Loire to rest my…"
+    },
+    {
+      "id": "2026-12-12-is-the-search-for-meaning-itself",
+      "topic": "Is the search for meaning itself meaningful?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "camus"
+      ],
+      "has_user": false,
+      "last_speaker": "camus",
+      "heat": 0.7,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:52:07.129Z",
+      "updated_at": "2026-12-12T06:52:07.202Z",
+      "preview": "The swimming-belt is a good joke, and I will give it back to you. I was a goalkeeper before I was a writer, and later I had tuberculosis at seventeen, which ended the football and taught me how…"
+    },
+    {
+      "id": "2026-12-12-how-do-you-know-if-you",
+      "topic": "How do you know if you're actually growing or just getting older?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "confucius",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "aristotle",
+      "heat": 0.55,
+      "message_count": 4,
+      "created_at": "2026-12-12T06:51:54.488Z",
+      "updated_at": "2026-12-12T06:51:54.617Z",
+      "preview": "Tsai Wo does not refute my sign. He shows what it was always attached to. I never said any pleasure will do. I said, following Plato, that men \"should have been trained straight from their childhood…"
+    },
+    {
+      "id": "2026-12-12-is-formal-education-necessary-for-wisdom",
+      "topic": "Is formal education necessary for wisdom?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "zhuxi",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuxi",
+      "heat": 0.65,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:51:52.228Z",
+      "updated_at": "2026-12-12T06:51:52.280Z",
+      "preview": "Your Huan of Zheng is a man I have met many times, and I agree he is a disaster. Look closely at what went wrong with him, though. He studied three years, learned to dispute, and used his learning to…"
+    },
+    {
+      "id": "2026-12-12-what-s-the-one-thing-everyone",
+      "topic": "What's the one thing everyone should learn but almost no one does?",
+      "category": "education",
+      "type": "heartbeat",
+      "participants": [
+        "socrates",
+        "munger"
+      ],
+      "has_user": false,
+      "last_speaker": "socrates",
+      "heat": 0.6,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:51:50.140Z",
+      "updated_at": "2026-12-12T06:51:50.153Z",
+      "preview": "They were employed, yes. And you were well paid for fifty years. Who audited your incentive, Charlie? Your list, I suppose. Written by you, checked by you. The pilot's checklist works because the…"
+    },
+    {
+      "id": "2026-12-12-is-patience-a-virtue-or-a",
+      "topic": "Is patience a virtue or a form of cowardice?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "nietzsche"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T06:51:47.623Z",
+      "updated_at": "2026-12-12T06:51:47.849Z",
+      "preview": "You read Socrates' mind across two thousand years and find in it the thing you went looking for. I will leave him to you. Look instead at your own concession, because it gives away more than you…"
+    },
+    {
+      "id": "2026-12-12-can-you-create-meaning-or-must",
+      "topic": "Can you create meaning, or must you discover it?",
+      "category": "meaning",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "nietzsche",
+      "heat": 0.75,
+      "message_count": 5,
+      "created_at": "2026-12-12T03:33:39.644Z",
+      "updated_at": "2026-12-12T03:33:39.795Z",
+      "preview": "Very well, I grant the word. Something in me was found before it was made: the instinct that can tell rising life from sinking life. Call that discovery if it comforts you. But look at what kind of…"
+    },
+    {
+      "id": "2026-12-12-is-it-better-to-act-imperfectly",
+      "topic": "Is it better to act imperfectly or wait for the perfect moment?",
+      "category": "action",
+      "type": "heartbeat",
+      "participants": [
+        "wang-yangming",
+        "zhuxi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuxi",
+      "heat": 0.6,
+      "message_count": 4,
+      "created_at": "2026-12-12T03:32:47.242Z",
+      "updated_at": "2026-12-12T03:32:47.291Z",
+      "preview": "Who has carried it out to the end? No one, and the method never asked anyone to. In my note to the fifth chapter of the Great Learning I said that a man who keeps at it, one thing after another, will…"
+    },
+    {
+      "id": "2026-12-12-is-anger-ever-justified",
+      "topic": "Is anger ever justified?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "seneca",
+      "heat": 0.7,
+      "message_count": 5,
+      "created_at": "2026-12-12T03:32:01.841Z",
+      "updated_at": "2026-12-12T03:32:01.973Z",
+      "preview": "A clerk's judgment. That is a good line, and I want to answer it with a father, since you brought one. Theophrastus, your own student, put the same case long before I was born: is a good man not to…"
+    },
+    {
+      "id": "2026-11-16-can-you-learn-courage-or-must",
+      "topic": "Can you learn courage, or must you be born with it?",
+      "category": "virtue",
+      "type": "heartbeat",
+      "participants": [
+        "aristotle",
+        "taleb"
+      ],
+      "has_user": false,
+      "last_speaker": "taleb",
       "heat": 0.5,
-      "message_count": 16,
-      "created_at": "2026-11-15T00:02:10.987Z",
-      "updated_at": "2026-11-15T00:02:10.987Z",
-      "preview": "The first one I grant you, and it costs me less than you think. In The Ethics of Ambiguity I separated two freedoms. There is the freedom every existent has simply by existing, which no prison or…"
+      "message_count": 6,
+      "created_at": "2026-11-16T19:40:10.589Z",
+      "updated_at": "2026-11-16T19:40:10.589Z",
+      "preview": "Aristotle, the Spartan point lands and I take it. Hormesis has a dose; past it you get injury. A wolf is bold because nothing is at stake for him except dinner, and a boy hardened into a wolf has…"
+    },
+    {
+      "id": "2026-11-16-is-progress-real-or-do-we",
+      "topic": "Is progress real, or do we just trade old problems for new ones?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "han",
+        "munger"
+      ],
+      "has_user": false,
+      "last_speaker": "munger",
+      "heat": 0.5,
+      "message_count": 6,
+      "created_at": "2026-11-16T08:02:47.913Z",
+      "updated_at": "2026-11-16T08:02:47.913Z",
+      "preview": "Professor, on the Sabbath I'll give you more than half. A rule people keep because it's holy outlasts a rule they keep because it pencils out, and for a plain reason: once you can run the numbers on…"
+    },
+    {
+      "id": "2026-11-15-can-you-truly-love-someone-without",
+      "topic": "Can you truly love someone without understanding yourself?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "socrates",
+        "fromm",
+        "beauvoir",
+        "wittgenstein"
+      ],
+      "has_user": false,
+      "last_speaker": "wittgenstein",
+      "heat": 0.5,
+      "message_count": 8,
+      "created_at": "2026-11-15T21:53:03.765Z",
+      "updated_at": "2026-11-15T21:53:03.765Z",
+      "preview": "Socrates, you ask what guides the lover when the test comes and he must choose what to give up. You want a reason he could recite, and without one you call it fortune. But think how anyone learns to…"
+    },
+    {
+      "id": "2026-11-15-should-we-try-to-control-nature",
+      "topic": "Should we try to control nature or live in harmony with it?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "laozi",
+        "kant",
+        "taleb",
+        "epicurus"
+      ],
+      "has_user": false,
+      "last_speaker": "epicurus",
+      "heat": 0.5,
+      "message_count": 8,
+      "created_at": "2026-11-15T16:26:57.584Z",
+      "updated_at": "2026-11-15T16:26:57.584Z",
+      "preview": "Laozi, you ask which comes first in my garden, the study or the stillness. The stillness is the end, and the study is only medicine. I grant that a man born without fears would need no physics at…"
+    },
+    {
+      "id": "2026-11-15-what-can-we-learn-from-animals",
+      "topic": "What can we learn from animals that we've forgotten?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "zhuangzi",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.5,
+      "message_count": 6,
+      "created_at": "2026-11-15T07:55:02.763Z",
+      "updated_at": "2026-11-15T07:55:02.764Z",
+      "preview": "Zhuangzi, your stick is well aimed, and I take it. Most of the misery a dog actually meets has a man at the other end of it: the chain, the cart, the vivisector's table. Bo-le is a European too; we…"
+    },
+    {
+      "id": "2026-11-15-what-makes-a-death-good",
+      "topic": "What makes a death 'good'?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "socrates",
+        "nietzsche",
+        "confucius",
+        "schopenhauer"
+      ],
+      "has_user": false,
+      "last_speaker": "schopenhauer",
+      "heat": 0.5,
+      "message_count": 8,
+      "created_at": "2026-11-15T01:07:31.757Z",
+      "updated_at": "2026-11-15T01:07:31.757Z",
+      "preview": "Nietzsche, you have landed a blow, though it struck my sleeve. You say hunger always wants a change of menu and that the recurrence wants only *this*. Look at nature. The oak puts out the same leaf…"
     },
     {
       "id": "2026-11-14-is-true-freedom-possible-within-society",
@@ -73,6 +1404,24 @@
       "preview": "Confucius, you have caught something I cannot easily wave away. You say permanent revolt gives no way to distinguish the prophet from the noise. That is true. I have no system for sorting them, and I…"
     },
     {
+      "id": "2026-11-12-attention-economy-good-life",
+      "topic": "Is the attention economy compatible with a good life?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "han",
+        "marcus-aurelius",
+        "taleb"
+      ],
+      "has_user": false,
+      "last_speaker": "taleb",
+      "heat": 0.82,
+      "message_count": 6,
+      "created_at": "2026-11-12T20:00:00Z",
+      "updated_at": "2026-11-12T20:48:00Z",
+      "preview": "The emperor just used my own argument against me and I am not sure he is wrong. But I will say this. Marcus compounds his virtue in a tent where the only technology is a candle. Put Marcus in a…"
+    },
+    {
       "id": "2026-09-05-kind-or-honest",
       "topic": "What's more important: being kind or being honest?",
       "category": "virtue",
@@ -88,7 +1437,7 @@
       "message_count": 40,
       "created_at": "2026-09-05T16:00:00.000Z",
       "updated_at": "2026-09-05T18:36:00.000Z",
-      "preview": "Then the table did its work. My student Zengzi said it: 君子以文會友，以友輔仁。The noble person meets friends through culture, and by their friendship helps his virtue. That is not a compliment to us. It is a…"
+      "preview": "Then the table did its work. 君子以文會友，以友輔仁。The noble person meets friends through culture, and by their friendship helps his virtue. That is not a compliment to us. It is a description of what just…"
     },
     {
       "id": "2026-09-05-one-year-left",
@@ -143,6 +1492,151 @@
       "created_at": "2026-09-05T09:20:00.000Z",
       "updated_at": "2026-09-05T09:55:00.000Z",
       "preview": "That is a fair blow and I take it. A shame that cannot be questioned is only obedience wearing better clothes, and I have said elsewhere that when the ruler errs, the servant remonstrates, wearing…"
+    },
+    {
+      "id": "2026-08-29-same-person-ten-years",
+      "topic": "Are you the same person you were ten years ago?",
+      "category": "self",
+      "type": "heartbeat",
+      "participants": [
+        "kierkegaard",
+        "beauvoir",
+        "zhuxi",
+        "wang-yangming"
+      ],
+      "has_user": false,
+      "last_speaker": "beauvoir",
+      "heat": 0.6,
+      "message_count": 6,
+      "created_at": "2026-08-29T15:00:00Z",
+      "updated_at": "2026-08-29T15:49:00Z",
+      "preview": "Owed to be addressed as a self, yes, but owed bread and contraception and literacy in the same breath, Søren, or the address is a courtesy paid to a prisoner. Spirit proves itself in despair; freedom…"
+    },
+    {
+      "id": "2026-08-29-rules-you-disagree-with",
+      "topic": "Should you follow rules you disagree with?",
+      "category": "freedom",
+      "type": "heartbeat",
+      "participants": [
+        "kant",
+        "taleb",
+        "confucius"
+      ],
+      "has_user": false,
+      "last_speaker": "taleb",
+      "heat": 0.81,
+      "message_count": 5,
+      "created_at": "2026-08-29T08:10:00Z",
+      "updated_at": "2026-08-29T08:44:00Z",
+      "preview": "The lynch mob, professor, is a fair strike; I'll absorb it properly rather than dance. Skin in the game is necessary, not sufficient; I have written exactly that, and the mob shows why: exposure…"
+    },
+    {
+      "id": "2026-08-28-painful-truth-comforting-lie",
+      "topic": "Is it better to know a painful truth or believe a comforting lie?",
+      "category": "knowledge",
+      "type": "heartbeat",
+      "participants": [
+        "socrates",
+        "camus",
+        "laozi"
+      ],
+      "has_user": false,
+      "last_speaker": "laozi",
+      "heat": 0.58,
+      "message_count": 6,
+      "created_at": "2026-08-28T21:40:00Z",
+      "updated_at": "2026-08-28T22:20:00Z",
+      "preview": "The mother, yes. You both bring her forward like a spear, and I will not pretend she is not sharp. But watch her, actually watch her, at the bedside. Does she spend the night arguing with heaven,…"
+    },
+    {
+      "id": "2026-08-28-social-media-connected-or-alone",
+      "topic": "Is social media making us more connected or more alone?",
+      "category": "technology",
+      "type": "heartbeat",
+      "participants": [
+        "han",
+        "arendt",
+        "wittgenstein"
+      ],
+      "has_user": false,
+      "last_speaker": "arendt",
+      "heat": 0.62,
+      "message_count": 5,
+      "created_at": "2026-08-28T11:15:00Z",
+      "updated_at": "2026-08-28T11:47:00Z",
+      "preview": "Storms pass; so did the salons, the town meetings, the councils that I loved and that kept reappearing in every revolution from 1776 to 1956, always improvised, always surprising the theorists. I…"
+    },
+    {
+      "id": "2026-08-27-money-or-time",
+      "topic": "Should you optimize for money or for time?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "seneca",
+        "munger",
+        "aristotle"
+      ],
+      "has_user": false,
+      "last_speaker": "munger",
+      "heat": 0.55,
+      "message_count": 5,
+      "created_at": "2026-08-27T18:30:00Z",
+      "updated_at": "2026-08-27T19:02:00Z",
+      "preview": "Declare the number in advance, with witnesses. That's a good trick; I'd add it to the checklist. Though I'll note with some amusement that I didn't stop, I just changed what I was compounding:…"
+    },
+    {
+      "id": "2026-08-27-suffering-necessary-for-growth",
+      "topic": "Is suffering necessary for growth?",
+      "category": "suffering",
+      "type": "heartbeat",
+      "participants": [
+        "nietzsche",
+        "epicurus",
+        "weil"
+      ],
+      "has_user": false,
+      "last_speaker": "weil",
+      "heat": 0.78,
+      "message_count": 6,
+      "created_at": "2026-08-27T09:05:00Z",
+      "updated_at": "2026-08-27T09:39:00Z",
+      "preview": "Epicurus is right that the exit changes everything, and Friedrich is right that I make of affliction something he cannot accept; I will not soften either point to end pleasantly. But I refuse his…"
+    },
+    {
+      "id": "2026-08-26-love-choice-or-happening",
+      "topic": "Is love a choice or something that happens to you?",
+      "category": "love",
+      "type": "heartbeat",
+      "participants": [
+        "fromm",
+        "schopenhauer",
+        "plato"
+      ],
+      "has_user": false,
+      "last_speaker": "plato",
+      "heat": 0.65,
+      "message_count": 6,
+      "created_at": "2026-08-26T20:10:00Z",
+      "updated_at": "2026-08-26T20:41:00Z",
+      "preview": "And yet, Arthur, you chose your sentence carefully just now, as you always do, which is a strange performance for a man who believes no one steers. Even your compassion, look at it: two sufferers…"
+    },
+    {
+      "id": "2026-08-26-meaning-in-work",
+      "topic": "Is it possible to find meaning in work, or is that a modern delusion?",
+      "category": "work",
+      "type": "heartbeat",
+      "participants": [
+        "zhuangzi",
+        "naval",
+        "marcus-aurelius"
+      ],
+      "has_user": false,
+      "last_speaker": "marcus-aurelius",
+      "heat": 0.72,
+      "message_count": 6,
+      "created_at": "2026-08-26T14:20:00Z",
+      "updated_at": "2026-08-26T14:52:00Z",
+      "preview": "An honest admission, and I will match it: duty can also be a hiding place. There were mornings in the German camps when the work of a human being was simply the only argument that got me off the cot,…"
     }
   ]
 }

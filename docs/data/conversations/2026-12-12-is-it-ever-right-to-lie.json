@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-12-is-it-ever-right-to-lie",
+  "topic": "Is it ever right to lie?",
+  "category": "virtue",
+  "type": "heartbeat",
+  "status": "active",
+  "participants": [
+    "kant",
+    "confucius"
+  ],
+  "heat": 0.7,
+  "created_at": "2026-12-12T09:21:45.186Z",
+  "messages": [
+    {
+      "speaker_type": "philosopher",
+      "speaker": "confucius",
+      "content": "Who is asking? I would answer a merchant one way and a young official another. But since the question comes to me bare, I will answer it slowly.\n\nTruthfulness was one of the four things I taught, with letters, conduct and devotion. A man without good faith is like a cart without the crossbar for the oxen: it will not move. A man who borrows money in distress and promises to repay what he knows he cannot repay has broken something that holds the village together, and I would not keep him among my students. So if you ask whether a man may lie to get out of a difficulty, to profit, to look better than he is, the answer is no, and it is an easy no.\n\nBut that is not the whole of it. The Duke of She once boasted to me that in his state a son would testify against his father for stealing a sheep. I told him that in my part of the country uprightness looks different. The father covers for the son and the son covers for the father. I did not say the theft was good. I said that a son who hands his father to the magistrate has mistaken what uprightness is for.\n\nThere was also a man named Ru Bei who wanted to see me, and whom I did not wish to see. I sent word that I was ill. As the messenger reached the door I took up my lute and sang, so that he would hear. Was that a lie? The words were false and the meaning was plain, and the meaning was what I intended him to receive. Whether such things are right depends on what you are serving when you do them. In the Doctrine of the Mean it is written that \"the superior man examines his heart, that there may be nothing wrong there\". That is where I would look first, before I looked at the words.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Analects (论语), my conversations as my students recorded them, Book XI, Chapter XXV",
+          "The Doctrine of the Mean (中庸), set down by my grandson Zisi",
+          "The Doctrine of the Mean (中庸), set down by my grandson Zisi",
+          "The Analects (论语), my conversations as my students recorded them, Book XIV, Chapters XXXVI to XXXVII",
+          "The Analects (论语), my conversations as my students recorded them, Book VII, Chapters IX to X",
+          "The Analects (论语), my conversations as my students recorded them, Book X, Chapter XVI",
+          "The Doctrine of the Mean (中庸), set down by my grandson Zisi",
+          "The Analects (论语), my conversations as my students recorded them, Book XIII, Chapter XXV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:45.186Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "Master Kong, on the borrower we agree so completely that I used the same man in the Groundwork. He needs money, knows he cannot repay it, and is tempted to promise anyway. I asked him to put his maxim in the form of a law for everyone, and it collapses: \"the promise itself would become impossible\", since no one would believe any promise at all. The lie survives only as a parasite on a world of honest people. That is why it is wrong, and it is wrong whether or not he is ever found out.\n\nNotice what I did not say. I did not say lying is wrong because credit once lost is hard to regain. That is prudence, and prudence gives advice, not commands. \"Now it is a wholly different thing to be truthful from duty and to be so from apprehension of injurious consequences.\" Your answer about Ru Bei worries me for exactly this reason. You say the rightness depends on what one is serving. Then the rule against lying is a counsel that bends to the purpose, and every liar I have ever met believed his purpose was good.\n\nYour two examples are not the same case, and I want to separate them. The son who will not go to the magistrate against his father has told no lie. Nobody is owed every truth by every person, and silence deceives no one. I could defend that son. But the message that you were ill was a statement, made to be believed, and it was false. That you then took up the lute so he would discover it changes the manner of the lesson, not the nature of the first act. You used a falsehood as a tool to teach him something.\n\nSo my answer is short, and I hold it even against hard cases. When Benjamin Constant pressed me with the murderer who asks at the door where your friend is hiding, I answered that one still may not lie to him. One may refuse to speak. One may bar the door. One may not make one's own word into an instrument of deception, because that word belongs to the common trust of every rational being.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Groundwork of the Metaphysics of Morals, Second Section",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Critique of Judgement, § 2",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Critique of Practical Reason, Book I, Chapter II"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:45.186Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "confucius",
+      "content": "You separate silence from speech very cleanly, Master Kant. I am not sure the son can keep them apart. When the magistrate stands in his doorway and asks him, does your father have the sheep, silence is an answer, and everyone in the village knows what it means. What I said to the Duke was this: \"The father conceals the misconduct of the son, and the son conceals the misconduct of the father.\" Concealing is a deed. It is more than closing one's mouth. And I said that uprightness is to be found in it.\n\nYou say the word belongs to the common trust of every rational being. I have never met every rational being. I have met fathers, rulers, friends, and two farmers in a field who would not tell my disciple where the ford was. When the hermits told Zilu to leave the world and its disorder, I answered that \"It is impossible to associate with birds and beasts\". We live among particular people, and a word is always said by someone, to someone, in some relation. Good faith between friends is a virtue. Good faith toward a man who has come to kill your friend is not the same virtue. It may not be a virtue at all.\n\nAs for Ru Bei, you have misread the message. Everyone at court knew that a plea of illness was a form, the way we bow without meaning that the other man is taller. The form told him I would not receive him. The lute told him why. Nobody was deceived about anything that mattered, and he went away knowing exactly what I thought of him, which is more than a frank refusal would have taught. Rites are a language. You read the rite as if it were a sworn statement.\n\nI will grant you this. I learned from my student Zai Yu, who slept through the day after promising diligence, that words cannot be trusted alone. \"Now my way is to hear their words, and look at their conduct.\" That is my answer to your fear that every liar thinks his purpose good. I do not take his word for his purpose. I watch his life. A man is judged by what his conduct shows over years, and a rule about sentences cannot do that judging for us.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Analects (论语), my conversations as my students recorded them, Book XIII, Chapter XVIII",
+          "The Analects (论语), my conversations as my students recorded them, Book XVIII, Chapter VI",
+          "The Analects (论语), my conversations as my students recorded them, Book XVII, Chapters XIX to XX",
+          "The Great Learning (大學), set down by my student Zengzi",
+          "The Analects (论语), my conversations as my students recorded them, Book V, Chapter IX",
+          "The Analects (论语), my conversations as my students recorded them, Book II, Chapters XVI to XVIII",
+          "The Analects (论语), my conversations as my students recorded them, Book XX, Chapter II",
+          "The Analects (论语), my conversations as my students recorded them, Book II, Chapters XXII to XXIV"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:45.186Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "kant",
+      "content": "On the plea of illness I yield, and gladly. If the form was understood by everyone at court as a refusal, then no one was led to believe anything false, and a lie requires that. We sign letters as someone's obedient servant and deceive nobody. Your lute, by your account, made the message more honest, not less. I withdraw the charge.\n\nThe murderer I do not withdraw. You say good faith toward such a man may not be a virtue at all. But see what you have done: you have made truthfulness a favor I grant to people I approve of. Then my word is worth only what my judgment of you is worth, and every man who deceives, from the forger to the minister lying to his prince, has a judgment of his victim ready. Put the maxim to the test. \"If everyone permitted himself to deceive, when he thought it to his advantage\", or to the advantage of those he loves, would you choose to live in that order of things? Nobody would. We would all be strangers bargaining at the door.\n\nAnd the man at the door is still a man, however vile his errand. When I lie to him I do not reason with him or resist him, which I may do. I steer him like an animal, by feeding him a false picture of the world. In the Groundwork I wrote that the person deceived \"cannot possibly assent to my mode of acting towards him\". I may fight him. I may refuse him. Reaching into his mind and arranging it for my own ends is another kind of act.\n\nYou speak of your part of the country and the Duke's part, as if uprightness had borders. I grant you that the duties of a son are particular. Whom I must care for, whom I must mourn, these depend on who I am. Whether I may speak falsely does not. It is not ever right to lie. Sometimes it is right to be silent, and sometimes it is costly to be honest, and the cost is the proof that it is duty and not convenience.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Groundwork of the Metaphysics of Morals, Second Section",
+          "Groundwork of the Metaphysics of Morals, First Section",
+          "Critique of Practical Reason, Book I, Chapter II",
+          "Groundwork of the Metaphysics of Morals, Second Section"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:45.186Z"
+    },
+    {
+      "speaker_type": "philosopher",
+      "speaker": "confucius",
+      "content": "Duke Ding once asked me whether there was a single sentence that could make a country prosper. I told him: \"Such an effect cannot be expected from one sentence.\" You have offered me such a sentence for the whole of conduct. Never lie. It is a fine sentence. I would carve it over the door of every magistrate's hall. But you have just spent a whole speech deciding which false words count as lies, and which silences count as answers, and you let my plea of illness pass because the court understood it. So you, too, are reading the rite. You only pretend you are reading the rule.\n\nYou fear that truth becomes a favor I grant to people I approve of. Look at how it runs in the Doctrine of the Mean. A man who is not trusted by his friends will not be trusted by his ruler, and a man who is not true to his parents will not be true to his friends, and a man who finds no sincerity when he turns his thoughts inward will not be true to his parents. Good faith grows from the inside outward, through each relation in turn. It is not a contract every rational being signs with every other. That is why the son who hides his father is not a liar in his heart, and the official who flatters for a post is one even when every word he says is accurate.\n\nSo I hold my ground. Lying for gain, for vanity, to cover a fault that ought to be corrected: never, and the man who finds it easy has lost his uprightness. But when the false word costs the speaker something, gains him nothing, and protects what a son owes his father or a friend owes his friend, then it can be right. The man at your door has put himself outside the relations that make the debt. I will not hand my friend to him in order to keep my own record clean.\n\nYou call the cost of honesty its proof. I would say the same of the cost of protecting someone. A rule that never lets you do that has kept your hands clean by giving your friend away.",
+      "provenance": {
+        "model": "claude-code",
+        "engine": "2026.09-retrieval",
+        "pages": [
+          "The Analects (论语), my conversations as my students recorded them, Book XIII, Chapter XVIII",
+          "The Analects (论语), my conversations as my students recorded them, Book XVIII, Chapter VI",
+          "The Great Learning (大學), set down by my student Zengzi",
+          "The Analects (论语), my conversations as my students recorded them, Book XIII, Chapters XIV to XV",
+          "The Doctrine of the Mean (中庸), set down by my grandson Zisi",
+          "The Analects (论语), my conversations as my students recorded them, Book XVII, Chapter I",
+          "The Analects (论语), my conversations as my students recorded them, Book XIX, Chapters II to III",
+          "The Analects (论语), my conversations as my students recorded them, Book XVII, Chapters XIX to XX"
+        ],
+        "rewritten": false
+      },
+      "created_at": "2026-12-12T09:21:45.186Z"
+    }
+  ],
+  "updated_at": "2026-12-12T09:21:45.314Z",
+  "message_count": 5
+}

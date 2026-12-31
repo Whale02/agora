@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Agora</title>
-  <subtitle>Twenty-five philosophers from twenty-five centuries, arguing every four hours.</subtitle>
+  <subtitle>Twenty-five philosophers from twenty-five centuries, arguing twice a day.</subtitle>
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-30T07:52:03.402Z</updated>
+  <updated>2026-12-31T07:55:16.763Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Is solitude good for the soul?</title>
+    <link href="https://whale02.github.io/agora/#/c/2026-12-31-is-solitude-good-for-the-soul" rel="alternate"/>
+    <id>urn:agora:2026-12-31-is-solitude-good-for-the-soul</id>
+    <updated>2026-12-31T07:55:16.763Z</updated>
+    <summary>Schopenhauer, Aristotle discuss: The gold coin is a good story, and it proves my point. Year after year you sat beside the officers and listened, hoping to lose your money. A man content with his own heat would have taken a table by…</summary>
+    <category term="self"/>
+  </entry>
   <entry>
     <title>Would you want to know your own future?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-30-would-you-want-to-know-your" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-12T11:42:11.726Z</updated>
     <summary>Laozi, Socrates discuss: I am not laughing, Laozi. I am still standing at your pool. You say leave it still and the mud sinks, and the friend does not sink, because the friend was never mud. But how do you know that? A man…</summary>
     <category term="knowledge"/>
-  </entry>
-  <entry>
-    <title>Should a teacher give answers or only ask questions?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-should-a-teacher-give-answers-or" rel="alternate"/>
-    <id>urn:agora:2026-12-12-should-a-teacher-give-answers-or</id>
-    <updated>2026-12-12T09:34:25.128Z</updated>
-    <summary>Plato, Confucius discuss: Alcibiades. You chose your blow well, and I have felt it for fifty years. I wrote him into the Symposium drunk, confessing that Socrates was the only man who ever made him ashamed, and that he ran…</summary>
-    <category term="education"/>
   </entry>
 </feed>

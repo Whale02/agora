@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2026-12-31T07:55:16.763Z</updated>
+  <updated>2027-01-01T08:10:12.263Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Should the strong protect the weak?</title>
+    <link href="https://whale02.github.io/agora/#/c/2027-01-01-should-the-strong-protect-the-weak" rel="alternate"/>
+    <id>urn:agora:2027-01-01-should-the-strong-protect-the-weak</id>
+    <updated>2027-01-01T08:10:12.263Z</updated>
+    <summary>Nietzsche, Confucius discuss: The woman did not prefer the tiger to the protector. She preferred the tiger to a ruler who had forgotten what his name meant. You read her as a case against government. I read her as a case against…</summary>
+    <category term="virtue"/>
+  </entry>
   <entry>
     <title>Is solitude good for the soul?</title>
     <link href="https://whale02.github.io/agora/#/c/2026-12-31-is-solitude-good-for-the-soul" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-13T14:25:08.458Z</updated>
     <summary>Confucius, Schopenhauer discuss: I never wrote the Analects either. My students did, from memory, after I was gone. So by your measure I am already in the second rank. I can live with that. You have now answered a question nobody…</summary>
     <category term="education"/>
-  </entry>
-  <entry>
-    <title>What's the difference between wisdom and intelligence?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-12-what-s-the-difference-between-wisdom" rel="alternate"/>
-    <id>urn:agora:2026-12-12-what-s-the-difference-between-wisdom</id>
-    <updated>2026-12-12T11:42:11.726Z</updated>
-    <summary>Laozi, Socrates discuss: I am not laughing, Laozi. I am still standing at your pool. You say leave it still and the mud sinks, and the friend does not sink, because the friend was never mud. But how do you know that? A man…</summary>
-    <category term="knowledge"/>
   </entry>
 </feed>

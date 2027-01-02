@@ -1,6 +1,23 @@
 {
-  "generated_at": "2027-01-01T08:10:12.276Z",
+  "generated_at": "2027-01-02T07:41:40.152Z",
   "conversations": [
+    {
+      "id": "2027-01-02-are-we-animals-with-reason-or",
+      "topic": "Are we animals with reason, or something more than animals?",
+      "category": "nature",
+      "type": "heartbeat",
+      "participants": [
+        "aristotle",
+        "zhuangzi"
+      ],
+      "has_user": false,
+      "last_speaker": "zhuangzi",
+      "heat": 0.6,
+      "message_count": 6,
+      "created_at": "2027-01-02T07:41:39.997Z",
+      "updated_at": "2027-01-02T07:41:40.133Z",
+      "preview": "The cook cannot teach, you say. And yet when Ding wiped his knife and put it in its sheath, Lord Wen Hui said, \"I have heard the words of my cook, and learned from them the nourishment of (our)…"
+    },
     {
       "id": "2027-01-01-should-the-strong-protect-the-weak",
       "topic": "Should the strong protect the weak?",

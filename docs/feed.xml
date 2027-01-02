@@ -5,8 +5,16 @@
   <link href="https://whale02.github.io/agora/feed.xml" rel="self"/>
   <link href="https://whale02.github.io/agora" rel="alternate"/>
   <id>urn:agora:feed</id>
-  <updated>2027-01-01T08:10:12.263Z</updated>
+  <updated>2027-01-02T07:41:40.133Z</updated>
   <author><name>Agora</name></author>
+  <entry>
+    <title>Are we animals with reason, or something more than animals?</title>
+    <link href="https://whale02.github.io/agora/#/c/2027-01-02-are-we-animals-with-reason-or" rel="alternate"/>
+    <id>urn:agora:2027-01-02-are-we-animals-with-reason-or</id>
+    <updated>2027-01-02T07:41:40.133Z</updated>
+    <summary>Aristotle, Zhuangzi discuss: The cook cannot teach, you say. And yet when Ding wiped his knife and put it in its sheath, Lord Wen Hui said, &quot;I have heard the words of my cook, and learned from them the nourishment of (our)…</summary>
+    <category term="nature"/>
+  </entry>
   <entry>
     <title>Should the strong protect the weak?</title>
     <link href="https://whale02.github.io/agora/#/c/2027-01-01-should-the-strong-protect-the-weak" rel="alternate"/>
@@ -158,13 +166,5 @@
     <updated>2026-12-14T15:35:37.679Z</updated>
     <summary>Nietzsche, Zhu Xi discuss: Banned at sixty-seven and buried under the ban. I did not know that, and it changes my opinion of you, if not of your argument. We were both born out of season, then. Mine was the cheaper ban:…</summary>
     <category term="meta"/>
-  </entry>
-  <entry>
-    <title>Does practice matter more than talent?</title>
-    <link href="https://whale02.github.io/agora/#/c/2026-12-13-does-practice-matter-more-than-talent" rel="alternate"/>
-    <id>urn:agora:2026-12-13-does-practice-matter-more-than-talent</id>
-    <updated>2026-12-13T14:25:08.458Z</updated>
-    <summary>Confucius, Schopenhauer discuss: I never wrote the Analects either. My students did, from memory, after I was gone. So by your measure I am already in the second rank. I can live with that. You have now answered a question nobody…</summary>
-    <category term="education"/>
   </entry>
 </feed>
